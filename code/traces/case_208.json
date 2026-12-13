@@ -1,0 +1,846 @@
+{
+  "case_id": "case_208",
+  "request": {
+    "campaign_id": "campaign_06",
+    "as_of": "2026-03-14",
+    "objective": "cost_per_outcome",
+    "success_event": "four_distinct_lines_active_and_ports_complete",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_766",
+      "scope_767",
+      "scope_768"
+    ],
+    "ads": [
+      "ad_151",
+      "ad_152",
+      "ad_196",
+      "ad_197",
+      "ad_28",
+      "ad_29",
+      "ad_30",
+      "ad_31"
+    ],
+    "deliveries": [
+      "delivery_1484",
+      "delivery_1485",
+      "delivery_1486",
+      "delivery_1487",
+      "delivery_1488",
+      "delivery_1489"
+    ],
+    "outcomes": [
+      "outcome-report_3122",
+      "outcome-report_3123",
+      "outcome-report_3124",
+      "outcome-report_3125",
+      "outcome-report_3126",
+      "outcome-report_3127",
+      "outcome-report_3128",
+      "outcome-report_3129",
+      "outcome-report_3130",
+      "outcome-report_3131",
+      "outcome-report_3132",
+      "outcome-report_3133"
+    ],
+    "secondary": [
+      "secondary-report_1553",
+      "secondary-report_1554",
+      "secondary-report_1555",
+      "secondary-report_1556",
+      "secondary-report_1557",
+      "secondary-report_1558"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_766",
+        "case_id": "case_208",
+        "country": "US",
+        "region": "Dallas–Fort Worth",
+        "audience": "Households pricing a switch while keeping their four phones",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "45-54",
+        "eligible": true,
+        "max_spend_usd": 145.0
+      },
+      {
+        "scope_id": "scope_767",
+        "case_id": "case_208",
+        "country": "US",
+        "region": "Dallas–Fort Worth",
+        "audience": "Households pricing a switch while keeping their four phones",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "45-54",
+        "eligible": true,
+        "max_spend_usd": 0.0
+      },
+      {
+        "scope_id": "scope_768",
+        "case_id": "case_208",
+        "country": "US",
+        "region": "Houston",
+        "audience": "Households pricing a switch while keeping their four phones",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "45-54",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_151",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_152",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_196",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_197",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_28",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_29",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_30",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_31",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1484",
+        "scope_id": "scope_766",
+        "delivery_date": "2025-10-04",
+        "impressions": 33601,
+        "clicks": 546,
+        "interactions": 949,
+        "video_starts": null,
+        "spend_usd": 737.16,
+        "ad_id": "ad_28",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_06",
+        "request_campaign_id": "campaign_06"
+      },
+      {
+        "delivery_id": "delivery_1485",
+        "scope_id": "scope_766",
+        "delivery_date": "2025-10-04",
+        "impressions": 57677,
+        "clicks": 1435,
+        "interactions": 1966,
+        "video_starts": 16518,
+        "spend_usd": 737.16,
+        "ad_id": "ad_29",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_06",
+        "request_campaign_id": "campaign_06"
+      },
+      {
+        "delivery_id": "delivery_1486",
+        "scope_id": "scope_767",
+        "delivery_date": "2025-10-04",
+        "impressions": 30672,
+        "clicks": 590,
+        "interactions": 903,
+        "video_starts": null,
+        "spend_usd": 737.16,
+        "ad_id": "ad_28",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_06",
+        "request_campaign_id": "campaign_06"
+      },
+      {
+        "delivery_id": "delivery_1487",
+        "scope_id": "scope_767",
+        "delivery_date": "2025-10-04",
+        "impressions": 60764,
+        "clicks": 2231,
+        "interactions": 3152,
+        "video_starts": 19914,
+        "spend_usd": 737.16,
+        "ad_id": "ad_29",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_06",
+        "request_campaign_id": "campaign_06"
+      },
+      {
+        "delivery_id": "delivery_1488",
+        "scope_id": "scope_768",
+        "delivery_date": "2025-10-04",
+        "impressions": 117392,
+        "clicks": 1856,
+        "interactions": 2532,
+        "video_starts": null,
+        "spend_usd": 1965.72,
+        "ad_id": "ad_28",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_06",
+        "request_campaign_id": "campaign_06"
+      },
+      {
+        "delivery_id": "delivery_1489",
+        "scope_id": "scope_768",
+        "delivery_date": "2025-10-04",
+        "impressions": 97160,
+        "clicks": 3653,
+        "interactions": 4612,
+        "video_starts": 32088,
+        "spend_usd": 1392.36,
+        "ad_id": "ad_29",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_06",
+        "request_campaign_id": "campaign_06"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_3122",
+        "delivery_id": "delivery_1484",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 175,
+        "reported_on": "2025-10-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3123",
+        "delivery_id": "delivery_1484",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 132,
+        "reported_on": "2025-10-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3124",
+        "delivery_id": "delivery_1485",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 345,
+        "reported_on": "2025-10-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3125",
+        "delivery_id": "delivery_1485",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 84,
+        "reported_on": "2025-10-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3126",
+        "delivery_id": "delivery_1486",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 135,
+        "reported_on": "2025-10-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3127",
+        "delivery_id": "delivery_1486",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 78,
+        "reported_on": "2025-10-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3128",
+        "delivery_id": "delivery_1487",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 522,
+        "reported_on": "2025-10-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3129",
+        "delivery_id": "delivery_1487",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 156,
+        "reported_on": "2025-10-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3130",
+        "delivery_id": "delivery_1488",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 392,
+        "reported_on": "2025-10-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3131",
+        "delivery_id": "delivery_1488",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 150,
+        "reported_on": "2025-10-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3132",
+        "delivery_id": "delivery_1489",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 783,
+        "reported_on": "2025-10-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3133",
+        "delivery_id": "delivery_1489",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 204,
+        "reported_on": "2025-10-12",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_1553",
+        "delivery_id": "delivery_1484",
+        "metric": "number_transfer_failure_rate",
+        "numerator": 10,
+        "denominator": 175,
+        "window_days": 3,
+        "reported_on": "2025-10-07",
+        "settles_on": null,
+        "review_window_ends_on": "2025-10-07"
+      },
+      {
+        "report_id": "secondary-report_1554",
+        "delivery_id": "delivery_1485",
+        "metric": "number_transfer_failure_rate",
+        "numerator": 25,
+        "denominator": 345,
+        "window_days": 3,
+        "reported_on": "2025-10-08",
+        "settles_on": null,
+        "review_window_ends_on": "2025-10-07"
+      },
+      {
+        "report_id": "secondary-report_1555",
+        "delivery_id": "delivery_1486",
+        "metric": "number_transfer_failure_rate",
+        "numerator": 9,
+        "denominator": 135,
+        "window_days": 3,
+        "reported_on": "2025-10-08",
+        "settles_on": null,
+        "review_window_ends_on": "2025-10-07"
+      },
+      {
+        "report_id": "secondary-report_1556",
+        "delivery_id": "delivery_1487",
+        "metric": "number_transfer_failure_rate",
+        "numerator": 39,
+        "denominator": 522,
+        "window_days": 3,
+        "reported_on": "2025-10-07",
+        "settles_on": null,
+        "review_window_ends_on": "2025-10-07"
+      },
+      {
+        "report_id": "secondary-report_1557",
+        "delivery_id": "delivery_1488",
+        "metric": "number_transfer_failure_rate",
+        "numerator": 28,
+        "denominator": 392,
+        "window_days": 3,
+        "reported_on": "2025-10-10",
+        "settles_on": null,
+        "review_window_ends_on": "2025-10-07"
+      },
+      {
+        "report_id": "secondary-report_1558",
+        "delivery_id": "delivery_1489",
+        "metric": "number_transfer_failure_rate",
+        "numerator": 58,
+        "denominator": 783,
+        "window_days": 3,
+        "reported_on": "2025-10-08",
+        "settles_on": null,
+        "review_window_ends_on": "2025-10-07"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_766"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 5.71,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_766"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.78,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_767"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.45,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_767"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.73,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.47,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_768"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 13.1,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_768"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.83,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_208",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_766"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_766"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 5.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_766"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_767"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_767"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_768"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_768"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_208",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_766",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_767",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_768",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_1484",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1485",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1486",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1487",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1488",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1489",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_3123",
+        "detail": "four_distinct_lines_active_and_ports_complete outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3125",
+        "detail": "four_distinct_lines_active_and_ports_complete outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3127",
+        "detail": "four_distinct_lines_active_and_ports_complete outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3129",
+        "detail": "four_distinct_lines_active_and_ports_complete outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3131",
+        "detail": "four_distinct_lines_active_and_ports_complete outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3133",
+        "detail": "four_distinct_lines_active_and_ports_complete outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_1553",
+        "detail": "number_transfer_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1554",
+        "detail": "number_transfer_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1555",
+        "detail": "number_transfer_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1556",
+        "detail": "number_transfer_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1557",
+        "detail": "number_transfer_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1558",
+        "detail": "number_transfer_failure_rate numerator, denominator, and review window."
+      }
+    ],
+    "rationale": "AT&T: The most efficient qualified delivery is ad_29 in scope_767 at $4.73 per qualifying household, and it also meets the secondary guardrail because number transfer failure rate is 7.47% vs the 10% limit. This is the best next spend among the eligible candidates because all compared options shown here meet the secondary limit, so the cost per qualified household is the main breakdown that matters for choosing where to allocate next spend. Among the listed eligible candidates, scope_767 with ad_29 is the lowest confirmed cost per outcome. Unallocated USD 0.00 remains after rollout."
+  }
+}

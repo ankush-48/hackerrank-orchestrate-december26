@@ -1,0 +1,597 @@
+{
+  "case_id": "case_334",
+  "request": {
+    "campaign_id": "campaign_04",
+    "as_of": "2026-12-10",
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_gift_claim",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_850",
+      "scope_851"
+    ],
+    "ads": [
+      "ad_147",
+      "ad_148",
+      "ad_18",
+      "ad_19",
+      "ad_20",
+      "ad_21",
+      "ad_22",
+      "ad_23"
+    ],
+    "deliveries": [
+      "delivery_1616",
+      "delivery_1617",
+      "delivery_1618"
+    ],
+    "outcomes": [
+      "outcome-report_3398",
+      "outcome-report_3399",
+      "outcome-report_3404",
+      "outcome-report_3400",
+      "outcome-report_3401",
+      "outcome-report_3402",
+      "outcome-report_3403"
+    ],
+    "secondary": [
+      "secondary-report_1685",
+      "secondary-report_1686",
+      "secondary-report_1687"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": [
+      "ad-limit_280",
+      "ad-limit_281"
+    ]
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_850",
+        "case_id": "case_334",
+        "country": "GB",
+        "region": "Greater London",
+        "audience": "Gift shoppers who opened the Secret Santa poster map",
+        "platform": "Instagram",
+        "channel": "instagram_reels",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-GB",
+        "age_band": "35-54",
+        "eligible": true,
+        "max_spend_usd": 67.0
+      },
+      {
+        "scope_id": "scope_851",
+        "case_id": "case_334",
+        "country": "GB",
+        "region": "West Midlands",
+        "audience": "Gift shoppers who opened the Secret Santa poster map",
+        "platform": "Instagram",
+        "channel": "instagram_reels",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-GB",
+        "age_band": "35-54",
+        "eligible": true,
+        "max_spend_usd": 35.0
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_147",
+        "campaign_id": "campaign_04",
+        "ad_copy": "Find a participating Secret Santa poster to start your gift claim.\nWhat if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+        "cta": "Learn More",
+        "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+        "ad_source": "campaign",
+        "brand": "Cadbury"
+      },
+      {
+        "ad_id": "ad_148",
+        "campaign_id": "campaign_04",
+        "ad_copy": "Find a participating Secret Santa poster to start your gift claim.\nWhat if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+        "cta": "See Details",
+        "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+        "ad_source": "campaign",
+        "brand": "Cadbury"
+      },
+      {
+        "ad_id": "ad_18",
+        "campaign_id": "campaign_04",
+        "ad_copy": "Spot a Cadbury Secret Santa poster, scan the code, and check if you can send a free chocolate gift. Gifts are available while stocks last.",
+        "cta": "Learn More",
+        "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+        "ad_source": "campaign",
+        "brand": "Cadbury"
+      },
+      {
+        "ad_id": "ad_19",
+        "campaign_id": "campaign_04",
+        "ad_copy": "Know someone who could use a little Christmas surprise? Send them a free Cadbury bar in secret through a participating poster, while gifts last.",
+        "cta": "Learn More",
+        "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+        "ad_source": "campaign",
+        "brand": "Cadbury"
+      },
+      {
+        "ad_id": "ad_20",
+        "campaign_id": "campaign_04",
+        "ad_copy": "🎁🍫 Find something they'll love this Christmas. Wrapped, ready and delivered straight to their door. Gifts they'll actually love Beautifully wrapped gifts",
+        "cta": "Shop Now",
+        "media_path": "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+        "ad_source": "peer",
+        "brand": "Lindt"
+      },
+      {
+        "ad_id": "ad_21",
+        "campaign_id": "campaign_04",
+        "ad_copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+        "cta": "Learn More",
+        "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+        "ad_source": "campaign",
+        "brand": "Cadbury"
+      },
+      {
+        "ad_id": "ad_22",
+        "campaign_id": "campaign_04",
+        "ad_copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+        "cta": "Learn More",
+        "media_path": "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+        "ad_source": "campaign",
+        "brand": "Cadbury"
+      },
+      {
+        "ad_id": "ad_23",
+        "campaign_id": "campaign_04",
+        "ad_copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+        "cta": "Learn More",
+        "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+        "ad_source": "campaign",
+        "brand": "Cadbury"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1616",
+        "scope_id": "scope_850",
+        "delivery_date": "2026-11-23",
+        "impressions": 81507,
+        "clicks": 2021,
+        "interactions": 2755,
+        "video_starts": 17381,
+        "spend_usd": 1119.43,
+        "ad_id": "ad_21",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_04",
+        "request_campaign_id": "campaign_04"
+      },
+      {
+        "delivery_id": "delivery_1617",
+        "scope_id": "scope_850",
+        "delivery_date": "2026-11-23",
+        "impressions": 114725,
+        "clicks": 2548,
+        "interactions": 3168,
+        "video_starts": 22672,
+        "spend_usd": 1119.43,
+        "ad_id": "ad_23",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_04",
+        "request_campaign_id": "campaign_04"
+      },
+      {
+        "delivery_id": "delivery_1618",
+        "scope_id": "scope_851",
+        "delivery_date": "2026-11-23",
+        "impressions": 78446,
+        "clicks": 1993,
+        "interactions": 2585,
+        "video_starts": 15977,
+        "spend_usd": 1189.5,
+        "ad_id": "ad_23",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_04",
+        "request_campaign_id": "campaign_04"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_3398",
+        "delivery_id": "delivery_1616",
+        "event": "gift_claim_started",
+        "stage": "funnel",
+        "count": 637,
+        "reported_on": "2026-11-24",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3399",
+        "delivery_id": "delivery_1616",
+        "event": "confirmed_eligible_gift_claim",
+        "stage": "outcome",
+        "count": 104,
+        "reported_on": "2026-11-26",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3404",
+        "delivery_id": "delivery_1616",
+        "event": "planning_deck_credited_outcomes",
+        "stage": "funnel",
+        "count": 182,
+        "reported_on": "2026-12-02",
+        "settles_on": null,
+        "measurement_definition": "Planning deck labels this result as ad_21 across two delivery records. This is a planning attribution. Confirm the served creative and qualifying count in the delivery and outcome reports."
+      },
+      {
+        "report_id": "outcome-report_3400",
+        "delivery_id": "delivery_1617",
+        "event": "gift_claim_started",
+        "stage": "funnel",
+        "count": 988,
+        "reported_on": "2026-11-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3401",
+        "delivery_id": "delivery_1617",
+        "event": "confirmed_eligible_gift_claim",
+        "stage": "outcome",
+        "count": 182,
+        "reported_on": "2026-11-26",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3402",
+        "delivery_id": "delivery_1618",
+        "event": "gift_claim_started",
+        "stage": "funnel",
+        "count": 637,
+        "reported_on": "2026-11-24",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3403",
+        "delivery_id": "delivery_1618",
+        "event": "confirmed_eligible_gift_claim",
+        "stage": "outcome",
+        "count": 65,
+        "reported_on": "2026-11-26",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_1685",
+        "delivery_id": "delivery_1616",
+        "metric": "rejected_eligible_area_claim_rate",
+        "numerator": 26,
+        "denominator": 637,
+        "window_days": 3,
+        "reported_on": "2026-11-28",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-26"
+      },
+      {
+        "report_id": "secondary-report_1686",
+        "delivery_id": "delivery_1617",
+        "metric": "rejected_eligible_area_claim_rate",
+        "numerator": 52,
+        "denominator": 988,
+        "window_days": 3,
+        "reported_on": "2026-11-27",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-26"
+      },
+      {
+        "report_id": "secondary-report_1687",
+        "delivery_id": "delivery_1618",
+        "metric": "rejected_eligible_area_claim_rate",
+        "numerator": 39,
+        "denominator": 637,
+        "window_days": 3,
+        "reported_on": "2026-11-27",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-26"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_280",
+        "scope_id": "scope_850",
+        "ad_id": "ad_21",
+        "max_spend_usd": 67.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-12-09",
+        "reported_on": "2026-12-09",
+        "reason": "Placement approval for this variant and segment."
+      },
+      {
+        "limit_id": "ad-limit_281",
+        "scope_id": "scope_850",
+        "ad_id": "ad_23",
+        "max_spend_usd": 67.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-12-09",
+        "reported_on": "2026-12-09",
+        "reason": "Placement approval for this variant and segment."
+      }
+    ]
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_850"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.76,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 4.08,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_850"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 5.26,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_851"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 18.3,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 6.12,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_334",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_850"
+        },
+        "allocation_usd": 67.0
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_850"
+        },
+        "allocation_usd": 67.0
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_851"
+        },
+        "allocation_usd": 1.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_850"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_850"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_851"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 18.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+        "reason": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…"
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+        "reason": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_334",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_850",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_851",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_1616",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1617",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1618",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_3399",
+        "detail": "confirmed_eligible_gift_claim outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3401",
+        "detail": "confirmed_eligible_gift_claim outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3403",
+        "detail": "confirmed_eligible_gift_claim outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_1685",
+        "detail": "rejected_eligible_area_claim_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1686",
+        "detail": "rejected_eligible_area_claim_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1687",
+        "detail": "rejected_eligible_area_claim_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad-limit_280",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_281",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Campaign creative catalog record."
+      },
+      {
+        "source_id": "ad_23",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "Cadbury: Fund the best-performing confirmed creative in the approved market where results support it. Ad 23 in scope_850 has the lowest confirmed cost per free-gift claim at $6.15 and its secondary guardrail also passes at 5.26% rejected eligible area claim rate, below the 8.0% limit. Ad 21 in scope_850 is weaker at $10.76, and Ad 23 in scope_851 is much worse at $18.30, so no allocation is warranted there based on the supplied evidence. No completed comparison was provided, so there is no follow-up test to include. Unallocated USD 0.00 remains after rollout."
+  }
+}

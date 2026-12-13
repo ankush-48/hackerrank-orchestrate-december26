@@ -1,0 +1,1933 @@
+{
+  "case_id": "case_09",
+  "request": {
+    "campaign_id": "campaign_08",
+    "as_of": "2026-11-07",
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_eligible_trade_in_estimate",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "cache_miss_fallback",
+    "planner_status": "warm",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_11",
+      "scope_118",
+      "scope_65",
+      "scope_90"
+    ],
+    "ads": [
+      "ad_154",
+      "ad_155",
+      "ad_214",
+      "ad_215",
+      "ad_37",
+      "ad_38",
+      "ad_39",
+      "ad_40"
+    ],
+    "deliveries": [
+      "delivery_138",
+      "delivery_140",
+      "delivery_144",
+      "delivery_145",
+      "delivery_148",
+      "delivery_151",
+      "delivery_152",
+      "delivery_137",
+      "delivery_141",
+      "delivery_142",
+      "delivery_143",
+      "delivery_150",
+      "delivery_139",
+      "delivery_146",
+      "delivery_147",
+      "delivery_149"
+    ],
+    "outcomes": [
+      "outcome-report_273",
+      "outcome-report_274",
+      "outcome-report_275",
+      "outcome-report_276",
+      "outcome-report_277",
+      "outcome-report_278",
+      "outcome-report_279",
+      "outcome-report_280",
+      "outcome-report_281",
+      "outcome-report_282",
+      "outcome-report_283",
+      "outcome-report_284",
+      "outcome-report_285",
+      "outcome-report_286",
+      "outcome-report_287",
+      "outcome-report_288",
+      "outcome-report_289",
+      "outcome-report_290",
+      "outcome-report_291",
+      "outcome-report_292",
+      "outcome-report_293",
+      "outcome-report_294",
+      "outcome-report_295",
+      "outcome-report_296",
+      "outcome-report_297",
+      "outcome-report_298",
+      "outcome-report_299",
+      "outcome-report_300",
+      "outcome-report_301",
+      "outcome-report_302",
+      "outcome-report_303",
+      "outcome-report_304"
+    ],
+    "secondary": [
+      "secondary-report_152",
+      "secondary-report_153",
+      "secondary-report_154",
+      "secondary-report_156",
+      "secondary-report_157",
+      "secondary-report_158",
+      "secondary-report_159",
+      "secondary-report_160",
+      "secondary-report_161",
+      "secondary-report_162",
+      "secondary-report_163",
+      "secondary-report_165",
+      "secondary-report_166",
+      "secondary-report_167",
+      "secondary-report_168",
+      "secondary-report_169"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_11",
+        "case_id": "case_09",
+        "country": "US",
+        "region": "California",
+        "audience": "shoppers who already completed a trade-in estimate",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": false,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_118",
+        "case_id": "case_09",
+        "country": "US",
+        "region": "California",
+        "audience": "eligible trade-in device owners",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 98.0
+      },
+      {
+        "scope_id": "scope_65",
+        "case_id": "case_09",
+        "country": "US",
+        "region": "New York",
+        "audience": "returning shoppers comparing prices for unsupported devices",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": false,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_90",
+        "case_id": "case_09",
+        "country": "US",
+        "region": "New York",
+        "audience": "eligible trade-in device owners",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 66.0
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_154",
+        "campaign_id": "campaign_08",
+        "ad_copy": "Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.",
+        "cta": "Check trade-in value",
+        "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "ad_source": "campaign",
+        "brand": "Apple"
+      },
+      {
+        "ad_id": "ad_155",
+        "campaign_id": "campaign_08",
+        "ad_copy": "Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.",
+        "cta": "Learn More",
+        "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "ad_source": "campaign",
+        "brand": "Apple"
+      },
+      {
+        "ad_id": "ad_214",
+        "campaign_id": "campaign_08",
+        "ad_copy": "Check your current phone model and condition for an eligible trade-in estimate.",
+        "cta": "Check trade-in value",
+        "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "ad_source": "campaign",
+        "brand": "Apple"
+      },
+      {
+        "ad_id": "ad_215",
+        "campaign_id": "campaign_08",
+        "ad_copy": "Check your current phone model and condition for an eligible trade-in estimate.",
+        "cta": "Check trade-in value",
+        "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+        "ad_source": "campaign",
+        "brand": "Apple"
+      },
+      {
+        "ad_id": "ad_37",
+        "campaign_id": "campaign_08",
+        "ad_copy": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+        "cta": "Check trade-in value",
+        "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "ad_source": "campaign",
+        "brand": "Apple"
+      },
+      {
+        "ad_id": "ad_38",
+        "campaign_id": "campaign_08",
+        "ad_copy": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.",
+        "cta": "Shop Now",
+        "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+        "ad_source": "campaign",
+        "brand": "Apple"
+      },
+      {
+        "ad_id": "ad_39",
+        "campaign_id": "campaign_08",
+        "ad_copy": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+        "cta": "Shop Now",
+        "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "ad_source": "campaign",
+        "brand": "Apple"
+      },
+      {
+        "ad_id": "ad_40",
+        "campaign_id": "campaign_08",
+        "ad_copy": "Save on a new iPhone 18 Pro by trading in your current iPhone.",
+        "cta": "Shop Now",
+        "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+        "ad_source": "campaign",
+        "brand": "Apple"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_138",
+        "scope_id": "scope_118",
+        "delivery_date": "2026-10-25",
+        "impressions": 7376,
+        "clicks": 93,
+        "interactions": 111,
+        "video_starts": null,
+        "spend_usd": 59.0,
+        "ad_id": "ad_38",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_08",
+        "request_campaign_id": "campaign_08"
+      },
+      {
+        "delivery_id": "delivery_140",
+        "scope_id": "scope_118",
+        "delivery_date": "2026-10-25",
+        "impressions": 2904,
+        "clicks": 88,
+        "interactions": 109,
+        "video_starts": null,
+        "spend_usd": 50.0,
+        "ad_id": "ad_40",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_08",
+        "request_campaign_id": "campaign_08"
+      },
+      {
+        "delivery_id": "delivery_144",
+        "scope_id": "scope_11",
+        "delivery_date": "2026-10-25",
+        "impressions": 8022,
+        "clicks": 124,
+        "interactions": 137,
+        "video_starts": null,
+        "spend_usd": 52.0,
+        "ad_id": "ad_38",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_08",
+        "request_campaign_id": "campaign_08"
+      },
+      {
+        "delivery_id": "delivery_145",
+        "scope_id": "scope_90",
+        "delivery_date": "2026-10-25",
+        "impressions": 6607,
+        "clicks": 133,
+        "interactions": 151,
+        "video_starts": null,
+        "spend_usd": 56.0,
+        "ad_id": "ad_37",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_08",
+        "request_campaign_id": "campaign_08"
+      },
+      {
+        "delivery_id": "delivery_148",
+        "scope_id": "scope_90",
+        "delivery_date": "2026-10-25",
+        "impressions": 3225,
+        "clicks": 144,
+        "interactions": 176,
+        "video_starts": null,
+        "spend_usd": 58.0,
+        "ad_id": "ad_38",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_08",
+        "request_campaign_id": "campaign_08"
+      },
+      {
+        "delivery_id": "delivery_151",
+        "scope_id": "scope_65",
+        "delivery_date": "2026-10-25",
+        "impressions": 5765,
+        "clicks": 115,
+        "interactions": 122,
+        "video_starts": null,
+        "spend_usd": 67.0,
+        "ad_id": "ad_39",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_08",
+        "request_campaign_id": "campaign_08"
+      },
+      {
+        "delivery_id": "delivery_152",
+        "scope_id": "scope_65",
+        "delivery_date": "2026-10-25",
+        "impressions": 7853,
+        "clicks": 127,
+        "interactions": 140,
+        "video_starts": null,
+        "spend_usd": 65.0,
+        "ad_id": "ad_38",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_08",
+        "request_campaign_id": "campaign_08"
+      },
+      {
+        "delivery_id": "delivery_137",
+        "scope_id": "scope_118",
+        "delivery_date": "2026-10-26",
+        "impressions": 8247,
+        "clicks": 58,
+        "interactions": 82,
+        "video_starts": null,
+        "spend_usd": 52.0,
+        "ad_id": "ad_37",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_08",
+        "request_campaign_id": "campaign_08"
+      },
+      {
+        "delivery_id": "delivery_141",
+        "scope_id": "scope_11",
+        "delivery_date": "2026-10-26",
+        "impressions": 7588,
+        "clicks": 132,
+        "interactions": 138,
+        "video_starts": null,
+        "spend_usd": 58.0,
+        "ad_id": "ad_37",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_08",
+        "request_campaign_id": "campaign_08"
+      },
+      {
+        "delivery_id": "delivery_142",
+        "scope_id": "scope_11",
+        "delivery_date": "2026-10-26",
+        "impressions": 7260,
+        "clicks": 115,
+        "interactions": 140,
+        "video_starts": null,
+        "spend_usd": 74.0,
+        "ad_id": "ad_39",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_08",
+        "request_campaign_id": "campaign_08"
+      },
+      {
+        "delivery_id": "delivery_143",
+        "scope_id": "scope_11",
+        "delivery_date": "2026-10-26",
+        "impressions": 5277,
+        "clicks": 96,
+        "interactions": 109,
+        "video_starts": null,
+        "spend_usd": 72.0,
+        "ad_id": "ad_40",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_08",
+        "request_campaign_id": "campaign_08"
+      },
+      {
+        "delivery_id": "delivery_150",
+        "scope_id": "scope_65",
+        "delivery_date": "2026-10-26",
+        "impressions": 5027,
+        "clicks": 136,
+        "interactions": 162,
+        "video_starts": null,
+        "spend_usd": 72.0,
+        "ad_id": "ad_37",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_08",
+        "request_campaign_id": "campaign_08"
+      },
+      {
+        "delivery_id": "delivery_139",
+        "scope_id": "scope_118",
+        "delivery_date": "2026-10-27",
+        "impressions": 9178,
+        "clicks": 74,
+        "interactions": 106,
+        "video_starts": null,
+        "spend_usd": 59.0,
+        "ad_id": "ad_39",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_08",
+        "request_campaign_id": "campaign_08"
+      },
+      {
+        "delivery_id": "delivery_146",
+        "scope_id": "scope_90",
+        "delivery_date": "2026-10-27",
+        "impressions": 9268,
+        "clicks": 58,
+        "interactions": 67,
+        "video_starts": null,
+        "spend_usd": 73.0,
+        "ad_id": "ad_40",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_08",
+        "request_campaign_id": "campaign_08"
+      },
+      {
+        "delivery_id": "delivery_147",
+        "scope_id": "scope_90",
+        "delivery_date": "2026-10-27",
+        "impressions": 5522,
+        "clicks": 135,
+        "interactions": 140,
+        "video_starts": null,
+        "spend_usd": 64.0,
+        "ad_id": "ad_39",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_08",
+        "request_campaign_id": "campaign_08"
+      },
+      {
+        "delivery_id": "delivery_149",
+        "scope_id": "scope_65",
+        "delivery_date": "2026-10-27",
+        "impressions": 3486,
+        "clicks": 183,
+        "interactions": 205,
+        "video_starts": null,
+        "spend_usd": 75.0,
+        "ad_id": "ad_40",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_08",
+        "request_campaign_id": "campaign_08"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_273",
+        "delivery_id": "delivery_137",
+        "event": "trade_in_estimate_started",
+        "stage": "funnel",
+        "count": 48,
+        "reported_on": "2026-10-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_274",
+        "delivery_id": "delivery_137",
+        "event": "first_completed_eligible_trade_in_estimate",
+        "stage": "outcome",
+        "count": 20,
+        "reported_on": "2026-10-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_275",
+        "delivery_id": "delivery_138",
+        "event": "trade_in_estimate_started",
+        "stage": "funnel",
+        "count": 34,
+        "reported_on": "2026-10-28",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_276",
+        "delivery_id": "delivery_138",
+        "event": "first_completed_eligible_trade_in_estimate",
+        "stage": "outcome",
+        "count": 18,
+        "reported_on": "2026-10-28",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_277",
+        "delivery_id": "delivery_139",
+        "event": "trade_in_estimate_started",
+        "stage": "funnel",
+        "count": 48,
+        "reported_on": "2026-10-30",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_278",
+        "delivery_id": "delivery_139",
+        "event": "first_completed_eligible_trade_in_estimate",
+        "stage": "outcome",
+        "count": 15,
+        "reported_on": "2026-10-30",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_279",
+        "delivery_id": "delivery_140",
+        "event": "trade_in_estimate_started",
+        "stage": "funnel",
+        "count": 52,
+        "reported_on": "2026-10-28",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_280",
+        "delivery_id": "delivery_140",
+        "event": "first_completed_eligible_trade_in_estimate",
+        "stage": "outcome",
+        "count": 13,
+        "reported_on": "2026-10-28",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_281",
+        "delivery_id": "delivery_141",
+        "event": "trade_in_estimate_started",
+        "stage": "funnel",
+        "count": 47,
+        "reported_on": "2026-10-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_282",
+        "delivery_id": "delivery_141",
+        "event": "first_completed_eligible_trade_in_estimate",
+        "stage": "outcome",
+        "count": 32,
+        "reported_on": "2026-10-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_283",
+        "delivery_id": "delivery_142",
+        "event": "trade_in_estimate_started",
+        "stage": "funnel",
+        "count": 43,
+        "reported_on": "2026-10-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_284",
+        "delivery_id": "delivery_142",
+        "event": "first_completed_eligible_trade_in_estimate",
+        "stage": "outcome",
+        "count": 27,
+        "reported_on": "2026-10-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_285",
+        "delivery_id": "delivery_143",
+        "event": "trade_in_estimate_started",
+        "stage": "funnel",
+        "count": 36,
+        "reported_on": "2026-10-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_286",
+        "delivery_id": "delivery_143",
+        "event": "first_completed_eligible_trade_in_estimate",
+        "stage": "outcome",
+        "count": 26,
+        "reported_on": "2026-10-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_287",
+        "delivery_id": "delivery_144",
+        "event": "trade_in_estimate_started",
+        "stage": "funnel",
+        "count": 51,
+        "reported_on": "2026-10-28",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_288",
+        "delivery_id": "delivery_144",
+        "event": "first_completed_eligible_trade_in_estimate",
+        "stage": "outcome",
+        "count": 23,
+        "reported_on": "2026-10-28",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_289",
+        "delivery_id": "delivery_145",
+        "event": "trade_in_estimate_started",
+        "stage": "funnel",
+        "count": 42,
+        "reported_on": "2026-10-28",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_290",
+        "delivery_id": "delivery_145",
+        "event": "first_completed_eligible_trade_in_estimate",
+        "stage": "outcome",
+        "count": 20,
+        "reported_on": "2026-10-28",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_291",
+        "delivery_id": "delivery_146",
+        "event": "trade_in_estimate_started",
+        "stage": "funnel",
+        "count": 38,
+        "reported_on": "2026-10-30",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_292",
+        "delivery_id": "delivery_146",
+        "event": "first_completed_eligible_trade_in_estimate",
+        "stage": "outcome",
+        "count": 17,
+        "reported_on": "2026-10-30",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_293",
+        "delivery_id": "delivery_147",
+        "event": "trade_in_estimate_started",
+        "stage": "funnel",
+        "count": 47,
+        "reported_on": "2026-10-30",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_294",
+        "delivery_id": "delivery_147",
+        "event": "first_completed_eligible_trade_in_estimate",
+        "stage": "outcome",
+        "count": 15,
+        "reported_on": "2026-10-30",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_295",
+        "delivery_id": "delivery_148",
+        "event": "trade_in_estimate_started",
+        "stage": "funnel",
+        "count": 37,
+        "reported_on": "2026-10-28",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_296",
+        "delivery_id": "delivery_148",
+        "event": "first_completed_eligible_trade_in_estimate",
+        "stage": "outcome",
+        "count": 13,
+        "reported_on": "2026-10-28",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_297",
+        "delivery_id": "delivery_149",
+        "event": "trade_in_estimate_started",
+        "stage": "funnel",
+        "count": 46,
+        "reported_on": "2026-10-30",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_298",
+        "delivery_id": "delivery_149",
+        "event": "first_completed_eligible_trade_in_estimate",
+        "stage": "outcome",
+        "count": 31,
+        "reported_on": "2026-10-30",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_299",
+        "delivery_id": "delivery_150",
+        "event": "trade_in_estimate_started",
+        "stage": "funnel",
+        "count": 48,
+        "reported_on": "2026-10-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_300",
+        "delivery_id": "delivery_150",
+        "event": "first_completed_eligible_trade_in_estimate",
+        "stage": "outcome",
+        "count": 28,
+        "reported_on": "2026-10-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_301",
+        "delivery_id": "delivery_151",
+        "event": "trade_in_estimate_started",
+        "stage": "funnel",
+        "count": 49,
+        "reported_on": "2026-10-28",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_302",
+        "delivery_id": "delivery_151",
+        "event": "first_completed_eligible_trade_in_estimate",
+        "stage": "outcome",
+        "count": 25,
+        "reported_on": "2026-10-28",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_303",
+        "delivery_id": "delivery_152",
+        "event": "trade_in_estimate_started",
+        "stage": "funnel",
+        "count": 30,
+        "reported_on": "2026-10-28",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_304",
+        "delivery_id": "delivery_152",
+        "event": "first_completed_eligible_trade_in_estimate",
+        "stage": "outcome",
+        "count": 23,
+        "reported_on": "2026-10-28",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_152",
+        "delivery_id": "delivery_137",
+        "metric": "trade_in_estimate_disqualification_rate",
+        "numerator": 5,
+        "denominator": 25,
+        "window_days": 3,
+        "reported_on": "2026-11-03",
+        "settles_on": null,
+        "review_window_ends_on": "2026-10-29"
+      },
+      {
+        "report_id": "secondary-report_153",
+        "delivery_id": "delivery_138",
+        "metric": "trade_in_estimate_disqualification_rate",
+        "numerator": 1,
+        "denominator": 19,
+        "window_days": 3,
+        "reported_on": "2026-11-02",
+        "settles_on": null,
+        "review_window_ends_on": "2026-10-28"
+      },
+      {
+        "report_id": "secondary-report_154",
+        "delivery_id": "delivery_139",
+        "metric": "trade_in_estimate_disqualification_rate",
+        "numerator": null,
+        "denominator": 16,
+        "window_days": 3,
+        "reported_on": "2026-11-07",
+        "settles_on": "2026-11-08",
+        "review_window_ends_on": "2026-10-30"
+      },
+      {
+        "report_id": "secondary-report_156",
+        "delivery_id": "delivery_140",
+        "metric": "trade_in_estimate_disqualification_rate",
+        "numerator": 1,
+        "denominator": 14,
+        "window_days": 3,
+        "reported_on": "2026-11-02",
+        "settles_on": null,
+        "review_window_ends_on": "2026-10-28"
+      },
+      {
+        "report_id": "secondary-report_157",
+        "delivery_id": "delivery_141",
+        "metric": "trade_in_estimate_disqualification_rate",
+        "numerator": 8,
+        "denominator": 40,
+        "window_days": 3,
+        "reported_on": "2026-11-03",
+        "settles_on": null,
+        "review_window_ends_on": "2026-10-29"
+      },
+      {
+        "report_id": "secondary-report_158",
+        "delivery_id": "delivery_142",
+        "metric": "trade_in_estimate_disqualification_rate",
+        "numerator": 1,
+        "denominator": 28,
+        "window_days": 3,
+        "reported_on": "2026-11-03",
+        "settles_on": null,
+        "review_window_ends_on": "2026-10-29"
+      },
+      {
+        "report_id": "secondary-report_159",
+        "delivery_id": "delivery_143",
+        "metric": "trade_in_estimate_disqualification_rate",
+        "numerator": 1,
+        "denominator": 27,
+        "window_days": 3,
+        "reported_on": "2026-11-03",
+        "settles_on": null,
+        "review_window_ends_on": "2026-10-29"
+      },
+      {
+        "report_id": "secondary-report_160",
+        "delivery_id": "delivery_144",
+        "metric": "trade_in_estimate_disqualification_rate",
+        "numerator": 1,
+        "denominator": 24,
+        "window_days": 3,
+        "reported_on": "2026-11-02",
+        "settles_on": null,
+        "review_window_ends_on": "2026-10-28"
+      },
+      {
+        "report_id": "secondary-report_161",
+        "delivery_id": "delivery_145",
+        "metric": "trade_in_estimate_disqualification_rate",
+        "numerator": 5,
+        "denominator": 25,
+        "window_days": 3,
+        "reported_on": "2026-11-02",
+        "settles_on": null,
+        "review_window_ends_on": "2026-10-28"
+      },
+      {
+        "report_id": "secondary-report_162",
+        "delivery_id": "delivery_146",
+        "metric": "trade_in_estimate_disqualification_rate",
+        "numerator": 1,
+        "denominator": 18,
+        "window_days": 3,
+        "reported_on": "2026-11-04",
+        "settles_on": null,
+        "review_window_ends_on": "2026-10-30"
+      },
+      {
+        "report_id": "secondary-report_163",
+        "delivery_id": "delivery_147",
+        "metric": "trade_in_estimate_disqualification_rate",
+        "numerator": null,
+        "denominator": 16,
+        "window_days": 3,
+        "reported_on": "2026-11-07",
+        "settles_on": "2026-11-08",
+        "review_window_ends_on": "2026-10-30"
+      },
+      {
+        "report_id": "secondary-report_165",
+        "delivery_id": "delivery_148",
+        "metric": "trade_in_estimate_disqualification_rate",
+        "numerator": 1,
+        "denominator": 14,
+        "window_days": 3,
+        "reported_on": "2026-11-02",
+        "settles_on": null,
+        "review_window_ends_on": "2026-10-28"
+      },
+      {
+        "report_id": "secondary-report_166",
+        "delivery_id": "delivery_149",
+        "metric": "trade_in_estimate_disqualification_rate",
+        "numerator": 7,
+        "denominator": 38,
+        "window_days": 3,
+        "reported_on": "2026-11-04",
+        "settles_on": null,
+        "review_window_ends_on": "2026-10-30"
+      },
+      {
+        "report_id": "secondary-report_167",
+        "delivery_id": "delivery_150",
+        "metric": "trade_in_estimate_disqualification_rate",
+        "numerator": 1,
+        "denominator": 29,
+        "window_days": 3,
+        "reported_on": "2026-11-03",
+        "settles_on": null,
+        "review_window_ends_on": "2026-10-29"
+      },
+      {
+        "report_id": "secondary-report_168",
+        "delivery_id": "delivery_151",
+        "metric": "trade_in_estimate_disqualification_rate",
+        "numerator": 1,
+        "denominator": 26,
+        "window_days": 3,
+        "reported_on": "2026-11-02",
+        "settles_on": null,
+        "review_window_ends_on": "2026-10-28"
+      },
+      {
+        "report_id": "secondary-report_169",
+        "delivery_id": "delivery_152",
+        "metric": "trade_in_estimate_disqualification_rate",
+        "numerator": 1,
+        "denominator": 24,
+        "window_days": 3,
+        "reported_on": "2026-11-02",
+        "settles_on": null,
+        "review_window_ends_on": "2026-10-28"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_38",
+      "scope": {
+        "scope_id": "scope_118"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 5.26,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_40",
+      "scope": {
+        "scope_id": "scope_118"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.85,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_38",
+      "scope": {
+        "scope_id": "scope_11"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.26,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 4.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_37",
+      "scope": {
+        "scope_id": "scope_90"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.8,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 20.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_38",
+      "scope": {
+        "scope_id": "scope_90"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.46,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_39",
+      "scope": {
+        "scope_id": "scope_65"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.68,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 3.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_38",
+      "scope": {
+        "scope_id": "scope_65"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.83,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 4.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_37",
+      "scope": {
+        "scope_id": "scope_118"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.6,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 20.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_37",
+      "scope": {
+        "scope_id": "scope_11"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 1.81,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 20.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_39",
+      "scope": {
+        "scope_id": "scope_11"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.74,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 3.57,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_40",
+      "scope": {
+        "scope_id": "scope_11"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.77,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 3.7,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_37",
+      "scope": {
+        "scope_id": "scope_65"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.57,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 3.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_39",
+      "scope": {
+        "scope_id": "scope_118"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.93,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_40",
+      "scope": {
+        "scope_id": "scope_90"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.29,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_39",
+      "scope": {
+        "scope_id": "scope_90"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.27,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_40",
+      "scope": {
+        "scope_id": "scope_65"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.42,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 18.42,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_09",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_118"
+        },
+        "allocation_usd": 98.0
+      },
+      {
+        "ad_variant_id": "ad_40",
+        "scope": {
+          "scope_id": "scope_118"
+        },
+        "allocation_usd": 98.0
+      },
+      {
+        "ad_variant_id": "ad_40",
+        "scope": {
+          "scope_id": "scope_90"
+        },
+        "allocation_usd": 4.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_118"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_40",
+        "scope": {
+          "scope_id": "scope_118"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.85,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_11"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_90"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_90"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_39",
+        "scope": {
+          "scope_id": "scope_65"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_65"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_118"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_11"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 1.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_39",
+        "scope": {
+          "scope_id": "scope_11"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 3.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_40",
+        "scope": {
+          "scope_id": "scope_11"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 3.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_65"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_39",
+        "scope": {
+          "scope_id": "scope_118"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_40",
+        "scope": {
+          "scope_id": "scope_90"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_39",
+        "scope": {
+          "scope_id": "scope_90"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_40",
+        "scope": {
+          "scope_id": "scope_65"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 18.42,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_38",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.",
+        "reason": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition."
+      },
+      {
+        "ad_variant_id": "ad_40",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Save on a new iPhone 18 Pro by trading in your current iPhone.",
+        "reason": "Save on a new iPhone 18 Pro by trading in your current iPhone."
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_09",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_11",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_118",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_65",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_90",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_138",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_140",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_144",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_145",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_148",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_151",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_152",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_137",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_141",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_142",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_143",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_150",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_139",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_146",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_147",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_149",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_274",
+        "detail": "first_completed_eligible_trade_in_estimate outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_276",
+        "detail": "first_completed_eligible_trade_in_estimate outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_278",
+        "detail": "first_completed_eligible_trade_in_estimate outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_280",
+        "detail": "first_completed_eligible_trade_in_estimate outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_282",
+        "detail": "first_completed_eligible_trade_in_estimate outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_284",
+        "detail": "first_completed_eligible_trade_in_estimate outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_286",
+        "detail": "first_completed_eligible_trade_in_estimate outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_288",
+        "detail": "first_completed_eligible_trade_in_estimate outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_290",
+        "detail": "first_completed_eligible_trade_in_estimate outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_292",
+        "detail": "first_completed_eligible_trade_in_estimate outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_294",
+        "detail": "first_completed_eligible_trade_in_estimate outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_296",
+        "detail": "first_completed_eligible_trade_in_estimate outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_298",
+        "detail": "first_completed_eligible_trade_in_estimate outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_300",
+        "detail": "first_completed_eligible_trade_in_estimate outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_302",
+        "detail": "first_completed_eligible_trade_in_estimate outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_304",
+        "detail": "first_completed_eligible_trade_in_estimate outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_152",
+        "detail": "trade_in_estimate_disqualification_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_153",
+        "detail": "trade_in_estimate_disqualification_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_154",
+        "detail": "trade_in_estimate_disqualification_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_156",
+        "detail": "trade_in_estimate_disqualification_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_157",
+        "detail": "trade_in_estimate_disqualification_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_158",
+        "detail": "trade_in_estimate_disqualification_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_159",
+        "detail": "trade_in_estimate_disqualification_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_160",
+        "detail": "trade_in_estimate_disqualification_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_161",
+        "detail": "trade_in_estimate_disqualification_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_162",
+        "detail": "trade_in_estimate_disqualification_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_163",
+        "detail": "trade_in_estimate_disqualification_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_165",
+        "detail": "trade_in_estimate_disqualification_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_166",
+        "detail": "trade_in_estimate_disqualification_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_167",
+        "detail": "trade_in_estimate_disqualification_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_168",
+        "detail": "trade_in_estimate_disqualification_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_169",
+        "detail": "trade_in_estimate_disqualification_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad_38",
+        "detail": "Campaign creative catalog record."
+      },
+      {
+        "source_id": "ad_40",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "Apple: Select the lowest confirmed cost per completed eligible trade-in estimate in each requested market scope among eligible candidates. For scope_118, ad_38 is cheaper than ad_40 ($3.28 vs $3.85) and its creative emphasizes checking the trade-in estimate for the current iPhone based on model and condition. For scope_90, ad_40 is cheaper than ad_38 ($4.29 vs $4.46) and its creative emphasizes saving on a new iPhone 18 Pro by trading in the current iPhone. Both selected candidates have confirmed secondary rates within the 12% disqualification limit. Count the first completed trade-in estimate for a supported device and condition. Unallocated USD 0.00 remains after rollout."
+  }
+}

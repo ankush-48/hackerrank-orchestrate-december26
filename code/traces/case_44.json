@@ -1,0 +1,356 @@
+{
+  "case_id": "case_44",
+  "request": {
+    "campaign_id": "campaign_11",
+    "as_of": "2026-12-16",
+    "objective": "net_value",
+    "success_event": "retained_eligible_playset_order",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_1380"
+    ],
+    "ads": [
+      "ad_159",
+      "ad_50",
+      "ad_51",
+      "ad_52",
+      "ad_53"
+    ],
+    "deliveries": [
+      "delivery_2374",
+      "delivery_2375"
+    ],
+    "outcomes": [
+      "outcome-report_4983",
+      "outcome-report_4984",
+      "outcome-report_4985",
+      "outcome-report_4986"
+    ],
+    "secondary": [
+      "secondary-report_2385",
+      "secondary-report_2386"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_1380",
+        "case_id": "case_44",
+        "country": "US",
+        "region": "Northeast",
+        "audience": "Gift shoppers browsing the Calico Critters playsets",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 125.0
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_159",
+        "campaign_id": "campaign_11",
+        "ad_copy": "Check when the Cozy Cottage playset can arrive before ordering.\nShopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
+        "cta": "Shop now",
+        "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "ad_source": "campaign",
+        "brand": "Barnes & Noble"
+      },
+      {
+        "ad_id": "ad_50",
+        "campaign_id": "campaign_11",
+        "ad_copy": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
+        "cta": "Shop now",
+        "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "ad_source": "campaign",
+        "brand": "Barnes & Noble"
+      },
+      {
+        "ad_id": "ad_51",
+        "campaign_id": "campaign_11",
+        "ad_copy": "Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.",
+        "cta": "Shop Now",
+        "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "ad_source": "campaign",
+        "brand": "Barnes & Noble"
+      },
+      {
+        "ad_id": "ad_52",
+        "campaign_id": "campaign_11",
+        "ad_copy": "Discover the Calico Critters Red Roof Cozy Cottage—your new home-sweet-home in Calico Village! 🏡✨",
+        "cta": "Shop now",
+        "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "ad_source": "campaign",
+        "brand": "Barnes & Noble"
+      },
+      {
+        "ad_id": "ad_53",
+        "campaign_id": "campaign_11",
+        "ad_copy": "Welcome to imaginative learning! 🏠 The Red Roof Country Home playset inspires creative storytelling, nurturing social skills & emotional intelligence.",
+        "cta": "Shop Now",
+        "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "ad_source": "campaign",
+        "brand": "Barnes & Noble"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2374",
+        "scope_id": "scope_1380",
+        "delivery_date": "2026-12-02",
+        "impressions": 61271,
+        "clicks": 1947,
+        "interactions": 2719,
+        "video_starts": 11610,
+        "spend_usd": 775.1,
+        "ad_id": "ad_50",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_11",
+        "request_campaign_id": "campaign_11"
+      },
+      {
+        "delivery_id": "delivery_2375",
+        "scope_id": "scope_1380",
+        "delivery_date": "2026-12-02",
+        "impressions": 58277,
+        "clicks": 1984,
+        "interactions": 2591,
+        "video_starts": 24840,
+        "spend_usd": 775.1,
+        "ad_id": "ad_51",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_11",
+        "request_campaign_id": "campaign_11"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4983",
+        "delivery_id": "delivery_2374",
+        "event": "playset_order_placed",
+        "stage": "funnel",
+        "count": 420,
+        "reported_on": "2026-12-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4984",
+        "delivery_id": "delivery_2374",
+        "event": "retained_eligible_playset_order",
+        "stage": "outcome",
+        "count": 200,
+        "reported_on": "2026-12-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4985",
+        "delivery_id": "delivery_2375",
+        "event": "playset_order_placed",
+        "stage": "funnel",
+        "count": 496,
+        "reported_on": "2026-12-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4986",
+        "delivery_id": "delivery_2375",
+        "event": "retained_eligible_playset_order",
+        "stage": "outcome",
+        "count": 160,
+        "reported_on": "2026-12-09",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_2385",
+        "delivery_id": "delivery_2374",
+        "metric": "late_gift_delivery_rate",
+        "numerator": 18,
+        "denominator": 420,
+        "window_days": 3,
+        "reported_on": "2026-12-05",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-05"
+      },
+      {
+        "report_id": "secondary-report_2386",
+        "delivery_id": "delivery_2375",
+        "metric": "late_gift_delivery_rate",
+        "numerator": 24,
+        "denominator": 496,
+        "window_days": 3,
+        "reported_on": "2026-12-09",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-05"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_1380"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 4.29,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_1380"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 4.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_44",
+    "allocations_json": [],
+    "unallocated_budget_usd": 125.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1380"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1380"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_44",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_1380",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_2374",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2375",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_4984",
+        "detail": "retained_eligible_playset_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4986",
+        "detail": "retained_eligible_playset_order outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_2385",
+        "detail": "late_gift_delivery_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2386",
+        "detail": "late_gift_delivery_rate numerator, denominator, and review window."
+      }
+    ],
+    "rationale": "Barnes & Noble: Use the supplied signed contribution per qualifying unit, since primary net value is unavailable. ad_51 has the higher signed contribution ($25 per qualifying unit) versus ad_50 ($22), and both meet the service limit for late gift delivery rate (4.84% and 4.29% vs 8.0%). On the stated objective—maximize contribution from retained eligible units while preserving the service limit—ad_51 should lead. Unallocated USD 125.00 remains after rollout. Reconsider after qualifying outcomes settle and an eligible placement's secondary metric is confirmed within its limit."
+  }
+}

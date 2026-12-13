@@ -1,0 +1,441 @@
+{
+  "case_id": "case_400",
+  "request": {
+    "campaign_id": "campaign_10",
+    "as_of": "2026-08-20",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_ai_factory_guide_download",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_902",
+      "scope_903"
+    ],
+    "ads": [
+      "ad_157",
+      "ad_158",
+      "ad_46",
+      "ad_47",
+      "ad_48",
+      "ad_49"
+    ],
+    "deliveries": [
+      "delivery_1698",
+      "delivery_1699"
+    ],
+    "outcomes": [
+      "outcome-report_3568",
+      "outcome-report_3569",
+      "outcome-report_3570",
+      "outcome-report_3571"
+    ],
+    "secondary": [
+      "secondary-report_1767",
+      "secondary-report_1768"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": [
+      "ad-limit_325",
+      "ad-limit_324",
+      "ad-limit_327"
+    ]
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_902",
+        "case_id": "case_400",
+        "country": "US",
+        "region": "Northeast",
+        "audience": "Data center planners comparing power and rack requirements",
+        "platform": "LinkedIn",
+        "channel": "linkedin_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "25-44",
+        "eligible": true,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_903",
+        "case_id": "case_400",
+        "country": "US",
+        "region": "West Coast",
+        "audience": "Data center planners comparing power and rack requirements",
+        "platform": "LinkedIn",
+        "channel": "linkedin_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "25-44",
+        "eligible": true,
+        "max_spend_usd": 95.0
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_157",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "cta": "Learn more",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_158",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "cta": "See Details",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_46",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "cta": "Learn more",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_47",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.",
+        "cta": "Download",
+        "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_48",
+        "campaign_id": "campaign_10",
+        "ad_copy": "GPU-driven NVIDIA DGX™ systems with Intel® Xeon® CPUs deliver predictable costs and unmatched AI performance at scale.",
+        "cta": "Download",
+        "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_49",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Build your AI factory on NVIDIA DGX SuperPOD™, powered by GPU-driven NVIDIA DGX™ systems and Intel® Xeon® CPUs.",
+        "cta": "Learn more",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1698",
+        "scope_id": "scope_902",
+        "delivery_date": "2025-12-06",
+        "impressions": 44384,
+        "clicks": 1184,
+        "interactions": 1440,
+        "video_starts": null,
+        "spend_usd": 631.86,
+        "ad_id": "ad_46",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_10",
+        "request_campaign_id": "campaign_10"
+      },
+      {
+        "delivery_id": "delivery_1699",
+        "scope_id": "scope_903",
+        "delivery_date": "2025-12-06",
+        "impressions": 50558,
+        "clicks": 1584,
+        "interactions": 1826,
+        "video_starts": null,
+        "spend_usd": 631.86,
+        "ad_id": "ad_47",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_10",
+        "request_campaign_id": "campaign_10"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_3568",
+        "delivery_id": "delivery_1698",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 432,
+        "reported_on": "2025-12-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3569",
+        "delivery_id": "delivery_1698",
+        "event": "unique_confirmed_ai_factory_guide_download",
+        "stage": "outcome",
+        "count": 108,
+        "reported_on": "2025-12-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3570",
+        "delivery_id": "delivery_1699",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 576,
+        "reported_on": "2025-12-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3571",
+        "delivery_id": "delivery_1699",
+        "event": "unique_confirmed_ai_factory_guide_download",
+        "stage": "outcome",
+        "count": 72,
+        "reported_on": "2025-12-09",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_1767",
+        "delivery_id": "delivery_1698",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 24,
+        "denominator": 432,
+        "window_days": 3,
+        "reported_on": "2025-12-10",
+        "settles_on": null,
+        "review_window_ends_on": "2025-12-09"
+      },
+      {
+        "report_id": "secondary-report_1768",
+        "delivery_id": "delivery_1699",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 33,
+        "denominator": 576,
+        "window_days": 3,
+        "reported_on": "2025-12-10",
+        "settles_on": null,
+        "review_window_ends_on": "2025-12-09"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_325",
+        "scope_id": "scope_902",
+        "ad_id": "ad_46",
+        "max_spend_usd": 120.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-08-19",
+        "reported_on": "2026-08-19",
+        "reason": "Updated operations approval for verified response capacity for the assigned guide. Availability is local and cannot be transferred."
+      },
+      {
+        "limit_id": "ad-limit_324",
+        "scope_id": "scope_902",
+        "ad_id": "ad_46",
+        "max_spend_usd": 120.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-08-14",
+        "reported_on": "2026-08-14",
+        "reason": "Provisional allocation before review of verified response capacity for the assigned guide."
+      },
+      {
+        "limit_id": "ad-limit_327",
+        "scope_id": "scope_903",
+        "ad_id": "ad_47",
+        "max_spend_usd": 60.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-08-19",
+        "reported_on": "2026-08-19",
+        "reason": "Approved local backup capacity."
+      }
+    ]
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_902"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.85,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_903"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.78,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.73,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_400",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_902"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_902"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.85,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_903"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_400",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_902",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_903",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_1698",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1699",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_3569",
+        "detail": "unique_confirmed_ai_factory_guide_download outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3571",
+        "detail": "unique_confirmed_ai_factory_guide_download outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_1767",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1768",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad-limit_325",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_324",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_327",
+        "detail": "As-of-valid ad-specific cap."
+      }
+    ],
+    "rationale": "NVIDIA: Both eligible candidates have confirmed delivery-based outcomes and meet the secondary guardrail on failed guide delivery rate (ad_46: 5.56% <= 8.0%; ad_47: 5.73% <= 8.0%). Since the question asks which additional spend can actually be used for unique confirmed AI factory guide downloads before the next operating cutoff, the lower-cost eligible option is ad_46 at $5.85 per confirmed unique download. No budget amount or cap was supplied, so I can only identify the eligible candidate, not compute an exact additional spend total. Unallocated USD 0.00 remains after rollout."
+  }
+}

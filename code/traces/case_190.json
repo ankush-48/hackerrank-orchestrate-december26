@@ -1,0 +1,632 @@
+{
+  "case_id": "case_190",
+  "request": {
+    "campaign_id": "campaign_22",
+    "as_of": "2026-07-26",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "fallback_invalid_response",
+    "planner_failure": {
+      "type": "ValidationError",
+      "schema_path": "properties/test_ideas/items/properties/arms/items/type",
+      "validator": "type"
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_1158",
+      "scope_1159",
+      "scope_1160"
+    ],
+    "ads": [
+      "ad_101",
+      "ad_102",
+      "ad_103",
+      "ad_104",
+      "ad_105",
+      "ad_106",
+      "ad_175",
+      "ad_176"
+    ],
+    "deliveries": [
+      "delivery_2070",
+      "delivery_2071",
+      "delivery_2068",
+      "delivery_2069"
+    ],
+    "outcomes": [
+      "outcome-report_4345",
+      "outcome-report_4351",
+      "outcome-report_4346",
+      "outcome-report_4347",
+      "outcome-report_4348",
+      "outcome-report_4349",
+      "outcome-report_4350",
+      "outcome-report_4352"
+    ],
+    "secondary": [
+      "secondary-report_2122",
+      "secondary-report_2123",
+      "secondary-report_2124"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_1158",
+        "case_id": "case_190",
+        "country": "US",
+        "region": "Los Angeles",
+        "audience": "Customers choosing between the oolong and matcha pickup drinks",
+        "platform": "Facebook",
+        "channel": "mixed_retail_placements",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": false,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1159",
+        "case_id": "case_190",
+        "country": "US",
+        "region": "Los Angeles",
+        "audience": "Customers choosing between the oolong and matcha pickup drinks",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 135.0
+      },
+      {
+        "scope_id": "scope_1160",
+        "case_id": "case_190",
+        "country": "US",
+        "region": "Orange County",
+        "audience": "Customers choosing between the oolong and matcha pickup drinks",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_101",
+        "campaign_id": "campaign_22",
+        "ad_copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+        "cta": null,
+        "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+        "ad_source": "campaign",
+        "brand": "CHAGEE"
+      },
+      {
+        "ad_id": "ad_102",
+        "campaign_id": "campaign_22",
+        "ad_copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+        "cta": null,
+        "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "ad_source": "campaign",
+        "brand": "CHAGEE"
+      },
+      {
+        "ad_id": "ad_103",
+        "campaign_id": "campaign_22",
+        "ad_copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+        "cta": null,
+        "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+        "ad_source": "campaign",
+        "brand": "CHAGEE"
+      },
+      {
+        "ad_id": "ad_104",
+        "campaign_id": "campaign_22",
+        "ad_copy": "A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup",
+        "cta": null,
+        "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+        "ad_source": "campaign",
+        "brand": "CHAGEE"
+      },
+      {
+        "ad_id": "ad_105",
+        "campaign_id": "campaign_22",
+        "ad_copy": "🪄TRIPLE MINT JOY ❄️ Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở lại Gong Cha!",
+        "cta": null,
+        "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+        "ad_source": "peer",
+        "brand": "Gong cha Vietnam"
+      },
+      {
+        "ad_id": "ad_106",
+        "campaign_id": "campaign_22",
+        "ad_copy": "A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup",
+        "cta": "Learn More",
+        "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-02.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+        "ad_source": "campaign",
+        "brand": "CHAGEE"
+      },
+      {
+        "ad_id": "ad_175",
+        "campaign_id": "campaign_22",
+        "ad_copy": "Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+        "cta": null,
+        "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "ad_source": "campaign",
+        "brand": "CHAGEE"
+      },
+      {
+        "ad_id": "ad_176",
+        "campaign_id": "campaign_22",
+        "ad_copy": "Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+        "cta": "Learn More",
+        "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "ad_source": "campaign",
+        "brand": "CHAGEE"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2070",
+        "scope_id": "scope_1160",
+        "delivery_date": "2026-06-17",
+        "impressions": 47123,
+        "clicks": 1158,
+        "interactions": 1723,
+        "video_starts": null,
+        "spend_usd": 774.72,
+        "ad_id": "ad_101",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_22",
+        "request_campaign_id": "campaign_22"
+      },
+      {
+        "delivery_id": "delivery_2071",
+        "scope_id": "scope_1158",
+        "delivery_date": "2026-06-24",
+        "impressions": 35968,
+        "clicks": 912,
+        "interactions": 1184,
+        "video_starts": null,
+        "spend_usd": 621.28,
+        "ad_id": "ad_102",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_22",
+        "request_campaign_id": "campaign_22"
+      },
+      {
+        "delivery_id": "delivery_2068",
+        "scope_id": "scope_1159",
+        "delivery_date": "2026-07-15",
+        "impressions": 45480,
+        "clicks": 560,
+        "interactions": 792,
+        "video_starts": null,
+        "spend_usd": 657.76,
+        "ad_id": "ad_102",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_22",
+        "request_campaign_id": "campaign_22"
+      },
+      {
+        "delivery_id": "delivery_2069",
+        "scope_id": "scope_1159",
+        "delivery_date": "2026-07-15",
+        "impressions": 48314,
+        "clicks": 1317,
+        "interactions": 1839,
+        "video_starts": null,
+        "spend_usd": 657.76,
+        "ad_id": "ad_101",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_22",
+        "request_campaign_id": "campaign_22"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4345",
+        "delivery_id": "delivery_2068",
+        "event": "featured_drink_order_placed",
+        "stage": "funnel",
+        "count": 230,
+        "reported_on": "2026-07-16",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4351",
+        "delivery_id": "delivery_2068",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 560,
+        "reported_on": "2026-07-16",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-07-09 through 2026-07-15."
+      },
+      {
+        "report_id": "outcome-report_4346",
+        "delivery_id": "delivery_2068",
+        "event": "fulfilled_paid_featured_tiramisu_drink_order",
+        "stage": "outcome",
+        "count": 152,
+        "reported_on": "2026-07-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4347",
+        "delivery_id": "delivery_2069",
+        "event": "featured_drink_order_placed",
+        "stage": "funnel",
+        "count": 432,
+        "reported_on": "2026-07-16",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4348",
+        "delivery_id": "delivery_2069",
+        "event": "fulfilled_paid_featured_tiramisu_drink_order",
+        "stage": "outcome",
+        "count": 120,
+        "reported_on": "2026-07-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4349",
+        "delivery_id": "delivery_2070",
+        "event": "featured_drink_order_placed",
+        "stage": "funnel",
+        "count": 495,
+        "reported_on": "2026-06-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4350",
+        "delivery_id": "delivery_2070",
+        "event": "fulfilled_paid_featured_tiramisu_drink_order",
+        "stage": "outcome",
+        "count": 232,
+        "reported_on": "2026-06-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4352",
+        "delivery_id": "delivery_2071",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 912,
+        "reported_on": "2026-06-25",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks pooled across the outreach and retail placements. Reporting window 2026-06-18 through 2026-06-24."
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_2122",
+        "delivery_id": "delivery_2068",
+        "metric": "paid_pickup_cancellation_rate",
+        "numerator": 10,
+        "denominator": 230,
+        "window_days": 3,
+        "reported_on": "2026-07-19",
+        "settles_on": null,
+        "review_window_ends_on": "2026-07-18"
+      },
+      {
+        "report_id": "secondary-report_2123",
+        "delivery_id": "delivery_2069",
+        "metric": "paid_pickup_cancellation_rate",
+        "numerator": 24,
+        "denominator": 432,
+        "window_days": 3,
+        "reported_on": "2026-07-19",
+        "settles_on": null,
+        "review_window_ends_on": "2026-07-18"
+      },
+      {
+        "report_id": "secondary-report_2124",
+        "delivery_id": "delivery_2070",
+        "metric": "paid_pickup_cancellation_rate",
+        "numerator": 25,
+        "denominator": 495,
+        "window_days": 3,
+        "reported_on": "2026-06-22",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-20"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_1160"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.34,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.05,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_1158"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "unavailable",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_1159"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 4.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_1159"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.48,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_190",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1160"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.05,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1158"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+        "reason": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop."
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_190",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_1158",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_1159",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_1160",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_2070",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2071",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2068",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2069",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_4346",
+        "detail": "fulfilled_paid_featured_tiramisu_drink_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4348",
+        "detail": "fulfilled_paid_featured_tiramisu_drink_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4350",
+        "detail": "fulfilled_paid_featured_tiramisu_drink_order outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_2122",
+        "detail": "paid_pickup_cancellation_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2123",
+        "detail": "paid_pickup_cancellation_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2124",
+        "detail": "paid_pickup_cancellation_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "CHAGEE: Objective cost_per_outcome uses qualifying event fulfilled_paid_featured_tiramisu_drink_order; unverified placements remain unfunded. Unallocated USD 0.00 remains after rollout."
+  }
+}

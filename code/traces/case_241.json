@@ -1,0 +1,681 @@
+{
+  "case_id": "case_241",
+  "request": {
+    "campaign_id": "campaign_05",
+    "as_of": "2026-02-20",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_intended_guide_download",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "fallback_invalid_response",
+    "planner_failure": {
+      "type": "ValidationError",
+      "schema_path": "properties/test_ideas/items/properties/arms/items/type",
+      "validator": "type"
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_1186",
+      "scope_1187"
+    ],
+    "ads": [
+      "ad_149",
+      "ad_150",
+      "ad_210",
+      "ad_211",
+      "ad_24",
+      "ad_25",
+      "ad_26",
+      "ad_27"
+    ],
+    "deliveries": [
+      "delivery_2109",
+      "delivery_2107",
+      "delivery_2108"
+    ],
+    "outcomes": [
+      "outcome-report_4426",
+      "outcome-report_4427",
+      "outcome-report_5254",
+      "outcome-report_4428",
+      "outcome-report_4429",
+      "outcome-report_5255",
+      "outcome-report_4430",
+      "outcome-report_4431"
+    ],
+    "secondary": [
+      "secondary-report_2155",
+      "secondary-report_2156",
+      "secondary-report_2157"
+    ],
+    "comparisons": [
+      "ab-test_241",
+      "ab-test_241"
+    ],
+    "video_segments": [],
+    "ad_limits": [
+      "ad-limit_880",
+      "ad-limit_877",
+      "ad-limit_879",
+      "ad-limit_875"
+    ]
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_1186",
+        "case_id": "case_241",
+        "country": "US",
+        "region": "United States",
+        "audience": "Engineering managers planning an API governance review",
+        "platform": "LinkedIn",
+        "channel": "linkedin_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "25-44",
+        "eligible": true,
+        "max_spend_usd": 140.0
+      },
+      {
+        "scope_id": "scope_1187",
+        "case_id": "case_241",
+        "country": "CA",
+        "region": "Canada",
+        "audience": "Engineering managers planning an API governance review",
+        "platform": "LinkedIn",
+        "channel": "linkedin_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-CA",
+        "age_band": "25-44",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_149",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Find out who owns each API before your next platform review.\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_150",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Find out who owns each API before your next platform review.\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+        "cta": "Learn More",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_210",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Download the assigned Postman guide to managing API sprawl.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_211",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Download the assigned Postman guide to managing API sprawl.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_24",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_25",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_26",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Short-term efficiency leads to long-term API debt. Learn how to avoid API sprawl, broken governance, and breaking changes that surprise everyone.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_27",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Platform engineering leaders! This playbook demonstrates how short-term efficiency creates long-term debt, resulting in multiple implementations to maintain, governance that developers avoid, and breaking changes",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2109",
+        "scope_id": "scope_1187",
+        "delivery_date": "2025-11-17",
+        "impressions": 43124,
+        "clicks": 1947,
+        "interactions": 2417,
+        "video_starts": null,
+        "spend_usd": 602.98,
+        "ad_id": "ad_26",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_05",
+        "request_campaign_id": "campaign_05"
+      },
+      {
+        "delivery_id": "delivery_2107",
+        "scope_id": "scope_1186",
+        "delivery_date": "2025-11-21",
+        "impressions": 31402,
+        "clicks": 821,
+        "interactions": 1067,
+        "video_starts": null,
+        "spend_usd": 558.46,
+        "ad_id": "ad_211",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_05",
+        "request_campaign_id": "campaign_05"
+      },
+      {
+        "delivery_id": "delivery_2108",
+        "scope_id": "scope_1186",
+        "delivery_date": "2025-11-21",
+        "impressions": 25901,
+        "clicks": 638,
+        "interactions": 806,
+        "video_starts": null,
+        "spend_usd": 558.46,
+        "ad_id": "ad_210",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_05",
+        "request_campaign_id": "campaign_05"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4426",
+        "delivery_id": "delivery_2107",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 360,
+        "reported_on": "2025-12-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4427",
+        "delivery_id": "delivery_2107",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 133,
+        "reported_on": "2025-12-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5254",
+        "delivery_id": "delivery_2107",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 68,
+        "reported_on": "2026-02-20",
+        "settles_on": null,
+        "measurement_definition": "Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule."
+      },
+      {
+        "report_id": "outcome-report_4428",
+        "delivery_id": "delivery_2108",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 289,
+        "reported_on": "2025-12-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4429",
+        "delivery_id": "delivery_2108",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 133,
+        "reported_on": "2025-12-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5255",
+        "delivery_id": "delivery_2108",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 92,
+        "reported_on": "2026-02-20",
+        "settles_on": null,
+        "measurement_definition": "Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule."
+      },
+      {
+        "report_id": "outcome-report_4430",
+        "delivery_id": "delivery_2109",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 931,
+        "reported_on": "2025-11-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4431",
+        "delivery_id": "delivery_2109",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 175,
+        "reported_on": "2025-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_2155",
+        "delivery_id": "delivery_2107",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 20,
+        "denominator": 360,
+        "window_days": 3,
+        "reported_on": "2025-12-07",
+        "settles_on": null,
+        "review_window_ends_on": "2025-11-24"
+      },
+      {
+        "report_id": "secondary-report_2156",
+        "delivery_id": "delivery_2108",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 17,
+        "denominator": 289,
+        "window_days": 3,
+        "reported_on": "2025-12-06",
+        "settles_on": null,
+        "review_window_ends_on": "2025-11-24"
+      },
+      {
+        "report_id": "secondary-report_2157",
+        "delivery_id": "delivery_2109",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 56,
+        "denominator": 931,
+        "window_days": 3,
+        "reported_on": "2025-11-20",
+        "settles_on": null,
+        "review_window_ends_on": "2025-11-20"
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_241",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_2107",
+        "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2107 and its ad ID.",
+        "changed_element": "The planned comparison changed the presentation. The handoff confirms a different advertised PDF edition and destination. Use the served ad catalog and export to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. The destination was chosen for the edition in the delivered asset.",
+        "reported_on": "2026-02-19"
+      },
+      {
+        "comparison_id": "ab-test_241",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_2108",
+        "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2108 and its ad ID.",
+        "changed_element": "The planned comparison changed the presentation. The handoff confirms a different advertised PDF edition and destination. Use the served ad catalog and export to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. The destination was chosen for the edition in the delivered asset.",
+        "reported_on": "2026-02-19"
+      }
+    ],
+    "video_segments": [],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_880",
+        "scope_id": "scope_1186",
+        "ad_id": "ad_210",
+        "max_spend_usd": 140.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-02-19",
+        "reported_on": "2026-02-19",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "limit_id": "ad-limit_877",
+        "scope_id": "scope_1186",
+        "ad_id": "ad_210",
+        "max_spend_usd": 140.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-02-17",
+        "reported_on": "2026-02-17",
+        "reason": "Preliminary slot spec superseded by the signed handoff. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork."
+      },
+      {
+        "limit_id": "ad-limit_879",
+        "scope_id": "scope_1186",
+        "ad_id": "ad_211",
+        "max_spend_usd": 140.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-02-19",
+        "reported_on": "2026-02-19",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "limit_id": "ad-limit_875",
+        "scope_id": "scope_1186",
+        "ad_id": "ad_211",
+        "max_spend_usd": 140.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-02-17",
+        "reported_on": "2026-02-17",
+        "reason": "Preliminary slot spec superseded by the signed handoff. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork."
+      }
+    ]
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_26",
+      "scope": {
+        "scope_id": "scope_1187"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.45,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 6.02,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_211",
+      "scope": {
+        "scope_id": "scope_1186"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_210",
+      "scope": {
+        "scope_id": "scope_1186"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.07,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_241",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_26",
+        "scope": {
+          "scope_id": "scope_1187"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_211",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_210",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Download the assigned Postman guide to managing API sprawl.",
+        "reason": "Download the assigned Postman guide to managing API sprawl."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_241",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. The handoff confirms a different advertised PDF edition and destination. Use the served ad catalog and export to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. The destination was chosen for the edition in the delivered asset."
+        ],
+        "finding": "[{\"comparison_id\":\"ab-test_241\",\"arm_id\":\"arm_01\",\"delivery_ids\":[\"delivery_2107\"],\"pooling_supported\":true,\"spend_usd\":558.46,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.21264705882353,\"unit\":\"USD\",\"status\":\"confirmed\",\"spend_usd\":558.46,\"qualifying_outcomes\":68},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.555555555555555,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"numerator\":20,\"denominator\":360,\"meets_limit\":true}},{\"comparison_id\":\"ab-test_241\",\"arm_id\":\"arm_02\",\"delivery_ids\":[\"delivery_2108\"],\"pooling_supported\":true,\"spend_usd\":558.46,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.0702173913043485,\"unit\":\"USD\",\"status\":\"confirmed\",\"spend_usd\":558.46,\"qualifying_outcomes\":92},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.882352941176471,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"numerator\":17,\"denominator\":289,\"meets_limit\":true}}]"
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad variant ad_26",
+          "ad variant ad_26 with the requested change"
+        ],
+        "varied": [
+          "The requested test change"
+        ],
+        "held_fixed": [
+          "Audience",
+          "placement",
+          "offer",
+          "budget per arm"
+        ],
+        "decision_rule": "Adopt the variant only if cost_per_outcome improves and failed_guide_delivery_rate meets <= 8% after both arms are confirmed."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_241",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_1186",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_1187",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_2109",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2107",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2108",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_4427",
+        "detail": "unique_confirmed_intended_guide_download outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_5254",
+        "detail": "unique_confirmed_intended_guide_download outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4429",
+        "detail": "unique_confirmed_intended_guide_download outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_5255",
+        "detail": "unique_confirmed_intended_guide_download outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4431",
+        "detail": "unique_confirmed_intended_guide_download outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_2155",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2156",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2157",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad-limit_880",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_877",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_879",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_875",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ab-test_241",
+        "detail": "Completed comparison design and arm assignment."
+      },
+      {
+        "source_id": "ad_210",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "Postman: Objective cost_per_outcome uses qualifying event unique_confirmed_intended_guide_download; unverified placements remain unfunded. Unallocated USD 0.00 remains after rollout."
+  }
+}

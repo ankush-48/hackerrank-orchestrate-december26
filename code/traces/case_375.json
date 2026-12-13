@@ -1,0 +1,473 @@
+{
+  "case_id": "case_375",
+  "request": {
+    "campaign_id": "campaign_24",
+    "as_of": "2026-02-04",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_published_working_project",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "fallback_invalid_response",
+    "planner_failure": {
+      "type": "ValidationError",
+      "schema_path": "properties/test_ideas/items/properties/arms/items/type",
+      "validator": "type"
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_1415",
+      "scope_1416"
+    ],
+    "ads": [
+      "ad_113",
+      "ad_114",
+      "ad_115",
+      "ad_116",
+      "ad_179",
+      "ad_180",
+      "ad_198",
+      "ad_199"
+    ],
+    "deliveries": [
+      "delivery_2420",
+      "delivery_2421"
+    ],
+    "outcomes": [
+      "outcome-report_5075",
+      "outcome-report_5076",
+      "outcome-report_5077",
+      "outcome-report_5078"
+    ],
+    "secondary": [
+      "secondary-report_2431",
+      "secondary-report_2432"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": [
+      "ad-limit_554",
+      "ad-limit_553",
+      "ad-limit_555"
+    ]
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_1415",
+        "case_id": "case_375",
+        "country": "US",
+        "region": "Northeast",
+        "audience": "New Lovable users with a draft they have yet to publish",
+        "platform": "YouTube",
+        "channel": "youtube_in_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 110.0
+      },
+      {
+        "scope_id": "scope_1416",
+        "case_id": "case_375",
+        "country": "US",
+        "region": "West Coast",
+        "audience": "New Lovable users with a draft they have yet to publish",
+        "platform": "YouTube",
+        "channel": "youtube_in_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 90.0
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_113",
+        "campaign_id": "campaign_24",
+        "ad_copy": "Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
+        "cta": null,
+        "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "ad_source": "campaign",
+        "brand": "Lovable"
+      },
+      {
+        "ad_id": "ad_114",
+        "campaign_id": "campaign_24",
+        "ad_copy": "Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.",
+        "cta": null,
+        "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "ad_source": "campaign",
+        "brand": "Lovable"
+      },
+      {
+        "ad_id": "ad_115",
+        "campaign_id": "campaign_24",
+        "ad_copy": null,
+        "cta": null,
+        "media_path": "media/lovable/tools-that-fit-35s-1553684446562893.mp4",
+        "ad_source": "campaign",
+        "brand": "Lovable"
+      },
+      {
+        "ad_id": "ad_116",
+        "campaign_id": "campaign_24",
+        "ad_copy": null,
+        "cta": null,
+        "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "ad_source": "campaign",
+        "brand": "Lovable"
+      },
+      {
+        "ad_id": "ad_179",
+        "campaign_id": "campaign_24",
+        "ad_copy": "Run the required workflow before publishing your first project.\nReady to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
+        "cta": null,
+        "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "ad_source": "campaign",
+        "brand": "Lovable"
+      },
+      {
+        "ad_id": "ad_180",
+        "campaign_id": "campaign_24",
+        "ad_copy": "Run the required workflow before publishing your first project.\nReady to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
+        "cta": "Learn More",
+        "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "ad_source": "campaign",
+        "brand": "Lovable"
+      },
+      {
+        "ad_id": "ad_198",
+        "campaign_id": "campaign_24",
+        "ad_copy": "Build the assigned starter workflow, check that it works, and verify the URL after you publish.",
+        "cta": null,
+        "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "ad_source": "campaign",
+        "brand": "Lovable"
+      },
+      {
+        "ad_id": "ad_199",
+        "campaign_id": "campaign_24",
+        "ad_copy": "Build the assigned starter workflow, check that it works, and verify the URL after you publish.",
+        "cta": null,
+        "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+        "ad_source": "campaign",
+        "brand": "Lovable"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2420",
+        "scope_id": "scope_1415",
+        "delivery_date": "2025-09-30",
+        "impressions": 65461,
+        "clicks": 1385,
+        "interactions": 1887,
+        "video_starts": 13116,
+        "spend_usd": 664.2,
+        "ad_id": "ad_113",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_24",
+        "request_campaign_id": "campaign_24"
+      },
+      {
+        "delivery_id": "delivery_2421",
+        "scope_id": "scope_1416",
+        "delivery_date": "2025-09-30",
+        "impressions": 66515,
+        "clicks": 2474,
+        "interactions": 3357,
+        "video_starts": 14142,
+        "spend_usd": 664.2,
+        "ad_id": "ad_114",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_24",
+        "request_campaign_id": "campaign_24"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_5075",
+        "delivery_id": "delivery_2420",
+        "event": "starter_project_created",
+        "stage": "funnel",
+        "count": 546,
+        "reported_on": "2025-10-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5076",
+        "delivery_id": "delivery_2420",
+        "event": "verified_first_published_working_project",
+        "stage": "outcome",
+        "count": 102,
+        "reported_on": "2025-10-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5077",
+        "delivery_id": "delivery_2421",
+        "event": "starter_project_created",
+        "stage": "funnel",
+        "count": 564,
+        "reported_on": "2025-10-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5078",
+        "delivery_id": "delivery_2421",
+        "event": "verified_first_published_working_project",
+        "stage": "outcome",
+        "count": 66,
+        "reported_on": "2025-10-04",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_2431",
+        "delivery_id": "delivery_2420",
+        "metric": "post_publish_verification_failure_rate",
+        "numerator": 42,
+        "denominator": 546,
+        "window_days": 3,
+        "reported_on": "2025-10-03",
+        "settles_on": null,
+        "review_window_ends_on": "2025-10-03"
+      },
+      {
+        "report_id": "secondary-report_2432",
+        "delivery_id": "delivery_2421",
+        "metric": "post_publish_verification_failure_rate",
+        "numerator": 42,
+        "denominator": 564,
+        "window_days": 3,
+        "reported_on": "2025-10-03",
+        "settles_on": null,
+        "review_window_ends_on": "2025-10-03"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_554",
+        "scope_id": "scope_1415",
+        "ad_id": "ad_113",
+        "max_spend_usd": 82.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-02-03",
+        "reported_on": "2026-02-03",
+        "reason": "Current signed spend clearance for this placement."
+      },
+      {
+        "limit_id": "ad-limit_553",
+        "scope_id": "scope_1415",
+        "ad_id": "ad_113",
+        "max_spend_usd": 94.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-01-28",
+        "reported_on": "2026-01-28",
+        "reason": "Earlier provisional allocation limit."
+      },
+      {
+        "limit_id": "ad-limit_555",
+        "scope_id": "scope_1416",
+        "ad_id": "ad_114",
+        "max_spend_usd": 63.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-02-03",
+        "reported_on": "2026-02-03",
+        "reason": "Current signed spend clearance for this placement."
+      }
+    ]
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_1415"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.51,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_1416"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.06,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_375",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1415"
+        },
+        "allocation_usd": 82.0
+      }
+    ],
+    "unallocated_budget_usd": 63.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1415"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1416"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.06,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
+        "reason": "Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL."
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_375",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_1415",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_1416",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_2420",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2421",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_5076",
+        "detail": "verified_first_published_working_project outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_5078",
+        "detail": "verified_first_published_working_project outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_2431",
+        "detail": "post_publish_verification_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2432",
+        "detail": "post_publish_verification_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad-limit_554",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_553",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_555",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad_113",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "Lovable: Objective cost_per_outcome uses qualifying event verified_first_published_working_project; unverified placements remain unfunded. Unallocated USD 63.00 remains after rollout. Move additional budget only if another eligible placement confirms a better primary result and passes the same secondary limit."
+  }
+}

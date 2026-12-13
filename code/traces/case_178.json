@@ -1,0 +1,826 @@
+{
+  "case_id": "case_178",
+  "request": {
+    "campaign_id": "campaign_10",
+    "as_of": "2026-08-22",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_ai_factory_guide_download",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_744",
+      "scope_745",
+      "scope_746"
+    ],
+    "ads": [
+      "ad_157",
+      "ad_158",
+      "ad_46",
+      "ad_47",
+      "ad_48",
+      "ad_49"
+    ],
+    "deliveries": [
+      "delivery_1452",
+      "delivery_1453",
+      "delivery_1454",
+      "delivery_1455",
+      "delivery_1456",
+      "delivery_1457"
+    ],
+    "outcomes": [
+      "outcome-report_3054",
+      "outcome-report_3055",
+      "outcome-report_3056",
+      "outcome-report_3057",
+      "outcome-report_3058",
+      "outcome-report_3059",
+      "outcome-report_3060",
+      "outcome-report_3061",
+      "outcome-report_3062",
+      "outcome-report_3063",
+      "outcome-report_3064",
+      "outcome-report_3065"
+    ],
+    "secondary": [
+      "secondary-report_1521",
+      "secondary-report_1522",
+      "secondary-report_1523",
+      "secondary-report_1524",
+      "secondary-report_1525",
+      "secondary-report_1526"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_744",
+        "case_id": "case_178",
+        "country": "US",
+        "region": "Northeast",
+        "audience": "Infrastructure teams pricing their first DGX deployment",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "45-54",
+        "eligible": true,
+        "max_spend_usd": 120.0
+      },
+      {
+        "scope_id": "scope_745",
+        "case_id": "case_178",
+        "country": "US",
+        "region": "Northeast",
+        "audience": "Infrastructure teams pricing their first DGX deployment",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "45-54",
+        "eligible": true,
+        "max_spend_usd": 0.0
+      },
+      {
+        "scope_id": "scope_746",
+        "case_id": "case_178",
+        "country": "US",
+        "region": "West Coast",
+        "audience": "Infrastructure teams pricing their first DGX deployment",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "45-54",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_157",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "cta": "Learn more",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_158",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "cta": "See Details",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_46",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "cta": "Learn more",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_47",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.",
+        "cta": "Download",
+        "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_48",
+        "campaign_id": "campaign_10",
+        "ad_copy": "GPU-driven NVIDIA DGX™ systems with Intel® Xeon® CPUs deliver predictable costs and unmatched AI performance at scale.",
+        "cta": "Download",
+        "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_49",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Build your AI factory on NVIDIA DGX SuperPOD™, powered by GPU-driven NVIDIA DGX™ systems and Intel® Xeon® CPUs.",
+        "cta": "Learn more",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1452",
+        "scope_id": "scope_744",
+        "delivery_date": "2026-06-26",
+        "impressions": 36153,
+        "clicks": 909,
+        "interactions": 1166,
+        "video_starts": null,
+        "spend_usd": 320.44,
+        "ad_id": "ad_46",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_10",
+        "request_campaign_id": "campaign_10"
+      },
+      {
+        "delivery_id": "delivery_1453",
+        "scope_id": "scope_744",
+        "delivery_date": "2026-06-26",
+        "impressions": 23635,
+        "clicks": 733,
+        "interactions": 1131,
+        "video_starts": null,
+        "spend_usd": 320.44,
+        "ad_id": "ad_47",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_10",
+        "request_campaign_id": "campaign_10"
+      },
+      {
+        "delivery_id": "delivery_1454",
+        "scope_id": "scope_745",
+        "delivery_date": "2026-06-26",
+        "impressions": 33062,
+        "clicks": 1882,
+        "interactions": 2222,
+        "video_starts": null,
+        "spend_usd": 320.44,
+        "ad_id": "ad_46",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_10",
+        "request_campaign_id": "campaign_10"
+      },
+      {
+        "delivery_id": "delivery_1455",
+        "scope_id": "scope_745",
+        "delivery_date": "2026-06-26",
+        "impressions": 28656,
+        "clicks": 1333,
+        "interactions": 1698,
+        "video_starts": null,
+        "spend_usd": 320.44,
+        "ad_id": "ad_47",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_10",
+        "request_campaign_id": "campaign_10"
+      },
+      {
+        "delivery_id": "delivery_1456",
+        "scope_id": "scope_746",
+        "delivery_date": "2026-06-26",
+        "impressions": 52765,
+        "clicks": 1461,
+        "interactions": 1955,
+        "video_starts": null,
+        "spend_usd": 854.48,
+        "ad_id": "ad_46",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_10",
+        "request_campaign_id": "campaign_10"
+      },
+      {
+        "delivery_id": "delivery_1457",
+        "scope_id": "scope_746",
+        "delivery_date": "2026-06-26",
+        "impressions": 47583,
+        "clicks": 1383,
+        "interactions": 1973,
+        "video_starts": null,
+        "spend_usd": 605.24,
+        "ad_id": "ad_47",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_10",
+        "request_campaign_id": "campaign_10"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_3054",
+        "delivery_id": "delivery_1452",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 252,
+        "reported_on": "2026-06-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3055",
+        "delivery_id": "delivery_1452",
+        "event": "unique_confirmed_ai_factory_guide_download",
+        "stage": "outcome",
+        "count": 68,
+        "reported_on": "2026-06-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3056",
+        "delivery_id": "delivery_1453",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 192,
+        "reported_on": "2026-06-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3057",
+        "delivery_id": "delivery_1453",
+        "event": "unique_confirmed_ai_factory_guide_download",
+        "stage": "outcome",
+        "count": 36,
+        "reported_on": "2026-06-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3058",
+        "delivery_id": "delivery_1454",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 568,
+        "reported_on": "2026-06-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3059",
+        "delivery_id": "delivery_1454",
+        "event": "unique_confirmed_ai_factory_guide_download",
+        "stage": "outcome",
+        "count": 32,
+        "reported_on": "2026-06-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3060",
+        "delivery_id": "delivery_1455",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 429,
+        "reported_on": "2026-06-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3061",
+        "delivery_id": "delivery_1455",
+        "event": "unique_confirmed_ai_factory_guide_download",
+        "stage": "outcome",
+        "count": 84,
+        "reported_on": "2026-06-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3062",
+        "delivery_id": "delivery_1456",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 172,
+        "reported_on": "2026-06-28",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3063",
+        "delivery_id": "delivery_1456",
+        "event": "unique_confirmed_ai_factory_guide_download",
+        "stage": "outcome",
+        "count": 80,
+        "reported_on": "2026-06-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3064",
+        "delivery_id": "delivery_1457",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 432,
+        "reported_on": "2026-06-28",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3065",
+        "delivery_id": "delivery_1457",
+        "event": "unique_confirmed_ai_factory_guide_download",
+        "stage": "outcome",
+        "count": 116,
+        "reported_on": "2026-06-29",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_1521",
+        "delivery_id": "delivery_1452",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 12,
+        "denominator": 252,
+        "window_days": 3,
+        "reported_on": "2026-07-01",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-29"
+      },
+      {
+        "report_id": "secondary-report_1522",
+        "delivery_id": "delivery_1453",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 12,
+        "denominator": 192,
+        "window_days": 3,
+        "reported_on": "2026-06-30",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-29"
+      },
+      {
+        "report_id": "secondary-report_1523",
+        "delivery_id": "delivery_1454",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 32,
+        "denominator": 568,
+        "window_days": 3,
+        "reported_on": "2026-06-30",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-29"
+      },
+      {
+        "report_id": "secondary-report_1524",
+        "delivery_id": "delivery_1455",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 27,
+        "denominator": 429,
+        "window_days": 3,
+        "reported_on": "2026-06-29",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-29"
+      },
+      {
+        "report_id": "secondary-report_1525",
+        "delivery_id": "delivery_1456",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 12,
+        "denominator": 172,
+        "window_days": 3,
+        "reported_on": "2026-06-29",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-29"
+      },
+      {
+        "report_id": "secondary-report_1526",
+        "delivery_id": "delivery_1457",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 24,
+        "denominator": 432,
+        "window_days": 3,
+        "reported_on": "2026-06-29",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-29"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_744"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.71,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 4.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_744"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.9,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 6.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_745"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.01,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.63,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_745"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.81,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 6.29,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_746"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.68,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 6.98,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_746"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.22,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_178",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_744"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_744"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_744"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_745"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_745"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_746"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_746"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_178",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_744",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_745",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_746",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_1452",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1453",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1454",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1455",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1456",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1457",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_3055",
+        "detail": "unique_confirmed_ai_factory_guide_download outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3057",
+        "detail": "unique_confirmed_ai_factory_guide_download outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3059",
+        "detail": "unique_confirmed_ai_factory_guide_download outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3061",
+        "detail": "unique_confirmed_ai_factory_guide_download outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3063",
+        "detail": "unique_confirmed_ai_factory_guide_download outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3065",
+        "detail": "unique_confirmed_ai_factory_guide_download outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_1521",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1522",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1523",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1524",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1525",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1526",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      }
+    ],
+    "rationale": "NVIDIA: The next spend should back ad_47 in scope_745 because it has the lowest confirmed cost per unique confirmed AI factory guide download among the eligible candidates ($3.81). Its qualified delivery also clears the guardrail, with failed guide delivery rate at 6.29% versus the 8.0% limit. The key breakdown is cost per unique confirmed guide download, with the failed delivery rate as the secondary limit check. Compared with the other eligible options, ad_46 in scope_744 is higher at $4.71, ad_47 in scope_744 is $8.90, and ad_46 in scope_745 is $10.01; all meet the secondary threshold, but none are more efficient than ad_47 in scope_745. Unallocated USD 0.00 remains after rollout."
+  }
+}

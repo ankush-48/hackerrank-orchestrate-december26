@@ -1,0 +1,611 @@
+{
+  "case_id": "case_325",
+  "request": {
+    "campaign_id": "campaign_10",
+    "as_of": "2026-08-23",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_ai_factory_guide_download",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_1237",
+      "scope_1238",
+      "scope_1239"
+    ],
+    "ads": [
+      "ad_157",
+      "ad_158",
+      "ad_46",
+      "ad_47",
+      "ad_48",
+      "ad_49"
+    ],
+    "deliveries": [
+      "delivery_2179",
+      "delivery_2180",
+      "delivery_2177",
+      "delivery_2178"
+    ],
+    "outcomes": [
+      "outcome-report_4578",
+      "outcome-report_4572",
+      "outcome-report_4573",
+      "outcome-report_4574",
+      "outcome-report_4575",
+      "outcome-report_4576",
+      "outcome-report_4577",
+      "outcome-report_4579",
+      "outcome-report_4580"
+    ],
+    "secondary": [
+      "secondary-report_2215",
+      "secondary-report_2216",
+      "secondary-report_2217"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_1237",
+        "case_id": "case_325",
+        "country": "US",
+        "region": "Northeast",
+        "audience": "Data center architects sizing DGX capacity",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": false,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1238",
+        "case_id": "case_325",
+        "country": "US",
+        "region": "Northeast",
+        "audience": "Data center architects sizing DGX capacity",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 120.0
+      },
+      {
+        "scope_id": "scope_1239",
+        "case_id": "case_325",
+        "country": "US",
+        "region": "West Coast",
+        "audience": "Data center architects sizing DGX capacity",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_157",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "cta": "Learn more",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_158",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "cta": "See Details",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_46",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "cta": "Learn more",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_47",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.",
+        "cta": "Download",
+        "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_48",
+        "campaign_id": "campaign_10",
+        "ad_copy": "GPU-driven NVIDIA DGX™ systems with Intel® Xeon® CPUs deliver predictable costs and unmatched AI performance at scale.",
+        "cta": "Download",
+        "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_49",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Build your AI factory on NVIDIA DGX SuperPOD™, powered by GPU-driven NVIDIA DGX™ systems and Intel® Xeon® CPUs.",
+        "cta": "Learn more",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2179",
+        "scope_id": "scope_1239",
+        "delivery_date": "2026-07-15",
+        "impressions": 16233,
+        "clicks": 381,
+        "interactions": 512,
+        "video_starts": null,
+        "spend_usd": 343.17,
+        "ad_id": "ad_47",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_10",
+        "request_campaign_id": "campaign_10"
+      },
+      {
+        "delivery_id": "delivery_2180",
+        "scope_id": "scope_1237",
+        "delivery_date": "2026-07-22",
+        "impressions": 20625,
+        "clicks": 474,
+        "interactions": 954,
+        "video_starts": null,
+        "spend_usd": 275.16,
+        "ad_id": "ad_46",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_10",
+        "request_campaign_id": "campaign_10"
+      },
+      {
+        "delivery_id": "delivery_2177",
+        "scope_id": "scope_1238",
+        "delivery_date": "2026-08-12",
+        "impressions": 19458,
+        "clicks": 333,
+        "interactions": 489,
+        "video_starts": null,
+        "spend_usd": 291.36,
+        "ad_id": "ad_46",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_10",
+        "request_campaign_id": "campaign_10"
+      },
+      {
+        "delivery_id": "delivery_2178",
+        "scope_id": "scope_1238",
+        "delivery_date": "2026-08-12",
+        "impressions": 24054,
+        "clicks": 521,
+        "interactions": 652,
+        "video_starts": null,
+        "spend_usd": 291.36,
+        "ad_id": "ad_47",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_10",
+        "request_campaign_id": "campaign_10"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4578",
+        "delivery_id": "delivery_2177",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 333,
+        "reported_on": "2026-08-13",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-08-06 through 2026-08-12."
+      },
+      {
+        "report_id": "outcome-report_4572",
+        "delivery_id": "delivery_2177",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 98,
+        "reported_on": "2026-08-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4573",
+        "delivery_id": "delivery_2177",
+        "event": "unique_confirmed_ai_factory_guide_download",
+        "stage": "outcome",
+        "count": 60,
+        "reported_on": "2026-08-15",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4574",
+        "delivery_id": "delivery_2178",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 147,
+        "reported_on": "2026-08-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4575",
+        "delivery_id": "delivery_2178",
+        "event": "unique_confirmed_ai_factory_guide_download",
+        "stage": "outcome",
+        "count": 48,
+        "reported_on": "2026-08-15",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4576",
+        "delivery_id": "delivery_2179",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 127,
+        "reported_on": "2026-07-16",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4577",
+        "delivery_id": "delivery_2179",
+        "event": "unique_confirmed_ai_factory_guide_download",
+        "stage": "outcome",
+        "count": 90,
+        "reported_on": "2026-07-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4579",
+        "delivery_id": "delivery_2180",
+        "event": "landing_engaged_session",
+        "stage": "funnel",
+        "count": 84,
+        "reported_on": "2026-07-23",
+        "settles_on": null,
+        "measurement_definition": "Engaged sessions. The final day is a partial export. Reporting window 2026-07-16 through 2026-07-22."
+      },
+      {
+        "report_id": "outcome-report_4580",
+        "delivery_id": "delivery_2180",
+        "event": "landing_page_session",
+        "stage": "funnel",
+        "count": 2193,
+        "reported_on": "2026-07-23",
+        "settles_on": null,
+        "measurement_definition": "Session denominator for this dashboard. The final day is incomplete."
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_2215",
+        "delivery_id": "delivery_2177",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 4,
+        "denominator": 98,
+        "window_days": 3,
+        "reported_on": "2026-08-16",
+        "settles_on": null,
+        "review_window_ends_on": "2026-08-15"
+      },
+      {
+        "report_id": "secondary-report_2216",
+        "delivery_id": "delivery_2178",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 9,
+        "denominator": 147,
+        "window_days": 3,
+        "reported_on": "2026-08-17",
+        "settles_on": null,
+        "review_window_ends_on": "2026-08-15"
+      },
+      {
+        "report_id": "secondary-report_2217",
+        "delivery_id": "delivery_2179",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 7,
+        "denominator": 127,
+        "window_days": 3,
+        "reported_on": "2026-07-20",
+        "settles_on": null,
+        "review_window_ends_on": "2026-07-18"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_1239"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.81,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.51,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_1237"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "unavailable",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_1238"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.86,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 4.08,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_1238"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.07,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 6.12,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_325",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1238"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1239"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1237"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1238"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 4.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1238"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_325",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_1237",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_1238",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_1239",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_2179",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2180",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2177",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2178",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_4573",
+        "detail": "unique_confirmed_ai_factory_guide_download outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4575",
+        "detail": "unique_confirmed_ai_factory_guide_download outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4577",
+        "detail": "unique_confirmed_ai_factory_guide_download outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_2215",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2216",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2217",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      }
+    ],
+    "rationale": "NVIDIA: delivery_2180 is not present in the supplied evidence, so I cannot use it as a confirmed benchmark or compare it directly. Based on the confirmed metrics available for the eligible candidates, ad_46 on scope_1238 is the better spend choice for unique confirmed AI factory guide downloads because its cost per outcome is lower than ad_47 (4.86 USD vs 6.07 USD), and both meet the secondary failed guide delivery rate limit (4.08% and 6.12%, both <= 8%). I would allocate to ad_46 and leave any unallocated budget untouched since no budget amount was provided and no additional evidence supports expanding beyond the confirmed winner. Unallocated USD 0.00 remains after rollout."
+  }
+}

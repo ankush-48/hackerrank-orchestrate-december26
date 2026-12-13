@@ -1,0 +1,836 @@
+{
+  "case_id": "case_255",
+  "request": {
+    "campaign_id": "campaign_13",
+    "as_of": "2026-04-10",
+    "objective": "cost_per_outcome",
+    "success_event": "first_confirmed_two_channel_cross_post",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_797",
+      "scope_798",
+      "scope_799"
+    ],
+    "ads": [
+      "ad_162",
+      "ad_163",
+      "ad_58",
+      "ad_59",
+      "ad_60",
+      "ad_61",
+      "ad_62"
+    ],
+    "deliveries": [
+      "delivery_1539",
+      "delivery_1540",
+      "delivery_1541",
+      "delivery_1542",
+      "delivery_1543",
+      "delivery_1544"
+    ],
+    "outcomes": [
+      "outcome-report_3235",
+      "outcome-report_3236",
+      "outcome-report_3237",
+      "outcome-report_3238",
+      "outcome-report_3239",
+      "outcome-report_3240",
+      "outcome-report_3241",
+      "outcome-report_3242",
+      "outcome-report_3243",
+      "outcome-report_3244",
+      "outcome-report_3245",
+      "outcome-report_3246"
+    ],
+    "secondary": [
+      "secondary-report_1608",
+      "secondary-report_1609",
+      "secondary-report_1610",
+      "secondary-report_1611",
+      "secondary-report_1612",
+      "secondary-report_1613"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_797",
+        "case_id": "case_255",
+        "country": "US",
+        "region": "US Eastern",
+        "audience": "Small teams with a launch post saved in their workspace",
+        "platform": "Fanout",
+        "channel": "onboarding_after_channel_connection",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "25-44",
+        "eligible": false,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_798",
+        "case_id": "case_255",
+        "country": "US",
+        "region": "US Eastern",
+        "audience": "Small teams with a launch post saved in their workspace",
+        "platform": "Fanout",
+        "channel": "dashboard_before_channel_connection",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "25-44",
+        "eligible": true,
+        "max_spend_usd": 135.0
+      },
+      {
+        "scope_id": "scope_799",
+        "case_id": "case_255",
+        "country": "US",
+        "region": "US Pacific",
+        "audience": "Small teams with a launch post saved in their workspace",
+        "platform": "Fanout",
+        "channel": "workspace_prompt",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "25-44",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_162",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_163",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+        "cta": "Learn More",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_58",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule a test post\nOpen on the calendar",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_59",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule a test post\nOpen on the calendar\nScheduling checklist",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_60",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule a test post\nOpen on the scheduled post preview",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_61",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_62",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1539",
+        "scope_id": "scope_797",
+        "delivery_date": "2026-03-23",
+        "impressions": 31440,
+        "clicks": 728,
+        "interactions": 884,
+        "video_starts": null,
+        "spend_usd": 256.68,
+        "ad_id": "ad_58",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_13",
+        "request_campaign_id": "campaign_13"
+      },
+      {
+        "delivery_id": "delivery_1540",
+        "scope_id": "scope_797",
+        "delivery_date": "2026-03-23",
+        "impressions": 30638,
+        "clicks": 744,
+        "interactions": 956,
+        "video_starts": null,
+        "spend_usd": 256.68,
+        "ad_id": "ad_61",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_13",
+        "request_campaign_id": "campaign_13"
+      },
+      {
+        "delivery_id": "delivery_1541",
+        "scope_id": "scope_798",
+        "delivery_date": "2026-03-23",
+        "impressions": 36773,
+        "clicks": 852,
+        "interactions": 1084,
+        "video_starts": null,
+        "spend_usd": 256.68,
+        "ad_id": "ad_58",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_13",
+        "request_campaign_id": "campaign_13"
+      },
+      {
+        "delivery_id": "delivery_1542",
+        "scope_id": "scope_798",
+        "delivery_date": "2026-03-23",
+        "impressions": 21717,
+        "clicks": 732,
+        "interactions": 880,
+        "video_starts": null,
+        "spend_usd": 256.68,
+        "ad_id": "ad_61",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_13",
+        "request_campaign_id": "campaign_13"
+      },
+      {
+        "delivery_id": "delivery_1543",
+        "scope_id": "scope_799",
+        "delivery_date": "2026-03-23",
+        "impressions": 47580,
+        "clicks": 1524,
+        "interactions": 1736,
+        "video_starts": null,
+        "spend_usd": 684.52,
+        "ad_id": "ad_58",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_13",
+        "request_campaign_id": "campaign_13"
+      },
+      {
+        "delivery_id": "delivery_1544",
+        "scope_id": "scope_799",
+        "delivery_date": "2026-03-23",
+        "impressions": 52477,
+        "clicks": 1988,
+        "interactions": 2396,
+        "video_starts": null,
+        "spend_usd": 484.84,
+        "ad_id": "ad_61",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_13",
+        "request_campaign_id": "campaign_13"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_3235",
+        "delivery_id": "delivery_1539",
+        "event": "announcement_scheduled",
+        "stage": "funnel",
+        "count": 309,
+        "reported_on": "2026-03-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3236",
+        "delivery_id": "delivery_1539",
+        "event": "first_confirmed_two_channel_cross_post",
+        "stage": "outcome",
+        "count": 76,
+        "reported_on": "2026-03-26",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3237",
+        "delivery_id": "delivery_1540",
+        "event": "announcement_scheduled",
+        "stage": "funnel",
+        "count": 228,
+        "reported_on": "2026-03-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3238",
+        "delivery_id": "delivery_1540",
+        "event": "first_confirmed_two_channel_cross_post",
+        "stage": "outcome",
+        "count": 44,
+        "reported_on": "2026-03-26",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3239",
+        "delivery_id": "delivery_1541",
+        "event": "announcement_scheduled",
+        "stage": "funnel",
+        "count": 256,
+        "reported_on": "2026-03-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3240",
+        "delivery_id": "delivery_1541",
+        "event": "first_confirmed_two_channel_cross_post",
+        "stage": "outcome",
+        "count": 40,
+        "reported_on": "2026-03-26",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3241",
+        "delivery_id": "delivery_1542",
+        "event": "announcement_scheduled",
+        "stage": "funnel",
+        "count": 324,
+        "reported_on": "2026-03-24",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3242",
+        "delivery_id": "delivery_1542",
+        "event": "first_confirmed_two_channel_cross_post",
+        "stage": "outcome",
+        "count": 92,
+        "reported_on": "2026-03-26",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3243",
+        "delivery_id": "delivery_1543",
+        "event": "announcement_scheduled",
+        "stage": "funnel",
+        "count": 448,
+        "reported_on": "2026-03-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3244",
+        "delivery_id": "delivery_1543",
+        "event": "first_confirmed_two_channel_cross_post",
+        "stage": "outcome",
+        "count": 88,
+        "reported_on": "2026-03-26",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3245",
+        "delivery_id": "delivery_1544",
+        "event": "announcement_scheduled",
+        "stage": "funnel",
+        "count": 632,
+        "reported_on": "2026-03-26",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3246",
+        "delivery_id": "delivery_1544",
+        "event": "first_confirmed_two_channel_cross_post",
+        "stage": "outcome",
+        "count": 124,
+        "reported_on": "2026-03-26",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_1608",
+        "delivery_id": "delivery_1539",
+        "metric": "two_channel_publication_failure_rate",
+        "numerator": 30,
+        "denominator": 309,
+        "window_days": 3,
+        "reported_on": "2026-03-27",
+        "settles_on": null,
+        "review_window_ends_on": "2026-03-26"
+      },
+      {
+        "report_id": "secondary-report_1609",
+        "delivery_id": "delivery_1540",
+        "metric": "two_channel_publication_failure_rate",
+        "numerator": 24,
+        "denominator": 228,
+        "window_days": 3,
+        "reported_on": "2026-03-28",
+        "settles_on": null,
+        "review_window_ends_on": "2026-03-26"
+      },
+      {
+        "report_id": "secondary-report_1610",
+        "delivery_id": "delivery_1541",
+        "metric": "two_channel_publication_failure_rate",
+        "numerator": 24,
+        "denominator": 256,
+        "window_days": 3,
+        "reported_on": "2026-03-27",
+        "settles_on": null,
+        "review_window_ends_on": "2026-03-26"
+      },
+      {
+        "report_id": "secondary-report_1611",
+        "delivery_id": "delivery_1542",
+        "metric": "two_channel_publication_failure_rate",
+        "numerator": 32,
+        "denominator": 324,
+        "window_days": 3,
+        "reported_on": "2026-03-28",
+        "settles_on": null,
+        "review_window_ends_on": "2026-03-26"
+      },
+      {
+        "report_id": "secondary-report_1612",
+        "delivery_id": "delivery_1543",
+        "metric": "two_channel_publication_failure_rate",
+        "numerator": 40,
+        "denominator": 448,
+        "window_days": 3,
+        "reported_on": "2026-03-27",
+        "settles_on": null,
+        "review_window_ends_on": "2026-03-26"
+      },
+      {
+        "report_id": "secondary-report_1613",
+        "delivery_id": "delivery_1544",
+        "metric": "two_channel_publication_failure_rate",
+        "numerator": 60,
+        "denominator": 632,
+        "window_days": 3,
+        "reported_on": "2026-03-27",
+        "settles_on": null,
+        "review_window_ends_on": "2026-03-26"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_797"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.38,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 9.71,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_797"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.83,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 10.53,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_798"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.42,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 9.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_798"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.79,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 9.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_799"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.78,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 8.93,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_799"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.91,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 9.49,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_255",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_798"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_797"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_797"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_798"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_798"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_799"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_799"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.91,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_255",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_797",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_798",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_799",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_1539",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1540",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1541",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1542",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1543",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1544",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_3236",
+        "detail": "first_confirmed_two_channel_cross_post outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3238",
+        "detail": "first_confirmed_two_channel_cross_post outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3240",
+        "detail": "first_confirmed_two_channel_cross_post outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3242",
+        "detail": "first_confirmed_two_channel_cross_post outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3244",
+        "detail": "first_confirmed_two_channel_cross_post outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3246",
+        "detail": "first_confirmed_two_channel_cross_post outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_1608",
+        "detail": "two_channel_publication_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1609",
+        "detail": "two_channel_publication_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1610",
+        "detail": "two_channel_publication_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1611",
+        "detail": "two_channel_publication_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1612",
+        "detail": "two_channel_publication_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1613",
+        "detail": "two_channel_publication_failure_rate numerator, denominator, and review window."
+      }
+    ],
+    "rationale": "Fanout: The most efficient qualified delivery is ad_61 in scope_798, with a confirmed cost per first confirmed cross-post of $2.79 versus $6.42 for ad_58 in the same scope. Both meet the secondary guardrail because two-channel publication failure rate is at or below 12% for each, so the spend should favor the lower-cost qualified option. The breakdown that matters is scope: the efficiency gap is within scope_798, where ad_61 is substantially cheaper while still qualifying on the failure-rate limit. Since only one eligible lower-cost candidate is provided, the next spend should go to ad_61; no additional allocation is justified from the supplied evidence. Unallocated USD 0.00 remains after rollout."
+  }
+}

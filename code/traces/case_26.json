@@ -1,0 +1,2417 @@
+{
+  "case_id": "case_26",
+  "request": {
+    "campaign_id": "campaign_25",
+    "as_of": "2026-07-23",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_soundgear_clips_order",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "cache_miss_fallback",
+    "planner_status": "warm",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_107",
+      "scope_113",
+      "scope_56",
+      "scope_70"
+    ],
+    "ads": [
+      "ad_117",
+      "ad_118",
+      "ad_119",
+      "ad_120",
+      "ad_121",
+      "ad_122",
+      "ad_181",
+      "ad_200",
+      "ad_201"
+    ],
+    "deliveries": [
+      "delivery_423",
+      "delivery_424",
+      "delivery_432",
+      "delivery_435",
+      "delivery_436",
+      "delivery_421",
+      "delivery_422",
+      "delivery_427",
+      "delivery_429",
+      "delivery_431",
+      "delivery_434",
+      "delivery_425",
+      "delivery_426",
+      "delivery_428",
+      "delivery_430",
+      "delivery_433"
+    ],
+    "outcomes": [
+      "outcome-report_841",
+      "outcome-report_842",
+      "outcome-report_843",
+      "outcome-report_844",
+      "outcome-report_845",
+      "outcome-report_846",
+      "outcome-report_847",
+      "outcome-report_848",
+      "outcome-report_849",
+      "outcome-report_850",
+      "outcome-report_851",
+      "outcome-report_852",
+      "outcome-report_853",
+      "outcome-report_854",
+      "outcome-report_855",
+      "outcome-report_856",
+      "outcome-report_857",
+      "outcome-report_858",
+      "outcome-report_859",
+      "outcome-report_860",
+      "outcome-report_861",
+      "outcome-report_862",
+      "outcome-report_863",
+      "outcome-report_864",
+      "outcome-report_865",
+      "outcome-report_866",
+      "outcome-report_867",
+      "outcome-report_868",
+      "outcome-report_869",
+      "outcome-report_870",
+      "outcome-report_871",
+      "outcome-report_872"
+    ],
+    "secondary": [
+      "secondary-report_470",
+      "secondary-report_471",
+      "secondary-report_472",
+      "secondary-report_474",
+      "secondary-report_475",
+      "secondary-report_476",
+      "secondary-report_477",
+      "secondary-report_478",
+      "secondary-report_479",
+      "secondary-report_480",
+      "secondary-report_481",
+      "secondary-report_483",
+      "secondary-report_484",
+      "secondary-report_485",
+      "secondary-report_486",
+      "secondary-report_487"
+    ],
+    "comparisons": [],
+    "video_segments": [
+      "video-segment_299",
+      "video-segment_300",
+      "video-segment_301",
+      "video-segment_302",
+      "video-segment_303",
+      "video-segment_304",
+      "video-segment_305",
+      "video-segment_306",
+      "video-segment_307",
+      "video-segment_308",
+      "video-segment_309",
+      "video-segment_310",
+      "video-segment_311",
+      "video-segment_312",
+      "video-segment_313",
+      "video-segment_314",
+      "video-segment_315",
+      "video-segment_316",
+      "video-segment_317",
+      "video-segment_318",
+      "video-segment_319",
+      "video-segment_320",
+      "video-segment_321",
+      "video-segment_322",
+      "video-segment_323",
+      "video-segment_324",
+      "video-segment_325",
+      "video-segment_326",
+      "video-segment_327",
+      "video-segment_328",
+      "video-segment_329",
+      "video-segment_330"
+    ],
+    "ad_limits": [
+      "ad-limit_06"
+    ]
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_107",
+        "case_id": "case_26",
+        "country": "JP",
+        "region": "Osaka",
+        "audience": "commuters comparing open-ear headphones",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "ja-JP",
+        "age_band": "20–49",
+        "eligible": false,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_113",
+        "case_id": "case_26",
+        "country": "US",
+        "region": "California",
+        "audience": "eligible Soundgear Clips shoppers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 87.0
+      },
+      {
+        "scope_id": "scope_56",
+        "case_id": "case_26",
+        "country": "ZA",
+        "region": "Cape Town",
+        "audience": "shoppers comparing earbuds for outdoor exercise",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-ZA",
+        "age_band": "25–44",
+        "eligible": false,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_70",
+        "case_id": "case_26",
+        "country": "US",
+        "region": "Florida",
+        "audience": "eligible Soundgear Clips shoppers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 105.0
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_117",
+        "campaign_id": "campaign_25",
+        "ad_copy": "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "ad_source": "campaign",
+        "brand": "JBL"
+      },
+      {
+        "ad_id": "ad_118",
+        "campaign_id": "campaign_25",
+        "ad_copy": "Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "ad_source": "campaign",
+        "brand": "JBL"
+      },
+      {
+        "ad_id": "ad_119",
+        "campaign_id": "campaign_25",
+        "ad_copy": "🎨Open-ear and on-trend. AeroClip 2 pairs the clearest calls with a look for every outfit. Calls Clear, Looks Fire Style meets clarity.",
+        "cta": "Shop now",
+        "media_path": "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+        "ad_source": "peer",
+        "brand": "Anker soundcore"
+      },
+      {
+        "ad_id": "ad_120",
+        "campaign_id": "campaign_25",
+        "ad_copy": "Somehow this turned into sister training camp 😭 @jblaudio Soundgear Clips keeping the vibes up #JBLPartner Kyra Megan Green",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "ad_source": "campaign",
+        "brand": "JBL"
+      },
+      {
+        "ad_id": "ad_121",
+        "campaign_id": "campaign_25",
+        "ad_copy": "Long distance sisters = saying yes to any excuse to be together 🥹 Grateful she’s always down for the adventure!!",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "ad_source": "campaign",
+        "brand": "JBL"
+      },
+      {
+        "ad_id": "ad_122",
+        "campaign_id": "campaign_25",
+        "ad_copy": "The world's clearest open-ear clip-on earbuds for calls, Mrwhosetheboss Tested. Anker soundcore AeroClip 2 Clear calls, open ears.",
+        "cta": "Shop now",
+        "media_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+        "ad_source": "peer",
+        "brand": "Anker soundcore"
+      },
+      {
+        "ad_id": "ad_181",
+        "campaign_id": "campaign_25",
+        "ad_copy": "See how the clip sits around your ear before choosing a pair.\nCurious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "ad_source": "campaign",
+        "brand": "JBL"
+      },
+      {
+        "ad_id": "ad_200",
+        "campaign_id": "campaign_25",
+        "ad_copy": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "ad_source": "campaign",
+        "brand": "JBL"
+      },
+      {
+        "ad_id": "ad_201",
+        "campaign_id": "campaign_25",
+        "ad_copy": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "ad_source": "campaign",
+        "brand": "JBL"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_423",
+        "scope_id": "scope_113",
+        "delivery_date": "2026-07-10",
+        "impressions": 4640,
+        "clicks": 101,
+        "interactions": 125,
+        "video_starts": 680,
+        "spend_usd": 82.0,
+        "ad_id": "ad_117",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_25",
+        "request_campaign_id": "campaign_25"
+      },
+      {
+        "delivery_id": "delivery_424",
+        "scope_id": "scope_113",
+        "delivery_date": "2026-07-10",
+        "impressions": 3785,
+        "clicks": 154,
+        "interactions": 160,
+        "video_starts": 943,
+        "spend_usd": 56.0,
+        "ad_id": "ad_118",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_25",
+        "request_campaign_id": "campaign_25"
+      },
+      {
+        "delivery_id": "delivery_432",
+        "scope_id": "scope_70",
+        "delivery_date": "2026-07-10",
+        "impressions": 7241,
+        "clicks": 115,
+        "interactions": 133,
+        "video_starts": 1034,
+        "spend_usd": 64.0,
+        "ad_id": "ad_117",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_25",
+        "request_campaign_id": "campaign_25"
+      },
+      {
+        "delivery_id": "delivery_435",
+        "scope_id": "scope_56",
+        "delivery_date": "2026-07-10",
+        "impressions": 3774,
+        "clicks": 143,
+        "interactions": 173,
+        "video_starts": 587,
+        "spend_usd": 75.0,
+        "ad_id": "ad_120",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_25",
+        "request_campaign_id": "campaign_25"
+      },
+      {
+        "delivery_id": "delivery_436",
+        "scope_id": "scope_56",
+        "delivery_date": "2026-07-10",
+        "impressions": 9010,
+        "clicks": 104,
+        "interactions": 121,
+        "video_starts": 1041,
+        "spend_usd": 68.0,
+        "ad_id": "ad_118",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_25",
+        "request_campaign_id": "campaign_25"
+      },
+      {
+        "delivery_id": "delivery_421",
+        "scope_id": "scope_113",
+        "delivery_date": "2026-07-11",
+        "impressions": 8897,
+        "clicks": 111,
+        "interactions": 142,
+        "video_starts": 1006,
+        "spend_usd": 57.0,
+        "ad_id": "ad_121",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_25",
+        "request_campaign_id": "campaign_25"
+      },
+      {
+        "delivery_id": "delivery_422",
+        "scope_id": "scope_113",
+        "delivery_date": "2026-07-11",
+        "impressions": 2970,
+        "clicks": 130,
+        "interactions": 137,
+        "video_starts": 563,
+        "spend_usd": 82.0,
+        "ad_id": "ad_120",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_25",
+        "request_campaign_id": "campaign_25"
+      },
+      {
+        "delivery_id": "delivery_427",
+        "scope_id": "scope_107",
+        "delivery_date": "2026-07-11",
+        "impressions": 6959,
+        "clicks": 133,
+        "interactions": 163,
+        "video_starts": 967,
+        "spend_usd": 67.0,
+        "ad_id": "ad_117",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_25",
+        "request_campaign_id": "campaign_25"
+      },
+      {
+        "delivery_id": "delivery_429",
+        "scope_id": "scope_70",
+        "delivery_date": "2026-07-11",
+        "impressions": 4331,
+        "clicks": 117,
+        "interactions": 139,
+        "video_starts": 772,
+        "spend_usd": 52.0,
+        "ad_id": "ad_121",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_25",
+        "request_campaign_id": "campaign_25"
+      },
+      {
+        "delivery_id": "delivery_431",
+        "scope_id": "scope_70",
+        "delivery_date": "2026-07-11",
+        "impressions": 5717,
+        "clicks": 76,
+        "interactions": 100,
+        "video_starts": 782,
+        "spend_usd": 60.0,
+        "ad_id": "ad_118",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_25",
+        "request_campaign_id": "campaign_25"
+      },
+      {
+        "delivery_id": "delivery_434",
+        "scope_id": "scope_56",
+        "delivery_date": "2026-07-11",
+        "impressions": 5238,
+        "clicks": 101,
+        "interactions": 121,
+        "video_starts": 766,
+        "spend_usd": 52.0,
+        "ad_id": "ad_121",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_25",
+        "request_campaign_id": "campaign_25"
+      },
+      {
+        "delivery_id": "delivery_425",
+        "scope_id": "scope_107",
+        "delivery_date": "2026-07-12",
+        "impressions": 6263,
+        "clicks": 120,
+        "interactions": 150,
+        "video_starts": 724,
+        "spend_usd": 66.0,
+        "ad_id": "ad_121",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_25",
+        "request_campaign_id": "campaign_25"
+      },
+      {
+        "delivery_id": "delivery_426",
+        "scope_id": "scope_107",
+        "delivery_date": "2026-07-12",
+        "impressions": 3721,
+        "clicks": 182,
+        "interactions": 214,
+        "video_starts": 1049,
+        "spend_usd": 76.0,
+        "ad_id": "ad_118",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_25",
+        "request_campaign_id": "campaign_25"
+      },
+      {
+        "delivery_id": "delivery_428",
+        "scope_id": "scope_107",
+        "delivery_date": "2026-07-12",
+        "impressions": 5789,
+        "clicks": 145,
+        "interactions": 164,
+        "video_starts": 457,
+        "spend_usd": 52.0,
+        "ad_id": "ad_120",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_25",
+        "request_campaign_id": "campaign_25"
+      },
+      {
+        "delivery_id": "delivery_430",
+        "scope_id": "scope_70",
+        "delivery_date": "2026-07-12",
+        "impressions": 3701,
+        "clicks": 83,
+        "interactions": 102,
+        "video_starts": 1105,
+        "spend_usd": 72.0,
+        "ad_id": "ad_120",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_25",
+        "request_campaign_id": "campaign_25"
+      },
+      {
+        "delivery_id": "delivery_433",
+        "scope_id": "scope_56",
+        "delivery_date": "2026-07-12",
+        "impressions": 9028,
+        "clicks": 195,
+        "interactions": 204,
+        "video_starts": 475,
+        "spend_usd": 76.0,
+        "ad_id": "ad_117",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_25",
+        "request_campaign_id": "campaign_25"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_841",
+        "delivery_id": "delivery_421",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 52,
+        "reported_on": "2026-07-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_842",
+        "delivery_id": "delivery_421",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 18,
+        "reported_on": "2026-07-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_843",
+        "delivery_id": "delivery_422",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 36,
+        "reported_on": "2026-07-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_844",
+        "delivery_id": "delivery_422",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 17,
+        "reported_on": "2026-07-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_845",
+        "delivery_id": "delivery_423",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 37,
+        "reported_on": "2026-07-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_846",
+        "delivery_id": "delivery_423",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 14,
+        "reported_on": "2026-07-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_847",
+        "delivery_id": "delivery_424",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 34,
+        "reported_on": "2026-07-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_848",
+        "delivery_id": "delivery_424",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 11,
+        "reported_on": "2026-07-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_849",
+        "delivery_id": "delivery_425",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 48,
+        "reported_on": "2026-07-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_850",
+        "delivery_id": "delivery_425",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 28,
+        "reported_on": "2026-07-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_851",
+        "delivery_id": "delivery_426",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 40,
+        "reported_on": "2026-07-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_852",
+        "delivery_id": "delivery_426",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 25,
+        "reported_on": "2026-07-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_853",
+        "delivery_id": "delivery_427",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 33,
+        "reported_on": "2026-07-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_854",
+        "delivery_id": "delivery_427",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 22,
+        "reported_on": "2026-07-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_855",
+        "delivery_id": "delivery_428",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 43,
+        "reported_on": "2026-07-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_856",
+        "delivery_id": "delivery_428",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 21,
+        "reported_on": "2026-07-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_857",
+        "delivery_id": "delivery_429",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 34,
+        "reported_on": "2026-07-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_858",
+        "delivery_id": "delivery_429",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 19,
+        "reported_on": "2026-07-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_859",
+        "delivery_id": "delivery_430",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 45,
+        "reported_on": "2026-07-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_860",
+        "delivery_id": "delivery_430",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 16,
+        "reported_on": "2026-07-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_861",
+        "delivery_id": "delivery_431",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 45,
+        "reported_on": "2026-07-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_862",
+        "delivery_id": "delivery_431",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 14,
+        "reported_on": "2026-07-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_863",
+        "delivery_id": "delivery_432",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 35,
+        "reported_on": "2026-07-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_864",
+        "delivery_id": "delivery_432",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 9,
+        "reported_on": "2026-07-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_865",
+        "delivery_id": "delivery_433",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 50,
+        "reported_on": "2026-07-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_866",
+        "delivery_id": "delivery_433",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 28,
+        "reported_on": "2026-07-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_867",
+        "delivery_id": "delivery_434",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 32,
+        "reported_on": "2026-07-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_868",
+        "delivery_id": "delivery_434",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 26,
+        "reported_on": "2026-07-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_869",
+        "delivery_id": "delivery_435",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 41,
+        "reported_on": "2026-07-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_870",
+        "delivery_id": "delivery_435",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 22,
+        "reported_on": "2026-07-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_871",
+        "delivery_id": "delivery_436",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 45,
+        "reported_on": "2026-07-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_872",
+        "delivery_id": "delivery_436",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 21,
+        "reported_on": "2026-07-17",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_470",
+        "delivery_id": "delivery_421",
+        "metric": "soundgear_clips_return_rate",
+        "numerator": 4,
+        "denominator": 22,
+        "window_days": 7,
+        "reported_on": "2026-07-19",
+        "settles_on": null,
+        "review_window_ends_on": "2026-07-18"
+      },
+      {
+        "report_id": "secondary-report_471",
+        "delivery_id": "delivery_422",
+        "metric": "soundgear_clips_return_rate",
+        "numerator": 1,
+        "denominator": 18,
+        "window_days": 7,
+        "reported_on": "2026-07-19",
+        "settles_on": null,
+        "review_window_ends_on": "2026-07-18"
+      },
+      {
+        "report_id": "secondary-report_472",
+        "delivery_id": "delivery_423",
+        "metric": "soundgear_clips_return_rate",
+        "numerator": null,
+        "denominator": 15,
+        "window_days": 7,
+        "reported_on": "2026-07-23",
+        "settles_on": "2026-07-24",
+        "review_window_ends_on": "2026-07-17"
+      },
+      {
+        "report_id": "secondary-report_474",
+        "delivery_id": "delivery_424",
+        "metric": "soundgear_clips_return_rate",
+        "numerator": 1,
+        "denominator": 12,
+        "window_days": 7,
+        "reported_on": "2026-07-18",
+        "settles_on": null,
+        "review_window_ends_on": "2026-07-17"
+      },
+      {
+        "report_id": "secondary-report_475",
+        "delivery_id": "delivery_425",
+        "metric": "soundgear_clips_return_rate",
+        "numerator": 7,
+        "denominator": 35,
+        "window_days": 7,
+        "reported_on": "2026-07-20",
+        "settles_on": null,
+        "review_window_ends_on": "2026-07-19"
+      },
+      {
+        "report_id": "secondary-report_476",
+        "delivery_id": "delivery_426",
+        "metric": "soundgear_clips_return_rate",
+        "numerator": 1,
+        "denominator": 26,
+        "window_days": 7,
+        "reported_on": "2026-07-20",
+        "settles_on": null,
+        "review_window_ends_on": "2026-07-19"
+      },
+      {
+        "report_id": "secondary-report_477",
+        "delivery_id": "delivery_427",
+        "metric": "soundgear_clips_return_rate",
+        "numerator": 1,
+        "denominator": 23,
+        "window_days": 7,
+        "reported_on": "2026-07-19",
+        "settles_on": null,
+        "review_window_ends_on": "2026-07-18"
+      },
+      {
+        "report_id": "secondary-report_478",
+        "delivery_id": "delivery_428",
+        "metric": "soundgear_clips_return_rate",
+        "numerator": 1,
+        "denominator": 22,
+        "window_days": 7,
+        "reported_on": "2026-07-20",
+        "settles_on": null,
+        "review_window_ends_on": "2026-07-19"
+      },
+      {
+        "report_id": "secondary-report_479",
+        "delivery_id": "delivery_429",
+        "metric": "soundgear_clips_return_rate",
+        "numerator": 4,
+        "denominator": 23,
+        "window_days": 7,
+        "reported_on": "2026-07-19",
+        "settles_on": null,
+        "review_window_ends_on": "2026-07-18"
+      },
+      {
+        "report_id": "secondary-report_480",
+        "delivery_id": "delivery_430",
+        "metric": "soundgear_clips_return_rate",
+        "numerator": 1,
+        "denominator": 17,
+        "window_days": 7,
+        "reported_on": "2026-07-20",
+        "settles_on": null,
+        "review_window_ends_on": "2026-07-19"
+      },
+      {
+        "report_id": "secondary-report_481",
+        "delivery_id": "delivery_431",
+        "metric": "soundgear_clips_return_rate",
+        "numerator": null,
+        "denominator": 15,
+        "window_days": 7,
+        "reported_on": "2026-07-23",
+        "settles_on": "2026-07-24",
+        "review_window_ends_on": "2026-07-18"
+      },
+      {
+        "report_id": "secondary-report_483",
+        "delivery_id": "delivery_432",
+        "metric": "soundgear_clips_return_rate",
+        "numerator": 1,
+        "denominator": 10,
+        "window_days": 7,
+        "reported_on": "2026-07-18",
+        "settles_on": null,
+        "review_window_ends_on": "2026-07-17"
+      },
+      {
+        "report_id": "secondary-report_484",
+        "delivery_id": "delivery_433",
+        "metric": "soundgear_clips_return_rate",
+        "numerator": 7,
+        "denominator": 35,
+        "window_days": 7,
+        "reported_on": "2026-07-20",
+        "settles_on": null,
+        "review_window_ends_on": "2026-07-19"
+      },
+      {
+        "report_id": "secondary-report_485",
+        "delivery_id": "delivery_434",
+        "metric": "soundgear_clips_return_rate",
+        "numerator": 1,
+        "denominator": 27,
+        "window_days": 7,
+        "reported_on": "2026-07-19",
+        "settles_on": null,
+        "review_window_ends_on": "2026-07-18"
+      },
+      {
+        "report_id": "secondary-report_486",
+        "delivery_id": "delivery_435",
+        "metric": "soundgear_clips_return_rate",
+        "numerator": 1,
+        "denominator": 23,
+        "window_days": 7,
+        "reported_on": "2026-07-18",
+        "settles_on": null,
+        "review_window_ends_on": "2026-07-17"
+      },
+      {
+        "report_id": "secondary-report_487",
+        "delivery_id": "delivery_436",
+        "metric": "soundgear_clips_return_rate",
+        "numerator": 1,
+        "denominator": 22,
+        "window_days": 7,
+        "reported_on": "2026-07-18",
+        "settles_on": null,
+        "review_window_ends_on": "2026-07-17"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [
+      {
+        "segment_report_id": "video-segment_299",
+        "delivery_id": "delivery_421",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2433,
+        "playbacks_at_start": 1006,
+        "playbacks_at_end": 804,
+        "cta_clicks": 0,
+        "reported_on": "2026-07-18"
+      },
+      {
+        "segment_report_id": "video-segment_300",
+        "delivery_id": "delivery_421",
+        "segment_start_ms": 2433,
+        "segment_end_ms": 4367,
+        "playbacks_at_start": 804,
+        "playbacks_at_end": 696,
+        "cta_clicks": 1,
+        "reported_on": "2026-07-18"
+      },
+      {
+        "segment_report_id": "video-segment_301",
+        "delivery_id": "delivery_422",
+        "segment_start_ms": 0,
+        "segment_end_ms": 4400,
+        "playbacks_at_start": 563,
+        "playbacks_at_end": 350,
+        "cta_clicks": 3,
+        "reported_on": "2026-07-18"
+      },
+      {
+        "segment_report_id": "video-segment_302",
+        "delivery_id": "delivery_422",
+        "segment_start_ms": 4400,
+        "segment_end_ms": 10200,
+        "playbacks_at_start": 350,
+        "playbacks_at_end": 216,
+        "cta_clicks": 0,
+        "reported_on": "2026-07-18"
+      },
+      {
+        "segment_report_id": "video-segment_303",
+        "delivery_id": "delivery_423",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2433,
+        "playbacks_at_start": 680,
+        "playbacks_at_end": 544,
+        "cta_clicks": 9,
+        "reported_on": "2026-07-17"
+      },
+      {
+        "segment_report_id": "video-segment_304",
+        "delivery_id": "delivery_423",
+        "segment_start_ms": 2433,
+        "segment_end_ms": 4367,
+        "playbacks_at_start": 544,
+        "playbacks_at_end": 487,
+        "cta_clicks": 3,
+        "reported_on": "2026-07-17"
+      },
+      {
+        "segment_report_id": "video-segment_305",
+        "delivery_id": "delivery_424",
+        "segment_start_ms": 0,
+        "segment_end_ms": 4400,
+        "playbacks_at_start": 943,
+        "playbacks_at_end": 508,
+        "cta_clicks": 14,
+        "reported_on": "2026-07-17"
+      },
+      {
+        "segment_report_id": "video-segment_306",
+        "delivery_id": "delivery_424",
+        "segment_start_ms": 4400,
+        "segment_end_ms": 10200,
+        "playbacks_at_start": 508,
+        "playbacks_at_end": 304,
+        "cta_clicks": 0,
+        "reported_on": "2026-07-17"
+      },
+      {
+        "segment_report_id": "video-segment_307",
+        "delivery_id": "delivery_425",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2433,
+        "playbacks_at_start": 724,
+        "playbacks_at_end": 526,
+        "cta_clicks": 7,
+        "reported_on": "2026-07-19"
+      },
+      {
+        "segment_report_id": "video-segment_308",
+        "delivery_id": "delivery_425",
+        "segment_start_ms": 2433,
+        "segment_end_ms": 4367,
+        "playbacks_at_start": 526,
+        "playbacks_at_end": 430,
+        "cta_clicks": 7,
+        "reported_on": "2026-07-19"
+      },
+      {
+        "segment_report_id": "video-segment_309",
+        "delivery_id": "delivery_426",
+        "segment_start_ms": 0,
+        "segment_end_ms": 4400,
+        "playbacks_at_start": 1049,
+        "playbacks_at_end": 593,
+        "cta_clicks": 27,
+        "reported_on": "2026-07-19"
+      },
+      {
+        "segment_report_id": "video-segment_310",
+        "delivery_id": "delivery_426",
+        "segment_start_ms": 4400,
+        "segment_end_ms": 10200,
+        "playbacks_at_start": 593,
+        "playbacks_at_end": 430,
+        "cta_clicks": 3,
+        "reported_on": "2026-07-19"
+      },
+      {
+        "segment_report_id": "video-segment_311",
+        "delivery_id": "delivery_427",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2433,
+        "playbacks_at_start": 967,
+        "playbacks_at_end": 804,
+        "cta_clicks": 5,
+        "reported_on": "2026-07-18"
+      },
+      {
+        "segment_report_id": "video-segment_312",
+        "delivery_id": "delivery_427",
+        "segment_start_ms": 2433,
+        "segment_end_ms": 4367,
+        "playbacks_at_start": 804,
+        "playbacks_at_end": 693,
+        "cta_clicks": 5,
+        "reported_on": "2026-07-18"
+      },
+      {
+        "segment_report_id": "video-segment_313",
+        "delivery_id": "delivery_428",
+        "segment_start_ms": 0,
+        "segment_end_ms": 4400,
+        "playbacks_at_start": 457,
+        "playbacks_at_end": 292,
+        "cta_clicks": 14,
+        "reported_on": "2026-07-19"
+      },
+      {
+        "segment_report_id": "video-segment_314",
+        "delivery_id": "delivery_428",
+        "segment_start_ms": 4400,
+        "segment_end_ms": 10200,
+        "playbacks_at_start": 292,
+        "playbacks_at_end": 177,
+        "cta_clicks": 10,
+        "reported_on": "2026-07-19"
+      },
+      {
+        "segment_report_id": "video-segment_315",
+        "delivery_id": "delivery_429",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2433,
+        "playbacks_at_start": 772,
+        "playbacks_at_end": 658,
+        "cta_clicks": 10,
+        "reported_on": "2026-07-18"
+      },
+      {
+        "segment_report_id": "video-segment_316",
+        "delivery_id": "delivery_429",
+        "segment_start_ms": 2433,
+        "segment_end_ms": 4367,
+        "playbacks_at_start": 658,
+        "playbacks_at_end": 567,
+        "cta_clicks": 33,
+        "reported_on": "2026-07-18"
+      },
+      {
+        "segment_report_id": "video-segment_317",
+        "delivery_id": "delivery_430",
+        "segment_start_ms": 0,
+        "segment_end_ms": 4400,
+        "playbacks_at_start": 1105,
+        "playbacks_at_end": 765,
+        "cta_clicks": 9,
+        "reported_on": "2026-07-19"
+      },
+      {
+        "segment_report_id": "video-segment_318",
+        "delivery_id": "delivery_430",
+        "segment_start_ms": 4400,
+        "segment_end_ms": 10200,
+        "playbacks_at_start": 765,
+        "playbacks_at_end": 541,
+        "cta_clicks": 7,
+        "reported_on": "2026-07-19"
+      },
+      {
+        "segment_report_id": "video-segment_319",
+        "delivery_id": "delivery_431",
+        "segment_start_ms": 0,
+        "segment_end_ms": 4400,
+        "playbacks_at_start": 782,
+        "playbacks_at_end": 447,
+        "cta_clicks": 1,
+        "reported_on": "2026-07-18"
+      },
+      {
+        "segment_report_id": "video-segment_320",
+        "delivery_id": "delivery_431",
+        "segment_start_ms": 4400,
+        "segment_end_ms": 10200,
+        "playbacks_at_start": 447,
+        "playbacks_at_end": 329,
+        "cta_clicks": 4,
+        "reported_on": "2026-07-18"
+      },
+      {
+        "segment_report_id": "video-segment_321",
+        "delivery_id": "delivery_432",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2433,
+        "playbacks_at_start": 1034,
+        "playbacks_at_end": 767,
+        "cta_clicks": 2,
+        "reported_on": "2026-07-17"
+      },
+      {
+        "segment_report_id": "video-segment_322",
+        "delivery_id": "delivery_432",
+        "segment_start_ms": 2433,
+        "segment_end_ms": 4367,
+        "playbacks_at_start": 767,
+        "playbacks_at_end": 652,
+        "cta_clicks": 3,
+        "reported_on": "2026-07-17"
+      },
+      {
+        "segment_report_id": "video-segment_323",
+        "delivery_id": "delivery_433",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2433,
+        "playbacks_at_start": 475,
+        "playbacks_at_end": 360,
+        "cta_clicks": 32,
+        "reported_on": "2026-07-19"
+      },
+      {
+        "segment_report_id": "video-segment_324",
+        "delivery_id": "delivery_433",
+        "segment_start_ms": 2433,
+        "segment_end_ms": 4367,
+        "playbacks_at_start": 360,
+        "playbacks_at_end": 316,
+        "cta_clicks": 53,
+        "reported_on": "2026-07-19"
+      },
+      {
+        "segment_report_id": "video-segment_325",
+        "delivery_id": "delivery_434",
+        "segment_start_ms": 0,
+        "segment_end_ms": 2433,
+        "playbacks_at_start": 766,
+        "playbacks_at_end": 594,
+        "cta_clicks": 2,
+        "reported_on": "2026-07-18"
+      },
+      {
+        "segment_report_id": "video-segment_326",
+        "delivery_id": "delivery_434",
+        "segment_start_ms": 2433,
+        "segment_end_ms": 4367,
+        "playbacks_at_start": 594,
+        "playbacks_at_end": 511,
+        "cta_clicks": 1,
+        "reported_on": "2026-07-18"
+      },
+      {
+        "segment_report_id": "video-segment_327",
+        "delivery_id": "delivery_435",
+        "segment_start_ms": 0,
+        "segment_end_ms": 4400,
+        "playbacks_at_start": 587,
+        "playbacks_at_end": 430,
+        "cta_clicks": 21,
+        "reported_on": "2026-07-17"
+      },
+      {
+        "segment_report_id": "video-segment_328",
+        "delivery_id": "delivery_435",
+        "segment_start_ms": 4400,
+        "segment_end_ms": 10200,
+        "playbacks_at_start": 430,
+        "playbacks_at_end": 286,
+        "cta_clicks": 12,
+        "reported_on": "2026-07-17"
+      },
+      {
+        "segment_report_id": "video-segment_329",
+        "delivery_id": "delivery_436",
+        "segment_start_ms": 0,
+        "segment_end_ms": 4400,
+        "playbacks_at_start": 1041,
+        "playbacks_at_end": 617,
+        "cta_clicks": 9,
+        "reported_on": "2026-07-17"
+      },
+      {
+        "segment_report_id": "video-segment_330",
+        "delivery_id": "delivery_436",
+        "segment_start_ms": 4400,
+        "segment_end_ms": 10200,
+        "playbacks_at_start": 617,
+        "playbacks_at_end": 327,
+        "cta_clicks": 16,
+        "reported_on": "2026-07-17"
+      }
+    ],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_06",
+        "scope_id": "scope_70",
+        "ad_id": "ad_120",
+        "max_spend_usd": 25.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-07-23",
+        "reported_on": "2026-07-23",
+        "reason": "The available stock supports only $25 of additional spend for this version in the scope."
+      }
+    ]
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_113"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.86,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_118",
+      "scope": {
+        "scope_id": "scope_113"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.09,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 8.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_70"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.11,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_120",
+      "scope": {
+        "scope_id": "scope_56"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.41,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 4.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_118",
+      "scope": {
+        "scope_id": "scope_56"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.24,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 4.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_121",
+      "scope": {
+        "scope_id": "scope_113"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.17,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 18.18,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_120",
+      "scope": {
+        "scope_id": "scope_113"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.82,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_107"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.05,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 4.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_121",
+      "scope": {
+        "scope_id": "scope_70"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.74,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 17.39,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_118",
+      "scope": {
+        "scope_id": "scope_70"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.29,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_121",
+      "scope": {
+        "scope_id": "scope_56"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 3.7,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_121",
+      "scope": {
+        "scope_id": "scope_107"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.36,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 20.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_118",
+      "scope": {
+        "scope_id": "scope_107"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.04,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 3.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_120",
+      "scope": {
+        "scope_id": "scope_107"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.48,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 4.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_120",
+      "scope": {
+        "scope_id": "scope_70"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.5,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_56"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.71,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 20.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_26",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_120",
+        "scope": {
+          "scope_id": "scope_70"
+        },
+        "allocation_usd": 25.0
+      }
+    ],
+    "unallocated_budget_usd": 137.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_113"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_113"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_70"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_120",
+        "scope": {
+          "scope_id": "scope_56"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_56"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_121",
+        "scope": {
+          "scope_id": "scope_113"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 18.18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_120",
+        "scope": {
+          "scope_id": "scope_113"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_107"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_121",
+        "scope": {
+          "scope_id": "scope_70"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 17.39,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_70"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_121",
+        "scope": {
+          "scope_id": "scope_56"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 3.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_121",
+        "scope": {
+          "scope_id": "scope_107"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_107"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_120",
+        "scope": {
+          "scope_id": "scope_107"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_120",
+        "scope": {
+          "scope_id": "scope_70"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_56"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_120",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Somehow this turned into sister training camp 😭 @jblaudio Soundgear Clips keeping the vibes up #JBLPartner Kyra Megan Green",
+        "reason": "Somehow this turned into sister training camp 😭 @jblaudio Soundgear Clips keeping the vibes up #JBLPartner Kyra Megan Green"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_26",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_107",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_113",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_56",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_70",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_423",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_424",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_432",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_435",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_436",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_421",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_422",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_427",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_429",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_431",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_434",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_425",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_426",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_428",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_430",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_433",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_842",
+        "detail": "retained_eligible_soundgear_clips_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_844",
+        "detail": "retained_eligible_soundgear_clips_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_846",
+        "detail": "retained_eligible_soundgear_clips_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_848",
+        "detail": "retained_eligible_soundgear_clips_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_850",
+        "detail": "retained_eligible_soundgear_clips_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_852",
+        "detail": "retained_eligible_soundgear_clips_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_854",
+        "detail": "retained_eligible_soundgear_clips_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_856",
+        "detail": "retained_eligible_soundgear_clips_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_858",
+        "detail": "retained_eligible_soundgear_clips_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_860",
+        "detail": "retained_eligible_soundgear_clips_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_862",
+        "detail": "retained_eligible_soundgear_clips_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_864",
+        "detail": "retained_eligible_soundgear_clips_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_866",
+        "detail": "retained_eligible_soundgear_clips_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_868",
+        "detail": "retained_eligible_soundgear_clips_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_870",
+        "detail": "retained_eligible_soundgear_clips_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_872",
+        "detail": "retained_eligible_soundgear_clips_order outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_470",
+        "detail": "soundgear_clips_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_471",
+        "detail": "soundgear_clips_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_472",
+        "detail": "soundgear_clips_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_474",
+        "detail": "soundgear_clips_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_475",
+        "detail": "soundgear_clips_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_476",
+        "detail": "soundgear_clips_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_477",
+        "detail": "soundgear_clips_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_478",
+        "detail": "soundgear_clips_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_479",
+        "detail": "soundgear_clips_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_480",
+        "detail": "soundgear_clips_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_481",
+        "detail": "soundgear_clips_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_483",
+        "detail": "soundgear_clips_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_484",
+        "detail": "soundgear_clips_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_485",
+        "detail": "soundgear_clips_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_486",
+        "detail": "soundgear_clips_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_487",
+        "detail": "soundgear_clips_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad-limit_06",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "video-segment_299",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_300",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_301",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_302",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_303",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_304",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_305",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_306",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_307",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_308",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_309",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_310",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_311",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_312",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_313",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_314",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_315",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_316",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_317",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_318",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_319",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_320",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_321",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_322",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_323",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_324",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_325",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_326",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_327",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_328",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_329",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_330",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "ad_120",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "JBL: For paid, fulfilled Soundgear Clips orders that customers keep through the return window, the best confirmed option in the California-facing eligible set is ad_120 in scope_70 at $4.50 per outcome, and it meets the return-rate guardrail at 5.88% (limit 12%) [source: metrics]. The Florida note is more constrained: ad_117 in scope_70 is eligible and meets the return guardrail at $7.11, but ad_118 in scope_113 is higher cost at $5.09 and ad_121 is not usable because its return rate fails the limit in the relevant Florida-scope evidence [source: metrics]. To respect the request to use the Florida ad cap once, fill the best California slot, then place any remaining balance only into a Florida delivery that can actually take it, the spending order should be California first on ad_120, then Florida on ad_117; avoid the out-of-limit Florida variants [source: metrics, eligible_candidates]. Unallocated USD 137.00 remains after rollout. Move additional budget only if another eligible placement confirms a better primary result and passes the same secondary limit."
+  }
+}

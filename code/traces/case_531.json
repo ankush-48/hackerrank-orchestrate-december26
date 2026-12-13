@@ -1,0 +1,603 @@
+{
+  "case_id": "case_531",
+  "request": {
+    "campaign_id": "campaign_23",
+    "as_of": "2026-10-24",
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_assigned_test_mode_checkout",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_219",
+      "scope_220"
+    ],
+    "ads": [
+      "ad_107",
+      "ad_108",
+      "ad_109",
+      "ad_110",
+      "ad_111",
+      "ad_112",
+      "ad_177",
+      "ad_178",
+      "ad_191",
+      "ad_204",
+      "ad_205"
+    ],
+    "deliveries": [
+      "delivery_663",
+      "delivery_664",
+      "delivery_665"
+    ],
+    "outcomes": [
+      "outcome-report_1381",
+      "outcome-report_1382",
+      "outcome-report_1383",
+      "outcome-report_1384",
+      "outcome-report_1385",
+      "outcome-report_1386"
+    ],
+    "secondary": [
+      "secondary-report_758",
+      "secondary-report_759",
+      "secondary-report_760"
+    ],
+    "comparisons": [
+      "ab-test_531",
+      "ab-test_531"
+    ],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_219",
+        "case_id": "case_531",
+        "country": "US",
+        "region": "US Eastern",
+        "audience": "Small merchants working through their assigned Payment Link exercise",
+        "platform": "LinkedIn",
+        "channel": "linkedin_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "35-44",
+        "eligible": true,
+        "max_spend_usd": 140.0
+      },
+      {
+        "scope_id": "scope_220",
+        "case_id": "case_531",
+        "country": "US",
+        "region": "US Pacific",
+        "audience": "Small merchants working through their assigned Payment Link exercise",
+        "platform": "LinkedIn",
+        "channel": "linkedin_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "35-44",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_107",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_108",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_109",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Automate billing by storing customer cards on file — which means you get paid faster. Get Square Invoices now.",
+        "cta": "Learn More",
+        "media_path": "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+        "ad_source": "peer",
+        "brand": "Square"
+      },
+      {
+        "ad_id": "ad_110",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Square makes it easy to get your business set up and ready to take payments. Sign up and start selling today.",
+        "cta": "See details",
+        "media_path": "media/square/merchant-payment-setup-1430259711995845.jpg",
+        "ad_source": "peer",
+        "brand": "Square"
+      },
+      {
+        "ad_id": "ad_111",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Create a payment link and share with your customers across multiple channels. Get started with Stripe",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_112",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Get paid today with no code, no website. Launch today",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_177",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Open the assigned Payment Link in test mode before starting checkout.\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_178",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Open the assigned Payment Link in test mode before starting checkout.\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+        "cta": "Learn More",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_191",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_204",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Use the assigned Stripe Payment Link to complete a test-mode checkout.",
+        "cta": "Learn More",
+        "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_205",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Use the assigned Stripe Payment Link to complete a test-mode checkout.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_663",
+        "scope_id": "scope_219",
+        "delivery_date": "2026-01-02",
+        "impressions": 34673,
+        "clicks": 1221,
+        "interactions": 1487,
+        "video_starts": 3960,
+        "spend_usd": 689.7,
+        "ad_id": "ad_107",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_23",
+        "request_campaign_id": "campaign_23"
+      },
+      {
+        "delivery_id": "delivery_664",
+        "scope_id": "scope_219",
+        "delivery_date": "2026-01-02",
+        "impressions": 34673,
+        "clicks": 1806,
+        "interactions": 2004,
+        "video_starts": 4254,
+        "spend_usd": 689.7,
+        "ad_id": "ad_177",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_23",
+        "request_campaign_id": "campaign_23"
+      },
+      {
+        "delivery_id": "delivery_665",
+        "scope_id": "scope_220",
+        "delivery_date": "2026-01-02",
+        "impressions": 29809,
+        "clicks": 2296,
+        "interactions": 2668,
+        "video_starts": 4116,
+        "spend_usd": 586.26,
+        "ad_id": "ad_108",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_23",
+        "request_campaign_id": "campaign_23"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1381",
+        "delivery_id": "delivery_663",
+        "event": "assigned_test_checkout_started",
+        "stage": "funnel",
+        "count": 702,
+        "reported_on": "2026-01-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1382",
+        "delivery_id": "delivery_663",
+        "event": "first_completed_assigned_test_mode_checkout",
+        "stage": "outcome",
+        "count": 84,
+        "reported_on": "2026-01-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1383",
+        "delivery_id": "delivery_664",
+        "event": "assigned_test_checkout_started",
+        "stage": "funnel",
+        "count": 1046,
+        "reported_on": "2026-01-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1384",
+        "delivery_id": "delivery_664",
+        "event": "first_completed_assigned_test_mode_checkout",
+        "stage": "outcome",
+        "count": 168,
+        "reported_on": "2026-01-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1385",
+        "delivery_id": "delivery_665",
+        "event": "assigned_test_checkout_started",
+        "stage": "funnel",
+        "count": 1537,
+        "reported_on": "2026-01-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1386",
+        "delivery_id": "delivery_665",
+        "event": "first_completed_assigned_test_mode_checkout",
+        "stage": "outcome",
+        "count": 198,
+        "reported_on": "2026-01-05",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_758",
+        "delivery_id": "delivery_663",
+        "metric": "live_mode_misrouting_rate",
+        "numerator": 6,
+        "denominator": 606,
+        "window_days": 3,
+        "reported_on": "2026-01-12",
+        "settles_on": null,
+        "review_window_ends_on": "2026-01-05"
+      },
+      {
+        "report_id": "secondary-report_759",
+        "delivery_id": "delivery_664",
+        "metric": "live_mode_misrouting_rate",
+        "numerator": 6,
+        "denominator": 510,
+        "window_days": 3,
+        "reported_on": "2026-01-12",
+        "settles_on": null,
+        "review_window_ends_on": "2026-01-05"
+      },
+      {
+        "report_id": "secondary-report_760",
+        "delivery_id": "delivery_665",
+        "metric": "live_mode_misrouting_rate",
+        "numerator": 6,
+        "denominator": 534,
+        "window_days": 3,
+        "reported_on": "2026-01-12",
+        "settles_on": null,
+        "review_window_ends_on": "2026-01-05"
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_531",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_663",
+        "assignment_method": "Arm A drew its control group at random from “Small merchants working through their assigned Payment Link exercise”. Stripe ran this ad in US Eastern on 2026-01-02.",
+        "changed_element": "This is the Stripe control in US Eastern. The caption opens with “Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…” The button reads “Sign Up”. Arm B contains the change. Added an opening line to the existing ad copy.",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Stripe control ran on LinkedIn feed in US Eastern on 2026-01-02.",
+        "reported_on": "2026-01-11"
+      },
+      {
+        "comparison_id": "ab-test_531",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_664",
+        "assignment_method": "Arm B received a randomized share of “Small merchants working through their assigned Payment Link exercise”. Stripe ran this ad in US Eastern on 2026-01-02.",
+        "changed_element": "This is the Stripe treatment in US Eastern. The caption opens with “Open the assigned Payment Link in test mode before starting checkout.” The button reads “Sign Up”. Added an opening line to the existing ad copy.",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Stripe treatment ran on LinkedIn feed in US Eastern on 2026-01-02.",
+        "reported_on": "2026-01-11"
+      }
+    ],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_107",
+      "scope": {
+        "scope_id": "scope_219"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.99,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_177",
+      "scope": {
+        "scope_id": "scope_219"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.11,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 1.18,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_108",
+      "scope": {
+        "scope_id": "scope_220"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.96,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 1.12,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_531",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_177",
+        "scope": {
+          "scope_id": "scope_219"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_219"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.99,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_177",
+        "scope": {
+          "scope_id": "scope_219"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 1.18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_220"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 1.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_177",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Open the assigned Payment Link in test mode before starting checkout.\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+        "reason": "Open the assigned Payment Link in test mode before starting checkout.\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_531",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Stripe control in US Eastern. The caption opens with “Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…” The button reads “Sign Up”. Arm B contains the change. Added an opening line to the existing ad copy.",
+          "This is the Stripe treatment in US Eastern. The caption opens with “Open the assigned Payment Link in test mode before starting checkout.” The button reads “Sign Up”. Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Stripe control ran on LinkedIn feed in US Eastern on 2026-01-02.",
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Stripe treatment ran on LinkedIn feed in US Eastern on 2026-01-02."
+        ],
+        "finding": "[{\"comparison_id\":\"ab-test_531\",\"arm_id\":\"arm_01\",\"delivery_ids\":[\"delivery_663\"],\"pooling_supported\":true,\"spend_usd\":689.7,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.210714285714285,\"unit\":\"USD\",\"status\":\"confirmed\",\"spend_usd\":689.7,\"qualifying_outcomes\":84},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.9900990099009901,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"numerator\":6,\"denominator\":606,\"meets_limit\":true}},{\"comparison_id\":\"ab-test_531\",\"arm_id\":\"arm_02\",\"delivery_ids\":[\"delivery_664\"],\"pooling_supported\":true,\"spend_usd\":689.7,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.105357142857143,\"unit\":\"USD\",\"status\":\"confirmed\",\"spend_usd\":689.7,\"qualifying_outcomes\":168},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":1.1764705882352942,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"numerator\":6,\"denominator\":510,\"meets_limit\":true}}]"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_531",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_219",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_220",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_663",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_664",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_665",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_1382",
+        "detail": "first_completed_assigned_test_mode_checkout outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1384",
+        "detail": "first_completed_assigned_test_mode_checkout outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1386",
+        "detail": "first_completed_assigned_test_mode_checkout outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_758",
+        "detail": "live_mode_misrouting_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_759",
+        "detail": "live_mode_misrouting_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_760",
+        "detail": "live_mode_misrouting_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ab-test_531",
+        "detail": "Completed comparison design and arm assignment."
+      },
+      {
+        "source_id": "ad_177",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "Stripe: The completed comparison shows the treatment copy in US Eastern that added the opening line “Open the assigned Payment Link in test mode before starting checkout.” achieved a lower confirmed cost per completed test checkout than the control: $4.11 vs $8.21, while both arms met the live-mode misrouting guardrail (1.18% and 0.99%, both <= 2.0%). Based on the supplied evidence, we can claim the creative edit is associated with better cost per completed assigned test-mode checkout in the tested US Eastern scope. The eligible candidate to repeat is ad_177 in scope_219, and the same pattern is supported by the creative reference that emphasizes opening the assigned Payment Link in test mode before checkout and completing the first test checkout. Unallocated USD 0.00 remains after rollout."
+  }
+}

@@ -1,0 +1,563 @@
+{
+  "case_id": "case_128",
+  "request": {
+    "campaign_id": "campaign_02",
+    "as_of": "2026-12-19",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "net_fulfilled_featured_apple_unit",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "fallback_invalid_response",
+    "planner_failure": {
+      "type": "ValidationError",
+      "schema_path": "properties/test_ideas/items/properties/varied/type",
+      "validator": "type"
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_133",
+      "scope_134"
+    ],
+    "ads": [
+      "ad_06",
+      "ad_07",
+      "ad_08",
+      "ad_09",
+      "ad_10",
+      "ad_11",
+      "ad_145"
+    ],
+    "deliveries": [
+      "delivery_532",
+      "delivery_533",
+      "delivery_534"
+    ],
+    "outcomes": [
+      "outcome-report_1119",
+      "outcome-report_1120",
+      "outcome-report_1121",
+      "outcome-report_1122",
+      "outcome-report_1123",
+      "outcome-report_1124"
+    ],
+    "secondary": [
+      "secondary-report_621",
+      "secondary-report_622",
+      "secondary-report_624"
+    ],
+    "comparisons": [
+      "ab-test_128",
+      "ab-test_128"
+    ],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_133",
+        "case_id": "case_128",
+        "country": "US",
+        "region": "Twin Cities",
+        "audience": "Holiday shoppers browsing Apple gifts at Target",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "35-54",
+        "eligible": true,
+        "max_spend_usd": 125.0
+      },
+      {
+        "scope_id": "scope_134",
+        "case_id": "case_128",
+        "country": "US",
+        "region": "Chicago",
+        "audience": "Holiday shoppers browsing Apple gifts at Target",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "35-54",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_06",
+        "campaign_id": "campaign_02",
+        "ad_copy": "Shopping for Apple gifts? Check which featured products can reach your ZIP code in time for the holidays.",
+        "cta": "Shop Now",
+        "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+        "ad_source": "campaign",
+        "brand": "Target"
+      },
+      {
+        "ad_id": "ad_07",
+        "campaign_id": "campaign_02",
+        "ad_copy": "Shop the latest at Target. Apple AirPods Max - Blue",
+        "cta": "Shop Now",
+        "media_path": "media/target/airpods-max-product-still-1136690552479592.jpg",
+        "ad_source": "campaign",
+        "brand": "Target"
+      },
+      {
+        "ad_id": "ad_08",
+        "campaign_id": "campaign_02",
+        "ad_copy": "Explore Apple upgrades & add-ons for holiday gifting. Save 5% with Target Circle Card. See Target.com/CircleCard for details.",
+        "cta": "Shop Now",
+        "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+        "ad_source": "campaign",
+        "brand": "Target"
+      },
+      {
+        "ad_id": "ad_09",
+        "campaign_id": "campaign_02",
+        "ad_copy": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+        "cta": "Shop Now",
+        "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+        "ad_source": "campaign",
+        "brand": "Target"
+      },
+      {
+        "ad_id": "ad_10",
+        "campaign_id": "campaign_02",
+        "ad_copy": "When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy. Garmin fēnix 8 Smartwatch.",
+        "cta": "Shop Now",
+        "media_path": "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+        "ad_source": "peer",
+        "brand": "Best Buy"
+      },
+      {
+        "ad_id": "ad_11",
+        "campaign_id": "campaign_02",
+        "ad_copy": "Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+        "cta": "Shop Now",
+        "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+        "ad_source": "campaign",
+        "brand": "Target"
+      },
+      {
+        "ad_id": "ad_145",
+        "campaign_id": "campaign_02",
+        "ad_copy": "Check holiday pickup availability for this Apple Watch before you order.\nApple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+        "cta": "Shop Now",
+        "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+        "ad_source": "campaign",
+        "brand": "Target"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_532",
+        "scope_id": "scope_133",
+        "delivery_date": "2026-12-05",
+        "impressions": 50095,
+        "clicks": 1838,
+        "interactions": 2412,
+        "video_starts": null,
+        "spend_usd": 814.87,
+        "ad_id": "ad_09",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_02",
+        "request_campaign_id": "campaign_02"
+      },
+      {
+        "delivery_id": "delivery_533",
+        "scope_id": "scope_133",
+        "delivery_date": "2026-12-05",
+        "impressions": 50095,
+        "clicks": 2129,
+        "interactions": 2630,
+        "video_starts": null,
+        "spend_usd": 814.87,
+        "ad_id": "ad_145",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_02",
+        "request_campaign_id": "campaign_02"
+      },
+      {
+        "delivery_id": "delivery_534",
+        "scope_id": "scope_134",
+        "delivery_date": "2026-12-05",
+        "impressions": 53901,
+        "clicks": 2510,
+        "interactions": 3020,
+        "video_starts": null,
+        "spend_usd": 692.65,
+        "ad_id": "ad_11",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_02",
+        "request_campaign_id": "campaign_02"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1119",
+        "delivery_id": "delivery_532",
+        "event": "featured_units_ordered",
+        "stage": "funnel",
+        "count": 731,
+        "reported_on": "2026-12-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1120",
+        "delivery_id": "delivery_532",
+        "event": "net_fulfilled_featured_apple_unit",
+        "stage": "outcome",
+        "count": 91,
+        "reported_on": "2026-12-13",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1121",
+        "delivery_id": "delivery_533",
+        "event": "featured_units_ordered",
+        "stage": "funnel",
+        "count": 953,
+        "reported_on": "2026-12-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1122",
+        "delivery_id": "delivery_533",
+        "event": "net_fulfilled_featured_apple_unit",
+        "stage": "outcome",
+        "count": 154,
+        "reported_on": "2026-12-13",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1123",
+        "delivery_id": "delivery_534",
+        "event": "featured_units_ordered",
+        "stage": "funnel",
+        "count": 1111,
+        "reported_on": "2026-12-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1124",
+        "delivery_id": "delivery_534",
+        "event": "net_fulfilled_featured_apple_unit",
+        "stage": "outcome",
+        "count": 189,
+        "reported_on": "2026-12-13",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_621",
+        "delivery_id": "delivery_532",
+        "metric": "late_gift_fulfillment_rate",
+        "numerator": 35,
+        "denominator": 637,
+        "window_days": 3,
+        "reported_on": "2026-12-18",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-08"
+      },
+      {
+        "report_id": "secondary-report_622",
+        "delivery_id": "delivery_533",
+        "metric": "late_gift_fulfillment_rate",
+        "numerator": null,
+        "denominator": 784,
+        "window_days": 3,
+        "reported_on": "2026-12-18",
+        "settles_on": "2026-12-23",
+        "review_window_ends_on": "2026-12-08"
+      },
+      {
+        "report_id": "secondary-report_624",
+        "delivery_id": "delivery_534",
+        "metric": "late_gift_fulfillment_rate",
+        "numerator": 42,
+        "denominator": 868,
+        "window_days": 3,
+        "reported_on": "2026-12-18",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-08"
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_128",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_532",
+        "assignment_method": "Arm A drew its control group at random from “Holiday shoppers browsing Apple gifts at Target”. Target ran this ad in Twin Cities on 2026-12-05.",
+        "changed_element": "This is the Target control in Twin Cities. The caption opens with “Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See…” The button reads “Shop Now”. Arm B contains the change. Added an opening line to the existing ad copy.",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Target control ran on Facebook feed in Twin Cities on 2026-12-05.",
+        "reported_on": "2026-12-17"
+      },
+      {
+        "comparison_id": "ab-test_128",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_533",
+        "assignment_method": "Arm B received a randomized share of “Holiday shoppers browsing Apple gifts at Target”. Target ran this ad in Twin Cities on 2026-12-05.",
+        "changed_element": "This is the Target treatment in Twin Cities. The caption opens with “Check holiday pickup availability for this Apple Watch before you order.” The button reads “Shop Now”. Added an opening line to the existing ad copy.",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Target treatment ran on Facebook feed in Twin Cities on 2026-12-05.",
+        "reported_on": "2026-12-17"
+      }
+    ],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_133"
+      },
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 91,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 5.49,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_145",
+      "scope": {
+        "scope_id": "scope_133"
+      },
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 154,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_134"
+      },
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 189,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 4.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_128",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 91,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 154,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_134"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 189,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+        "reason": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_128",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Target control in Twin Cities. The caption opens with “Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See…” The button reads “Shop Now”. Arm B contains the change. Added an opening line to the existing ad copy.",
+          "This is the Target treatment in Twin Cities. The caption opens with “Check holiday pickup availability for this Apple Watch before you order.” The button reads “Shop Now”. Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Target control ran on Facebook feed in Twin Cities on 2026-12-05.",
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Target treatment ran on Facebook feed in Twin Cities on 2026-12-05."
+        ],
+        "finding": "[{\"comparison_id\":\"ab-test_128\",\"arm_id\":\"arm_01\",\"delivery_ids\":[\"delivery_532\"],\"pooling_supported\":true,\"spend_usd\":814.87,\"primary\":{\"name\":\"confirmed_outcomes\",\"value\":91,\"unit\":\"count\",\"status\":\"confirmed\",\"spend_usd\":814.87,\"qualifying_outcomes\":91},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":5.4945054945054945,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"numerator\":35,\"denominator\":637,\"meets_limit\":true}},{\"comparison_id\":\"ab-test_128\",\"arm_id\":\"arm_02\",\"delivery_ids\":[\"delivery_533\"],\"pooling_supported\":true,\"spend_usd\":814.87,\"primary\":{\"name\":\"confirmed_outcomes\",\"value\":154,\"unit\":\"count\",\"status\":\"confirmed\",\"spend_usd\":814.87,\"qualifying_outcomes\":154},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":6.0,\"numerator\":null,\"denominator\":null,\"meets_limit\":null}}]"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_128",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_133",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_134",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_532",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_533",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_534",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_1120",
+        "detail": "net_fulfilled_featured_apple_unit outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1122",
+        "detail": "net_fulfilled_featured_apple_unit outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1124",
+        "detail": "net_fulfilled_featured_apple_unit outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_621",
+        "detail": "late_gift_fulfillment_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_622",
+        "detail": "late_gift_fulfillment_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_624",
+        "detail": "late_gift_fulfillment_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ab-test_128",
+        "detail": "Completed comparison design and arm assignment."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "Target: Objective max_confirmed_outcomes uses qualifying event net_fulfilled_featured_apple_unit; unverified placements remain unfunded. Unallocated USD 0.00 remains after rollout."
+  }
+}

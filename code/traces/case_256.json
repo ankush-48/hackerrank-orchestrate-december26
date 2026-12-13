@@ -1,0 +1,640 @@
+{
+  "case_id": "case_256",
+  "request": {
+    "campaign_id": "campaign_19",
+    "as_of": "2026-11-18",
+    "objective": "cost_per_outcome",
+    "success_event": "first_paid_delivered_eligible_app_order",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_800",
+      "scope_801"
+    ],
+    "ads": [
+      "ad_171",
+      "ad_172",
+      "ad_189",
+      "ad_190",
+      "ad_216",
+      "ad_217",
+      "ad_85",
+      "ad_86",
+      "ad_87",
+      "ad_88",
+      "ad_89",
+      "ad_90",
+      "ad_91"
+    ],
+    "deliveries": [
+      "delivery_1545",
+      "delivery_1546",
+      "delivery_1547"
+    ],
+    "outcomes": [
+      "outcome-report_3247",
+      "outcome-report_3248",
+      "outcome-report_3249",
+      "outcome-report_3250",
+      "outcome-report_3253",
+      "outcome-report_3251",
+      "outcome-report_3252"
+    ],
+    "secondary": [
+      "secondary-report_1614",
+      "secondary-report_1615",
+      "secondary-report_1616"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": [
+      "ad-limit_231",
+      "ad-limit_230"
+    ]
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_800",
+        "case_id": "case_256",
+        "country": "IN",
+        "region": "Hyderabad",
+        "audience": "New app shoppers who saved an eligible clothing item",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-IN",
+        "age_band": "25-34",
+        "eligible": true,
+        "max_spend_usd": 60.0
+      },
+      {
+        "scope_id": "scope_801",
+        "case_id": "case_256",
+        "country": "IN",
+        "region": "Pune",
+        "audience": "New app shoppers who saved an eligible clothing item",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-IN",
+        "age_band": "25-34",
+        "eligible": true,
+        "max_spend_usd": 35.0
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_171",
+        "campaign_id": "campaign_19",
+        "ad_copy": "Check delivery for your PIN code before browsing the first-order offer.\nNew to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_172",
+        "campaign_id": "campaign_19",
+        "ad_copy": "Check delivery for your PIN code before browsing the first-order offer.\nNew to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "cta": "Learn More",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_189",
+        "campaign_id": "campaign_19",
+        "ad_copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_190",
+        "campaign_id": "campaign_19",
+        "ad_copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+        "cta": "Learn More",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_216",
+        "campaign_id": "campaign_19",
+        "ad_copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_217",
+        "campaign_id": "campaign_19",
+        "ad_copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_85",
+        "campaign_id": "campaign_19",
+        "ad_copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_86",
+        "campaign_id": "campaign_19",
+        "ad_copy": "Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_87",
+        "campaign_id": "campaign_19",
+        "ad_copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "cta": "See first-order offer",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_88",
+        "campaign_id": "campaign_19",
+        "ad_copy": "Prices too good to scroll away 😎 Come back and shop your favourite items starting at just Rs.99. ✅COD ✅ Easy returns",
+        "cta": "Shop Now",
+        "media_path": "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+        "ad_source": "peer",
+        "brand": "Meesho"
+      },
+      {
+        "ad_id": "ad_89",
+        "campaign_id": "campaign_19",
+        "ad_copy": "Lifestyle Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first order!",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_90",
+        "campaign_id": "campaign_19",
+        "ad_copy": "Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_91",
+        "campaign_id": "campaign_19",
+        "ad_copy": "Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns",
+        "cta": "Shop Now",
+        "media_path": "media/meesho/first-order-offer-953573607005202.jpg",
+        "ad_source": "peer",
+        "brand": "Meesho"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1545",
+        "scope_id": "scope_800",
+        "delivery_date": "2026-02-07",
+        "impressions": 192842,
+        "clicks": 6311,
+        "interactions": 7724,
+        "video_starts": null,
+        "spend_usd": 1027.56,
+        "ad_id": "ad_86",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      },
+      {
+        "delivery_id": "delivery_1546",
+        "scope_id": "scope_800",
+        "delivery_date": "2026-02-07",
+        "impressions": 221264,
+        "clicks": 8971,
+        "interactions": 10469,
+        "video_starts": null,
+        "spend_usd": 1027.56,
+        "ad_id": "ad_85",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      },
+      {
+        "delivery_id": "delivery_1547",
+        "scope_id": "scope_801",
+        "delivery_date": "2026-02-07",
+        "impressions": 220503,
+        "clicks": 7644,
+        "interactions": 9485,
+        "video_starts": null,
+        "spend_usd": 1091.88,
+        "ad_id": "ad_86",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_3247",
+        "delivery_id": "delivery_1545",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 1680,
+        "reported_on": "2026-02-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3248",
+        "delivery_id": "delivery_1545",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 252,
+        "reported_on": "2026-02-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3249",
+        "delivery_id": "delivery_1546",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 2040,
+        "reported_on": "2026-02-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3250",
+        "delivery_id": "delivery_1546",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 180,
+        "reported_on": "2026-02-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3253",
+        "delivery_id": "delivery_1546",
+        "event": "planning_deck_credited_outcomes",
+        "stage": "funnel",
+        "count": 252,
+        "reported_on": "2026-02-16",
+        "settles_on": null,
+        "measurement_definition": "Planning deck labels this result as ad_85 across two delivery records. This is a planning attribution. Confirm the served creative and qualifying count in the delivery and outcome reports."
+      },
+      {
+        "report_id": "outcome-report_3251",
+        "delivery_id": "delivery_1547",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 972,
+        "reported_on": "2026-02-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3252",
+        "delivery_id": "delivery_1547",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 144,
+        "reported_on": "2026-02-12",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_1614",
+        "delivery_id": "delivery_1545",
+        "metric": "first_order_delivery_failure_rate",
+        "numerator": 120,
+        "denominator": 1680,
+        "window_days": 3,
+        "reported_on": "2026-02-12",
+        "settles_on": null,
+        "review_window_ends_on": "2026-02-10"
+      },
+      {
+        "report_id": "secondary-report_1615",
+        "delivery_id": "delivery_1546",
+        "metric": "first_order_delivery_failure_rate",
+        "numerator": 156,
+        "denominator": 2040,
+        "window_days": 3,
+        "reported_on": "2026-02-12",
+        "settles_on": null,
+        "review_window_ends_on": "2026-02-10"
+      },
+      {
+        "report_id": "secondary-report_1616",
+        "delivery_id": "delivery_1547",
+        "metric": "first_order_delivery_failure_rate",
+        "numerator": 72,
+        "denominator": 972,
+        "window_days": 3,
+        "reported_on": "2026-02-10",
+        "settles_on": null,
+        "review_window_ends_on": "2026-02-10"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_231",
+        "scope_id": "scope_800",
+        "ad_id": "ad_85",
+        "max_spend_usd": 60.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-11-17",
+        "reported_on": "2026-11-17",
+        "reason": "Placement approval for this variant and segment."
+      },
+      {
+        "limit_id": "ad-limit_230",
+        "scope_id": "scope_800",
+        "ad_id": "ad_86",
+        "max_spend_usd": 60.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-11-17",
+        "reported_on": "2026-11-17",
+        "reason": "Placement approval for this variant and segment."
+      }
+    ]
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_86",
+      "scope": {
+        "scope_id": "scope_800"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.08,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_800"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.71,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.65,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_86",
+      "scope": {
+        "scope_id": "scope_801"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_256",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_800"
+        },
+        "allocation_usd": 60.0
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_800"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_800"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_800"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_801"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "reason": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code."
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.",
+        "reason": "Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app."
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_256",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_800",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_801",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_1545",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1546",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1547",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_3248",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3250",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3252",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_1614",
+        "detail": "first_order_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1615",
+        "detail": "first_order_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1616",
+        "detail": "first_order_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad-limit_231",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_230",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "Campaign creative catalog record."
+      },
+      {
+        "source_id": "ad_86",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "Flipkart: Fund the creative with the lowest confirmed cost per completed first paid, delivered eligible app order, while staying within the secondary guardrail. In scope_800, ad_86 is the best performer at $4.08 per outcome and its first_order_delivery_failure_rate is 7.14%, which meets the <=10% limit. ad_85 in the same scope is more expensive at $5.71 and also meets the limit, so it is not the preferred allocation. In scope_801, ad_86 is confirmed at $7.58 per outcome and also meets the delivery-failure limit, but it is worse than ad_86 in scope_800. Given the instruction to use the available room in each approved market where delivery-level results support it, the plan is to allocate to the best-supported, lowest-cost eligible version and leave the rest unallocated due to weaker economics. Unallocated USD 0.00 remains after rollout."
+  }
+}

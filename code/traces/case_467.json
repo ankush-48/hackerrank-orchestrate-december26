@@ -1,0 +1,471 @@
+{
+  "case_id": "case_467",
+  "request": {
+    "campaign_id": "campaign_03",
+    "as_of": "2026-06-03",
+    "objective": "cost_per_outcome",
+    "success_event": "first_fulfilled_attributed_app_order",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_945",
+      "scope_946"
+    ],
+    "ads": [
+      "ad_12",
+      "ad_13",
+      "ad_14",
+      "ad_146",
+      "ad_15",
+      "ad_16",
+      "ad_17",
+      "ad_192",
+      "ad_193"
+    ],
+    "deliveries": [
+      "delivery_1762",
+      "delivery_1763"
+    ],
+    "outcomes": [
+      "outcome-report_3702",
+      "outcome-report_3703",
+      "outcome-report_3704",
+      "outcome-report_3705"
+    ],
+    "secondary": [
+      "secondary-report_1831",
+      "secondary-report_1832"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": [
+      "ad-limit_361",
+      "ad-limit_360",
+      "ad-limit_363"
+    ]
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_945",
+        "case_id": "case_467",
+        "country": "US",
+        "region": "Seattle",
+        "audience": "Nearby iPhone users who checked store hours before their commute",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "25-44",
+        "eligible": true,
+        "max_spend_usd": 130.0
+      },
+      {
+        "scope_id": "scope_946",
+        "case_id": "case_467",
+        "country": "US",
+        "region": "Boston",
+        "audience": "Nearby iPhone users who checked store hours before their commute",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "25-44",
+        "eligible": true,
+        "max_spend_usd": 130.0
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_12",
+        "campaign_id": "campaign_03",
+        "ad_copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Install Now",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_13",
+        "campaign_id": "campaign_03",
+        "ad_copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_14",
+        "campaign_id": "campaign_03",
+        "ad_copy": "Order ahead in the Starbucks app, pay the way you prefer, and earn Starbucks Rewards on eligible orders.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_146",
+        "campaign_id": "campaign_03",
+        "ad_copy": "Choose a pickup time in the Starbucks app before you leave.\nOn a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_15",
+        "campaign_id": "campaign_03",
+        "ad_copy": "Need a coffee break? We've got you. Order in the app and pick the time that works for you.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_16",
+        "campaign_id": "campaign_03",
+        "ad_copy": "Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_17",
+        "campaign_id": "campaign_03",
+        "ad_copy": "Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.",
+        "cta": null,
+        "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+        "ad_source": "peer",
+        "brand": "Dunkin’"
+      },
+      {
+        "ad_id": "ad_192",
+        "campaign_id": "campaign_03",
+        "ad_copy": "Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Learn More",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_193",
+        "campaign_id": "campaign_03",
+        "ad_copy": "Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1762",
+        "scope_id": "scope_945",
+        "delivery_date": "2026-05-12",
+        "impressions": 73688,
+        "clicks": 2187,
+        "interactions": 3115,
+        "video_starts": 27280,
+        "spend_usd": 1320.44,
+        "ad_id": "ad_13",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_03",
+        "request_campaign_id": "campaign_03"
+      },
+      {
+        "delivery_id": "delivery_1763",
+        "scope_id": "scope_946",
+        "delivery_date": "2026-05-12",
+        "impressions": 82749,
+        "clicks": 1989,
+        "interactions": 2943,
+        "video_starts": null,
+        "spend_usd": 1320.44,
+        "ad_id": "ad_12",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_03",
+        "request_campaign_id": "campaign_03"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_3702",
+        "delivery_id": "delivery_1762",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 729,
+        "reported_on": "2026-05-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3703",
+        "delivery_id": "delivery_1762",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 209,
+        "reported_on": "2026-05-16",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3704",
+        "delivery_id": "delivery_1763",
+        "event": "attributed_new_install",
+        "stage": "funnel",
+        "count": 341,
+        "reported_on": "2026-05-13",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3705",
+        "delivery_id": "delivery_1763",
+        "event": "first_fulfilled_attributed_app_order",
+        "stage": "outcome",
+        "count": 143,
+        "reported_on": "2026-05-16",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_1831",
+        "delivery_id": "delivery_1762",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 54,
+        "denominator": 729,
+        "window_days": 7,
+        "reported_on": "2026-05-20",
+        "settles_on": null,
+        "review_window_ends_on": "2026-05-19"
+      },
+      {
+        "report_id": "secondary-report_1832",
+        "delivery_id": "delivery_1763",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 22,
+        "denominator": 341,
+        "window_days": 7,
+        "reported_on": "2026-05-19",
+        "settles_on": null,
+        "review_window_ends_on": "2026-05-19"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_361",
+        "scope_id": "scope_945",
+        "ad_id": "ad_13",
+        "max_spend_usd": 130.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-06-02",
+        "reported_on": "2026-06-02",
+        "reason": "Updated operations approval for participating store pickup slots. Availability is local and cannot be transferred."
+      },
+      {
+        "limit_id": "ad-limit_360",
+        "scope_id": "scope_945",
+        "ad_id": "ad_13",
+        "max_spend_usd": 130.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-05-28",
+        "reported_on": "2026-05-28",
+        "reason": "Provisional allocation before review of participating store pickup slots."
+      },
+      {
+        "limit_id": "ad-limit_363",
+        "scope_id": "scope_946",
+        "ad_id": "ad_12",
+        "max_spend_usd": 65.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-06-02",
+        "reported_on": "2026-06-02",
+        "reason": "Approved local backup capacity."
+      }
+    ]
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_945"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.32,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_946"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.23,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 6.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_467",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_945"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_945"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_946"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_467",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_945",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_946",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_1762",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1763",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_3703",
+        "detail": "first_fulfilled_attributed_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3705",
+        "detail": "first_fulfilled_attributed_app_order outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_1831",
+        "detail": "seven_day_uninstall_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1832",
+        "detail": "seven_day_uninstall_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad-limit_361",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_360",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_363",
+        "detail": "As-of-valid ad-specific cap."
+      }
+    ],
+    "rationale": "Starbucks: Both eligible ads have confirmed outcomes and meet the secondary uninstall guardrail. ad_13 is the more efficient option at $6.32 per first fulfilled in-app order versus $9.23 for ad_12, so any additional spend that can be used before the next operating cutoff should go to ad_13. No test is requested, and there is no budget cap provided here, so the plan is simply to allocate the additional spend to the better-performing eligible candidate and leave any unusable remainder unallocated. Unallocated USD 0.00 remains after rollout."
+  }
+}

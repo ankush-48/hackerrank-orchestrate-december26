@@ -1,0 +1,543 @@
+{
+  "case_id": "case_399",
+  "request": {
+    "campaign_id": "campaign_26",
+    "as_of": "2026-06-20",
+    "objective": "net_value",
+    "success_event": "retained_eligible_coastal_collection_order",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "fallback_invalid_response",
+    "planner_failure": {
+      "type": "ValidationError",
+      "schema_path": "properties/test_ideas/items/properties/arms/items/type",
+      "validator": "type"
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_233",
+      "scope_234"
+    ],
+    "ads": [
+      "ad_123",
+      "ad_124",
+      "ad_125",
+      "ad_126",
+      "ad_182"
+    ],
+    "deliveries": [
+      "delivery_684",
+      "delivery_685",
+      "delivery_686"
+    ],
+    "outcomes": [
+      "outcome-report_1423",
+      "outcome-report_1424",
+      "outcome-report_1425",
+      "outcome-report_1426",
+      "outcome-report_1427",
+      "outcome-report_1428"
+    ],
+    "secondary": [
+      "secondary-report_780",
+      "secondary-report_781",
+      "secondary-report_783"
+    ],
+    "comparisons": [
+      "ab-test_399",
+      "ab-test_399"
+    ],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_233",
+        "case_id": "case_399",
+        "country": "US",
+        "region": "New York",
+        "audience": "Shoppers looking for Bose Coastal Collection stock",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "35-54",
+        "eligible": true,
+        "max_spend_usd": 155.0
+      },
+      {
+        "scope_id": "scope_234",
+        "case_id": "case_399",
+        "country": "US",
+        "region": "Massachusetts",
+        "audience": "Shoppers looking for Bose Coastal Collection stock",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "35-54",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_123",
+        "campaign_id": "campaign_26",
+        "ad_copy": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+        "cta": "Shop Now",
+        "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "ad_source": "campaign",
+        "brand": "Bose"
+      },
+      {
+        "ad_id": "ad_124",
+        "campaign_id": "campaign_26",
+        "ad_copy": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection",
+        "cta": "Check availability",
+        "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "ad_source": "campaign",
+        "brand": "Bose"
+      },
+      {
+        "ad_id": "ad_125",
+        "campaign_id": "campaign_26",
+        "ad_copy": "Shop Sport Open Earbuds in the limited-edition Coastal Collection. Limited-edition Coastal Collection",
+        "cta": "Shop Now",
+        "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "ad_source": "campaign",
+        "brand": "Bose"
+      },
+      {
+        "ad_id": "ad_126",
+        "campaign_id": "campaign_26",
+        "ad_copy": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection",
+        "cta": "Shop Now",
+        "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "ad_source": "campaign",
+        "brand": "Bose"
+      },
+      {
+        "ad_id": "ad_182",
+        "campaign_id": "campaign_26",
+        "ad_copy": "Check availability for the Coastal Collection open earbuds first.\nLooking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+        "cta": "Shop Now",
+        "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "ad_source": "campaign",
+        "brand": "Bose"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_684",
+        "scope_id": "scope_233",
+        "delivery_date": "2026-06-05",
+        "impressions": 29722,
+        "clicks": 1226,
+        "interactions": 1532,
+        "video_starts": null,
+        "spend_usd": 373.4,
+        "ad_id": "ad_123",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_26",
+        "request_campaign_id": "campaign_26"
+      },
+      {
+        "delivery_id": "delivery_685",
+        "scope_id": "scope_233",
+        "delivery_date": "2026-06-05",
+        "impressions": 29722,
+        "clicks": 1272,
+        "interactions": 1573,
+        "video_starts": null,
+        "spend_usd": 373.4,
+        "ad_id": "ad_182",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_26",
+        "request_campaign_id": "campaign_26"
+      },
+      {
+        "delivery_id": "delivery_686",
+        "scope_id": "scope_234",
+        "delivery_date": "2026-06-05",
+        "impressions": 29217,
+        "clicks": 1700,
+        "interactions": 2185,
+        "video_starts": 3455,
+        "spend_usd": 317.45,
+        "ad_id": "ad_124",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_26",
+        "request_campaign_id": "campaign_26"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1423",
+        "delivery_id": "delivery_684",
+        "event": "coastal_order_placed",
+        "stage": "funnel",
+        "count": 292,
+        "reported_on": "2026-06-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1424",
+        "delivery_id": "delivery_684",
+        "event": "retained_eligible_coastal_collection_order",
+        "stage": "outcome",
+        "count": 65,
+        "reported_on": "2026-06-16",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1425",
+        "delivery_id": "delivery_685",
+        "event": "coastal_order_placed",
+        "stage": "funnel",
+        "count": 328,
+        "reported_on": "2026-06-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1426",
+        "delivery_id": "delivery_685",
+        "event": "retained_eligible_coastal_collection_order",
+        "stage": "outcome",
+        "count": 110,
+        "reported_on": "2026-06-16",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1427",
+        "delivery_id": "delivery_686",
+        "event": "coastal_order_placed",
+        "stage": "funnel",
+        "count": 475,
+        "reported_on": "2026-06-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1428",
+        "delivery_id": "delivery_686",
+        "event": "retained_eligible_coastal_collection_order",
+        "stage": "outcome",
+        "count": 135,
+        "reported_on": "2026-06-16",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_780",
+        "delivery_id": "delivery_684",
+        "metric": "coastal_collection_return_rate",
+        "numerator": 16,
+        "denominator": 242,
+        "window_days": 7,
+        "reported_on": "2026-06-19",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-12"
+      },
+      {
+        "report_id": "secondary-report_781",
+        "delivery_id": "delivery_685",
+        "metric": "coastal_collection_return_rate",
+        "numerator": null,
+        "denominator": 279,
+        "window_days": 7,
+        "reported_on": "2026-06-19",
+        "settles_on": "2026-06-24",
+        "review_window_ends_on": "2026-06-12"
+      },
+      {
+        "report_id": "secondary-report_783",
+        "delivery_id": "delivery_686",
+        "metric": "coastal_collection_return_rate",
+        "numerator": 30,
+        "denominator": 415,
+        "window_days": 7,
+        "reported_on": "2026-06-19",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-12"
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_399",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_684",
+        "assignment_method": "Arm A drew its control group at random from “Shoppers looking for Bose Coastal Collection stock”. Bose ran this ad in New York on 2026-06-05.",
+        "changed_element": "This is the Bose control in New York. The caption opens with “Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal…” The button reads “Shop Now”. Arm B contains the change. Added an opening line to the existing ad copy.",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Bose control ran on Instagram feed in New York on 2026-06-05.",
+        "reported_on": "2026-06-18"
+      },
+      {
+        "comparison_id": "ab-test_399",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_685",
+        "assignment_method": "Arm B received a randomized share of “Shoppers looking for Bose Coastal Collection stock”. Bose ran this ad in New York on 2026-06-05.",
+        "changed_element": "This is the Bose treatment in New York. The caption opens with “Check availability for the Coastal Collection open earbuds first.” The button reads “Shop Now”. Added an opening line to the existing ad copy.",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Bose treatment ran on Instagram feed in New York on 2026-06-05.",
+        "reported_on": "2026-06-18"
+      }
+    ],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_233"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 2356.6,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 6.61,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_182",
+      "scope": {
+        "scope_id": "scope_233"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 4246.6,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_234"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 5352.55,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 7.23,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_399",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 2356.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_182",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 4246.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_234"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 5352.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 7.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+        "reason": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_399",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Bose control in New York. The caption opens with “Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal…” The button reads “Shop Now”. Arm B contains the change. Added an opening line to the existing ad copy.",
+          "This is the Bose treatment in New York. The caption opens with “Check availability for the Coastal Collection open earbuds first.” The button reads “Shop Now”. Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Bose control ran on Instagram feed in New York on 2026-06-05.",
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Bose treatment ran on Instagram feed in New York on 2026-06-05."
+        ],
+        "finding": "[{\"comparison_id\":\"ab-test_399\",\"arm_id\":\"arm_01\",\"delivery_ids\":[\"delivery_684\"],\"pooling_supported\":true,\"spend_usd\":373.4,\"primary\":{\"name\":\"net_value\",\"value\":2356.6,\"unit\":\"USD\",\"status\":\"confirmed\",\"spend_usd\":373.4,\"qualifying_outcomes\":65},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.6115702479338845,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"numerator\":16,\"denominator\":242,\"meets_limit\":true}},{\"comparison_id\":\"ab-test_399\",\"arm_id\":\"arm_02\",\"delivery_ids\":[\"delivery_685\"],\"pooling_supported\":true,\"spend_usd\":373.4,\"primary\":{\"name\":\"net_value\",\"value\":4246.6,\"unit\":\"USD\",\"status\":\"confirmed\",\"spend_usd\":373.4,\"qualifying_outcomes\":110},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":8.0,\"numerator\":null,\"denominator\":null,\"meets_limit\":null}}]"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_399",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_233",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_234",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_684",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_685",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_686",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_1424",
+        "detail": "retained_eligible_coastal_collection_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1426",
+        "detail": "retained_eligible_coastal_collection_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1428",
+        "detail": "retained_eligible_coastal_collection_order outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_780",
+        "detail": "coastal_collection_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_781",
+        "detail": "coastal_collection_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_783",
+        "detail": "coastal_collection_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ab-test_399",
+        "detail": "Completed comparison design and arm assignment."
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "Bose: Objective net_value uses qualifying event retained_eligible_coastal_collection_order; unverified placements remain unfunded. Unallocated USD 0.00 remains after rollout."
+  }
+}

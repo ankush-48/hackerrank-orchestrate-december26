@@ -1,0 +1,553 @@
+{
+  "case_id": "case_77",
+  "request": {
+    "campaign_id": "campaign_10",
+    "as_of": "2026-08-22",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_ai_factory_guide_download",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_167",
+      "scope_168"
+    ],
+    "ads": [
+      "ad_157",
+      "ad_158",
+      "ad_46",
+      "ad_47",
+      "ad_48",
+      "ad_49"
+    ],
+    "deliveries": [
+      "delivery_584",
+      "delivery_585",
+      "delivery_586"
+    ],
+    "outcomes": [
+      "outcome-report_1223",
+      "outcome-report_1224",
+      "outcome-report_1225",
+      "outcome-report_1226",
+      "outcome-report_1227",
+      "outcome-report_1228"
+    ],
+    "secondary": [
+      "secondary-report_675",
+      "secondary-report_676",
+      "secondary-report_677"
+    ],
+    "comparisons": [
+      "ab-test_77",
+      "ab-test_77"
+    ],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_167",
+        "case_id": "case_77",
+        "country": "US",
+        "region": "Northeast",
+        "audience": "Infrastructure leads planning their first AI factory build",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "35-54",
+        "eligible": true,
+        "max_spend_usd": 120.0
+      },
+      {
+        "scope_id": "scope_168",
+        "case_id": "case_77",
+        "country": "US",
+        "region": "West Coast",
+        "audience": "Infrastructure leads planning their first AI factory build",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "35-54",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_157",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "cta": "Learn more",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_158",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "cta": "See Details",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_46",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "cta": "Learn more",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_47",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.",
+        "cta": "Download",
+        "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_48",
+        "campaign_id": "campaign_10",
+        "ad_copy": "GPU-driven NVIDIA DGX™ systems with Intel® Xeon® CPUs deliver predictable costs and unmatched AI performance at scale.",
+        "cta": "Download",
+        "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      },
+      {
+        "ad_id": "ad_49",
+        "campaign_id": "campaign_10",
+        "ad_copy": "Build your AI factory on NVIDIA DGX SuperPOD™, powered by GPU-driven NVIDIA DGX™ systems and Intel® Xeon® CPUs.",
+        "cta": "Learn more",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "ad_source": "campaign",
+        "brand": "NVIDIA"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_584",
+        "scope_id": "scope_167",
+        "delivery_date": "2026-03-30",
+        "impressions": 56279,
+        "clicks": 2110,
+        "interactions": 2611,
+        "video_starts": null,
+        "spend_usd": 720.12,
+        "ad_id": "ad_46",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_10",
+        "request_campaign_id": "campaign_10"
+      },
+      {
+        "delivery_id": "delivery_585",
+        "scope_id": "scope_167",
+        "delivery_date": "2026-03-30",
+        "impressions": 56279,
+        "clicks": 2182,
+        "interactions": 2638,
+        "video_starts": null,
+        "spend_usd": 720.12,
+        "ad_id": "ad_158",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_10",
+        "request_campaign_id": "campaign_10"
+      },
+      {
+        "delivery_id": "delivery_586",
+        "scope_id": "scope_168",
+        "delivery_date": "2026-03-30",
+        "impressions": 53317,
+        "clicks": 2157,
+        "interactions": 2681,
+        "video_starts": null,
+        "spend_usd": 612.12,
+        "ad_id": "ad_47",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_10",
+        "request_campaign_id": "campaign_10"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1223",
+        "delivery_id": "delivery_584",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 561,
+        "reported_on": "2026-03-31",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1224",
+        "delivery_id": "delivery_584",
+        "event": "unique_confirmed_ai_factory_guide_download",
+        "stage": "outcome",
+        "count": 78,
+        "reported_on": "2026-04-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1225",
+        "delivery_id": "delivery_585",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 787,
+        "reported_on": "2026-03-31",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1226",
+        "delivery_id": "delivery_585",
+        "event": "unique_confirmed_ai_factory_guide_download",
+        "stage": "outcome",
+        "count": 162,
+        "reported_on": "2026-04-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1227",
+        "delivery_id": "delivery_586",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 737,
+        "reported_on": "2026-04-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1228",
+        "delivery_id": "delivery_586",
+        "event": "unique_confirmed_ai_factory_guide_download",
+        "stage": "outcome",
+        "count": 192,
+        "reported_on": "2026-04-02",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_675",
+        "delivery_id": "delivery_584",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 36,
+        "denominator": 504,
+        "window_days": 3,
+        "reported_on": "2026-04-09",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-02"
+      },
+      {
+        "report_id": "secondary-report_676",
+        "delivery_id": "delivery_585",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 48,
+        "denominator": 672,
+        "window_days": 3,
+        "reported_on": "2026-04-09",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-02"
+      },
+      {
+        "report_id": "secondary-report_677",
+        "delivery_id": "delivery_586",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 42,
+        "denominator": 594,
+        "window_days": 3,
+        "reported_on": "2026-04-09",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-02"
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_77",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_584",
+        "assignment_method": "Arm A drew its control group at random from “Infrastructure leads planning their first AI factory build”. NVIDIA ran this ad in Northeast on 2026-03-30.",
+        "changed_element": "This is the NVIDIA control in Northeast. The caption opens with “Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure…” The button reads “Learn more”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Learn more” to “See Details”.",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The NVIDIA control ran on Facebook feed in Northeast on 2026-03-30.",
+        "reported_on": "2026-04-08"
+      },
+      {
+        "comparison_id": "ab-test_77",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_585",
+        "assignment_method": "Arm B received a randomized share of “Infrastructure leads planning their first AI factory build”. NVIDIA ran this ad in Northeast on 2026-03-30.",
+        "changed_element": "This is the NVIDIA treatment in Northeast. The caption opens with “Start here if you are planning AI factory infrastructure.” The button reads “See Details”. Added an opening line to the existing ad copy. The CTA changed from “Learn more” to “See Details”.",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The NVIDIA treatment ran on Facebook feed in Northeast on 2026-03-30.",
+        "reported_on": "2026-04-08"
+      }
+    ],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_167"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.23,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_158",
+      "scope": {
+        "scope_id": "scope_167"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.45,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_168"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.19,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 7.07,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_77",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_158",
+        "scope": {
+          "scope_id": "scope_167"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_167"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_158",
+        "scope": {
+          "scope_id": "scope_167"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_168"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_158",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "reason": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_77",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the NVIDIA control in Northeast. The caption opens with “Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure…” The button reads “Learn more”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Learn more” to “See Details”.",
+          "This is the NVIDIA treatment in Northeast. The caption opens with “Start here if you are planning AI factory infrastructure.” The button reads “See Details”. Added an opening line to the existing ad copy. The CTA changed from “Learn more” to “See Details”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The NVIDIA control ran on Facebook feed in Northeast on 2026-03-30.",
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The NVIDIA treatment ran on Facebook feed in Northeast on 2026-03-30."
+        ],
+        "finding": "[{\"comparison_id\":\"ab-test_77\",\"arm_id\":\"arm_01\",\"delivery_ids\":[\"delivery_584\"],\"pooling_supported\":true,\"spend_usd\":720.12,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.232307692307693,\"unit\":\"USD\",\"status\":\"confirmed\",\"spend_usd\":720.12,\"qualifying_outcomes\":78},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":7.142857142857143,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"numerator\":36,\"denominator\":504,\"meets_limit\":true}},{\"comparison_id\":\"ab-test_77\",\"arm_id\":\"arm_02\",\"delivery_ids\":[\"delivery_585\"],\"pooling_supported\":true,\"spend_usd\":720.12,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.445185185185185,\"unit\":\"USD\",\"status\":\"confirmed\",\"spend_usd\":720.12,\"qualifying_outcomes\":162},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":7.142857142857143,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"numerator\":48,\"denominator\":672,\"meets_limit\":true}}]"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_77",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_167",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_168",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_584",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_585",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_586",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_1224",
+        "detail": "unique_confirmed_ai_factory_guide_download outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1226",
+        "detail": "unique_confirmed_ai_factory_guide_download outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1228",
+        "detail": "unique_confirmed_ai_factory_guide_download outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_675",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_676",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_677",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ab-test_77",
+        "detail": "Completed comparison design and arm assignment."
+      },
+      {
+        "source_id": "ad_158",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "NVIDIA: The completed Northeast comparison shows the treatment with the added opening line and CTA change to “See Details” outperformed the control on the primary metric while both arms met the secondary guardrail. The treatment arm (arm_02 / ad_158) achieved a confirmed cost per unique confirmed AI factory guide download of $4.45 versus $9.23 for the control (arm_01 / ad_46), with failed guide delivery rate at 7.14% for both, within the 8.0% limit. Based on the supplied evidence, the single creative edit to credit is the added opening line paired with the CTA shift to “See Details,” and the repeatable candidate is ad_158 in scope_167, not the unrelated scope_168 result. Unallocated USD 0.00 remains after rollout."
+  }
+}

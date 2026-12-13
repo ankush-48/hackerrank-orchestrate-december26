@@ -1,0 +1,556 @@
+{
+  "case_id": "case_145",
+  "request": {
+    "campaign_id": "campaign_20",
+    "as_of": "2026-09-25",
+    "objective": "net_value",
+    "success_event": "retained_eligible_air_monarch_iv_order",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_389",
+      "scope_390"
+    ],
+    "ads": [
+      "ad_173",
+      "ad_218",
+      "ad_219",
+      "ad_92",
+      "ad_93",
+      "ad_94",
+      "ad_95",
+      "ad_96"
+    ],
+    "deliveries": [
+      "delivery_906",
+      "delivery_907",
+      "delivery_908"
+    ],
+    "outcomes": [
+      "outcome-report_1840",
+      "outcome-report_1841",
+      "outcome-report_1844",
+      "outcome-report_1842",
+      "outcome-report_1843",
+      "outcome-report_1845",
+      "outcome-report_1846"
+    ],
+    "secondary": [
+      "secondary-report_975",
+      "secondary-report_976",
+      "secondary-report_977"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": [
+      "ad-limit_749",
+      "ad-limit_751"
+    ]
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_389",
+        "case_id": "case_145",
+        "country": "US",
+        "region": "California",
+        "audience": "Shoppers comparing everyday trainers for long shifts",
+        "platform": "Google Ads",
+        "channel": "google_display",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "25-34",
+        "eligible": true,
+        "max_spend_usd": 125.0
+      },
+      {
+        "scope_id": "scope_390",
+        "case_id": "case_145",
+        "country": "BR",
+        "region": "São Paulo",
+        "audience": "Shoppers comparing everyday trainers for long shifts",
+        "platform": "Google Ads",
+        "channel": "google_display",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "25-34",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_173",
+        "campaign_id": "campaign_20",
+        "ad_copy": "Check available Air Monarch IV sizes before ordering.\nA trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+        "cta": "Shop Now",
+        "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "ad_source": "campaign",
+        "brand": "Nike"
+      },
+      {
+        "ad_id": "ad_218",
+        "campaign_id": "campaign_20",
+        "ad_copy": "See available sizes for the Nike Air Monarch IV before ordering.",
+        "cta": "Shop Now",
+        "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+        "ad_source": "campaign",
+        "brand": "Nike"
+      },
+      {
+        "ad_id": "ad_219",
+        "campaign_id": "campaign_20",
+        "ad_copy": "See available sizes for the Nike Air Monarch IV before ordering.",
+        "cta": "Shop Now",
+        "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "ad_source": "campaign",
+        "brand": "Nike"
+      },
+      {
+        "ad_id": "ad_92",
+        "campaign_id": "campaign_20",
+        "ad_copy": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+        "cta": "Shop Now",
+        "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "ad_source": "campaign",
+        "brand": "Nike"
+      },
+      {
+        "ad_id": "ad_93",
+        "campaign_id": "campaign_20",
+        "ad_copy": "Get the gear not afraid to put in the work. Nike Air Monarch IV",
+        "cta": "See available sizes",
+        "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+        "ad_source": "campaign",
+        "brand": "Nike"
+      },
+      {
+        "ad_id": "ad_94",
+        "campaign_id": "campaign_20",
+        "ad_copy": "Get the gear that goes hard on and off the field. Nike Air Monarch IV",
+        "cta": "Shop Now",
+        "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "ad_source": "campaign",
+        "brand": "Nike"
+      },
+      {
+        "ad_id": "ad_95",
+        "campaign_id": "campaign_20",
+        "ad_copy": "Take up to 40% off select styles. Valid in participating stores now through December 28, 2026.",
+        "cta": "Get Directions",
+        "media_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+        "ad_source": "peer",
+        "brand": "New Balance"
+      },
+      {
+        "ad_id": "ad_96",
+        "campaign_id": "campaign_20",
+        "ad_copy": "Get the gear not afraid to put in the work. Nike Air Monarch IV",
+        "cta": "Shop Now",
+        "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+        "ad_source": "campaign",
+        "brand": "Nike"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_906",
+        "scope_id": "scope_389",
+        "delivery_date": "2026-05-14",
+        "impressions": 122039,
+        "clicks": 6753,
+        "interactions": 7488,
+        "video_starts": null,
+        "spend_usd": 1480.87,
+        "ad_id": "ad_92",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_20",
+        "request_campaign_id": "campaign_20"
+      },
+      {
+        "delivery_id": "delivery_907",
+        "scope_id": "scope_389",
+        "delivery_date": "2026-05-14",
+        "impressions": 142918,
+        "clicks": 4172,
+        "interactions": 5092,
+        "video_starts": null,
+        "spend_usd": 1480.87,
+        "ad_id": "ad_93",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_20",
+        "request_campaign_id": "campaign_20"
+      },
+      {
+        "delivery_id": "delivery_908",
+        "scope_id": "scope_390",
+        "delivery_date": "2026-05-14",
+        "impressions": 275491,
+        "clicks": 8986,
+        "interactions": 10615,
+        "video_starts": null,
+        "spend_usd": 1480.87,
+        "ad_id": "ad_92",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_20",
+        "request_campaign_id": "campaign_20"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1840",
+        "delivery_id": "delivery_906",
+        "event": "air_monarch_order_placed",
+        "stage": "funnel",
+        "count": 1428,
+        "reported_on": "2026-05-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1841",
+        "delivery_id": "delivery_906",
+        "event": "retained_eligible_air_monarch_iv_order",
+        "stage": "outcome",
+        "count": 391,
+        "reported_on": "2026-05-22",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1844",
+        "delivery_id": "delivery_906",
+        "event": "retained_eligible_air_monarch_iv_order",
+        "stage": "outcome",
+        "count": 221,
+        "reported_on": "2026-05-24",
+        "settles_on": null,
+        "measurement_definition": "Signed review replacing the cumulative snapshot. Exclusions include wrong SKU, returned pair, or unavailable size."
+      },
+      {
+        "report_id": "outcome-report_1842",
+        "delivery_id": "delivery_907",
+        "event": "air_monarch_order_placed",
+        "stage": "funnel",
+        "count": 1700,
+        "reported_on": "2026-05-15",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1843",
+        "delivery_id": "delivery_907",
+        "event": "retained_eligible_air_monarch_iv_order",
+        "stage": "outcome",
+        "count": 289,
+        "reported_on": "2026-05-22",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1845",
+        "delivery_id": "delivery_908",
+        "event": "air_monarch_order_placed",
+        "stage": "funnel",
+        "count": 2227,
+        "reported_on": "2026-05-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1846",
+        "delivery_id": "delivery_908",
+        "event": "retained_eligible_air_monarch_iv_order",
+        "stage": "outcome",
+        "count": 476,
+        "reported_on": "2026-05-22",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_975",
+        "delivery_id": "delivery_906",
+        "metric": "eligible_air_monarch_iv_return_rate",
+        "numerator": 102,
+        "denominator": 1428,
+        "window_days": 7,
+        "reported_on": "2026-05-23",
+        "settles_on": null,
+        "review_window_ends_on": "2026-05-21"
+      },
+      {
+        "report_id": "secondary-report_976",
+        "delivery_id": "delivery_907",
+        "metric": "eligible_air_monarch_iv_return_rate",
+        "numerator": 119,
+        "denominator": 1700,
+        "window_days": 7,
+        "reported_on": "2026-05-21",
+        "settles_on": null,
+        "review_window_ends_on": "2026-05-21"
+      },
+      {
+        "report_id": "secondary-report_977",
+        "delivery_id": "delivery_908",
+        "metric": "eligible_air_monarch_iv_return_rate",
+        "numerator": 170,
+        "denominator": 2227,
+        "window_days": 7,
+        "reported_on": "2026-05-21",
+        "settles_on": null,
+        "review_window_ends_on": "2026-05-21"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_749",
+        "scope_id": "scope_389",
+        "ad_id": "ad_92",
+        "max_spend_usd": 125.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-09-24",
+        "reported_on": "2026-09-24",
+        "reason": "Signed account finance terms for this full $125 booking. Contribution is $28.00 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      },
+      {
+        "limit_id": "ad-limit_751",
+        "scope_id": "scope_389",
+        "ad_id": "ad_93",
+        "max_spend_usd": 125.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-09-24",
+        "reported_on": "2026-09-24",
+        "reason": "Signed account finance terms for this full $125 booking. Contribution is $18.00 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      }
+    ]
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_389"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_389"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_390"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.63,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_145",
+    "allocations_json": [],
+    "unallocated_budget_usd": 125.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_390"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_145",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_389",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_390",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_906",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_907",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_908",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_1841",
+        "detail": "retained_eligible_air_monarch_iv_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1844",
+        "detail": "retained_eligible_air_monarch_iv_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1843",
+        "detail": "retained_eligible_air_monarch_iv_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1846",
+        "detail": "retained_eligible_air_monarch_iv_order outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_975",
+        "detail": "eligible_air_monarch_iv_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_976",
+        "detail": "eligible_air_monarch_iv_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_977",
+        "detail": "eligible_air_monarch_iv_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad-limit_749",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_751",
+        "detail": "As-of-valid ad-specific cap."
+      }
+    ],
+    "rationale": "Nike: No allocation can be recommended from the provided evidence because the eligible candidate set is empty and the primary net value is unavailable for all listed variants. The settled secondary return-rate check is confirmed for the listed metrics (all at or below the 10.0% limit), but that alone does not establish positive net value. Since the question asks to use at most one reservation and leave the budget unallocated if neither offers positive net value, the safest recommendation is to leave the budget unallocated. Unallocated USD 125.00 remains after rollout. Reconsider after qualifying outcomes settle and an eligible placement's secondary metric is confirmed within its limit."
+  }
+}

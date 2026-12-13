@@ -1,0 +1,2360 @@
+{
+  "case_id": "case_12",
+  "request": {
+    "campaign_id": "campaign_11",
+    "as_of": "2026-12-16",
+    "objective": "net_value",
+    "success_event": "retained_eligible_playset_order",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "cache_miss_fallback",
+    "planner_status": "warm",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_101",
+      "scope_102",
+      "scope_41",
+      "scope_46"
+    ],
+    "ads": [
+      "ad_159",
+      "ad_50",
+      "ad_51",
+      "ad_52",
+      "ad_53"
+    ],
+    "deliveries": [
+      "delivery_185",
+      "delivery_186",
+      "delivery_188",
+      "delivery_190",
+      "delivery_192",
+      "delivery_198",
+      "delivery_199",
+      "delivery_200",
+      "delivery_189",
+      "delivery_191",
+      "delivery_194",
+      "delivery_195",
+      "delivery_196",
+      "delivery_187",
+      "delivery_193",
+      "delivery_197"
+    ],
+    "outcomes": [
+      "outcome-report_369",
+      "outcome-report_370",
+      "outcome-report_371",
+      "outcome-report_372",
+      "outcome-report_373",
+      "outcome-report_374",
+      "outcome-report_375",
+      "outcome-report_376",
+      "outcome-report_377",
+      "outcome-report_378",
+      "outcome-report_379",
+      "outcome-report_380",
+      "outcome-report_381",
+      "outcome-report_382",
+      "outcome-report_383",
+      "outcome-report_384",
+      "outcome-report_385",
+      "outcome-report_386",
+      "outcome-report_387",
+      "outcome-report_388",
+      "outcome-report_389",
+      "outcome-report_390",
+      "outcome-report_391",
+      "outcome-report_392",
+      "outcome-report_393",
+      "outcome-report_394",
+      "outcome-report_395",
+      "outcome-report_396",
+      "outcome-report_397",
+      "outcome-report_398",
+      "outcome-report_399",
+      "outcome-report_400"
+    ],
+    "secondary": [
+      "secondary-report_206",
+      "secondary-report_207",
+      "secondary-report_208",
+      "secondary-report_210",
+      "secondary-report_211",
+      "secondary-report_212",
+      "secondary-report_213",
+      "secondary-report_214",
+      "secondary-report_215",
+      "secondary-report_216",
+      "secondary-report_217",
+      "secondary-report_219",
+      "secondary-report_220",
+      "secondary-report_221",
+      "secondary-report_222",
+      "secondary-report_223"
+    ],
+    "comparisons": [],
+    "video_segments": [
+      "video-segment_139",
+      "video-segment_140",
+      "video-segment_141",
+      "video-segment_142",
+      "video-segment_143",
+      "video-segment_144",
+      "video-segment_145",
+      "video-segment_146",
+      "video-segment_147",
+      "video-segment_148",
+      "video-segment_149",
+      "video-segment_150",
+      "video-segment_151",
+      "video-segment_152",
+      "video-segment_153",
+      "video-segment_154",
+      "video-segment_155",
+      "video-segment_156",
+      "video-segment_157",
+      "video-segment_158",
+      "video-segment_159",
+      "video-segment_160",
+      "video-segment_161",
+      "video-segment_162",
+      "video-segment_163",
+      "video-segment_164",
+      "video-segment_165",
+      "video-segment_166",
+      "video-segment_167",
+      "video-segment_168",
+      "video-segment_169",
+      "video-segment_170"
+    ],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_101",
+        "case_id": "case_12",
+        "country": "US",
+        "region": "Midwest",
+        "audience": "eligible holiday playset shoppers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 75.0
+      },
+      {
+        "scope_id": "scope_102",
+        "case_id": "case_12",
+        "country": "US",
+        "region": "Northeast",
+        "audience": "eligible holiday playset shoppers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18–24",
+        "eligible": false,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_41",
+        "case_id": "case_12",
+        "country": "US",
+        "region": "Midwest",
+        "audience": "eligible holiday playset shoppers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "18–24",
+        "eligible": false,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_46",
+        "case_id": "case_12",
+        "country": "US",
+        "region": "Northeast",
+        "audience": "eligible holiday playset shoppers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 89.0
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_159",
+        "campaign_id": "campaign_11",
+        "ad_copy": "Check when the Cozy Cottage playset can arrive before ordering.\nShopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
+        "cta": "Shop now",
+        "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "ad_source": "campaign",
+        "brand": "Barnes & Noble"
+      },
+      {
+        "ad_id": "ad_50",
+        "campaign_id": "campaign_11",
+        "ad_copy": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
+        "cta": "Shop now",
+        "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "ad_source": "campaign",
+        "brand": "Barnes & Noble"
+      },
+      {
+        "ad_id": "ad_51",
+        "campaign_id": "campaign_11",
+        "ad_copy": "Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.",
+        "cta": "Shop Now",
+        "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "ad_source": "campaign",
+        "brand": "Barnes & Noble"
+      },
+      {
+        "ad_id": "ad_52",
+        "campaign_id": "campaign_11",
+        "ad_copy": "Discover the Calico Critters Red Roof Cozy Cottage—your new home-sweet-home in Calico Village! 🏡✨",
+        "cta": "Shop now",
+        "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "ad_source": "campaign",
+        "brand": "Barnes & Noble"
+      },
+      {
+        "ad_id": "ad_53",
+        "campaign_id": "campaign_11",
+        "ad_copy": "Welcome to imaginative learning! 🏠 The Red Roof Country Home playset inspires creative storytelling, nurturing social skills & emotional intelligence.",
+        "cta": "Shop Now",
+        "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "ad_source": "campaign",
+        "brand": "Barnes & Noble"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_185",
+        "scope_id": "scope_46",
+        "delivery_date": "2026-12-03",
+        "impressions": 9268,
+        "clicks": 87,
+        "interactions": 107,
+        "video_starts": 720,
+        "spend_usd": 58.0,
+        "ad_id": "ad_51",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_11",
+        "request_campaign_id": "campaign_11"
+      },
+      {
+        "delivery_id": "delivery_186",
+        "scope_id": "scope_46",
+        "delivery_date": "2026-12-03",
+        "impressions": 5251,
+        "clicks": 101,
+        "interactions": 129,
+        "video_starts": 733,
+        "spend_usd": 73.0,
+        "ad_id": "ad_53",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_11",
+        "request_campaign_id": "campaign_11"
+      },
+      {
+        "delivery_id": "delivery_188",
+        "scope_id": "scope_46",
+        "delivery_date": "2026-12-03",
+        "impressions": 3819,
+        "clicks": 94,
+        "interactions": 107,
+        "video_starts": 508,
+        "spend_usd": 58.0,
+        "ad_id": "ad_50",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_11",
+        "request_campaign_id": "campaign_11"
+      },
+      {
+        "delivery_id": "delivery_190",
+        "scope_id": "scope_102",
+        "delivery_date": "2026-12-03",
+        "impressions": 5829,
+        "clicks": 101,
+        "interactions": 118,
+        "video_starts": 835,
+        "spend_usd": 69.0,
+        "ad_id": "ad_50",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_11",
+        "request_campaign_id": "campaign_11"
+      },
+      {
+        "delivery_id": "delivery_192",
+        "scope_id": "scope_102",
+        "delivery_date": "2026-12-03",
+        "impressions": 6781,
+        "clicks": 114,
+        "interactions": 119,
+        "video_starts": 1142,
+        "spend_usd": 69.0,
+        "ad_id": "ad_52",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_11",
+        "request_campaign_id": "campaign_11"
+      },
+      {
+        "delivery_id": "delivery_198",
+        "scope_id": "scope_41",
+        "delivery_date": "2026-12-03",
+        "impressions": 5936,
+        "clicks": 173,
+        "interactions": 183,
+        "video_starts": 1095,
+        "spend_usd": 71.0,
+        "ad_id": "ad_51",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_11",
+        "request_campaign_id": "campaign_11"
+      },
+      {
+        "delivery_id": "delivery_199",
+        "scope_id": "scope_41",
+        "delivery_date": "2026-12-03",
+        "impressions": 8946,
+        "clicks": 186,
+        "interactions": 195,
+        "video_starts": 971,
+        "spend_usd": 53.0,
+        "ad_id": "ad_53",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_11",
+        "request_campaign_id": "campaign_11"
+      },
+      {
+        "delivery_id": "delivery_200",
+        "scope_id": "scope_41",
+        "delivery_date": "2026-12-03",
+        "impressions": 4534,
+        "clicks": 107,
+        "interactions": 137,
+        "video_starts": 1067,
+        "spend_usd": 78.0,
+        "ad_id": "ad_50",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_11",
+        "request_campaign_id": "campaign_11"
+      },
+      {
+        "delivery_id": "delivery_189",
+        "scope_id": "scope_102",
+        "delivery_date": "2026-12-04",
+        "impressions": 4455,
+        "clicks": 184,
+        "interactions": 190,
+        "video_starts": 832,
+        "spend_usd": 79.0,
+        "ad_id": "ad_51",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_11",
+        "request_campaign_id": "campaign_11"
+      },
+      {
+        "delivery_id": "delivery_191",
+        "scope_id": "scope_102",
+        "delivery_date": "2026-12-04",
+        "impressions": 4428,
+        "clicks": 142,
+        "interactions": 149,
+        "video_starts": 639,
+        "spend_usd": 64.0,
+        "ad_id": "ad_53",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_11",
+        "request_campaign_id": "campaign_11"
+      },
+      {
+        "delivery_id": "delivery_194",
+        "scope_id": "scope_101",
+        "delivery_date": "2026-12-04",
+        "impressions": 7649,
+        "clicks": 105,
+        "interactions": 120,
+        "video_starts": 450,
+        "spend_usd": 61.0,
+        "ad_id": "ad_53",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_11",
+        "request_campaign_id": "campaign_11"
+      },
+      {
+        "delivery_id": "delivery_195",
+        "scope_id": "scope_101",
+        "delivery_date": "2026-12-04",
+        "impressions": 5385,
+        "clicks": 68,
+        "interactions": 80,
+        "video_starts": 1006,
+        "spend_usd": 72.0,
+        "ad_id": "ad_52",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_11",
+        "request_campaign_id": "campaign_11"
+      },
+      {
+        "delivery_id": "delivery_196",
+        "scope_id": "scope_101",
+        "delivery_date": "2026-12-04",
+        "impressions": 8753,
+        "clicks": 87,
+        "interactions": 114,
+        "video_starts": 711,
+        "spend_usd": 76.0,
+        "ad_id": "ad_50",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_11",
+        "request_campaign_id": "campaign_11"
+      },
+      {
+        "delivery_id": "delivery_187",
+        "scope_id": "scope_46",
+        "delivery_date": "2026-12-05",
+        "impressions": 4144,
+        "clicks": 65,
+        "interactions": 79,
+        "video_starts": 950,
+        "spend_usd": 80.0,
+        "ad_id": "ad_52",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_11",
+        "request_campaign_id": "campaign_11"
+      },
+      {
+        "delivery_id": "delivery_193",
+        "scope_id": "scope_101",
+        "delivery_date": "2026-12-05",
+        "impressions": 8053,
+        "clicks": 128,
+        "interactions": 138,
+        "video_starts": 1094,
+        "spend_usd": 76.0,
+        "ad_id": "ad_51",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_11",
+        "request_campaign_id": "campaign_11"
+      },
+      {
+        "delivery_id": "delivery_197",
+        "scope_id": "scope_41",
+        "delivery_date": "2026-12-05",
+        "impressions": 6283,
+        "clicks": 121,
+        "interactions": 149,
+        "video_starts": 485,
+        "spend_usd": 71.0,
+        "ad_id": "ad_52",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_11",
+        "request_campaign_id": "campaign_11"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_369",
+        "delivery_id": "delivery_185",
+        "event": "playset_order_placed",
+        "stage": "funnel",
+        "count": 44,
+        "reported_on": "2026-12-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_370",
+        "delivery_id": "delivery_185",
+        "event": "retained_eligible_playset_order",
+        "stage": "outcome",
+        "count": 19,
+        "reported_on": "2026-12-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_371",
+        "delivery_id": "delivery_186",
+        "event": "playset_order_placed",
+        "stage": "funnel",
+        "count": 33,
+        "reported_on": "2026-12-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_372",
+        "delivery_id": "delivery_186",
+        "event": "retained_eligible_playset_order",
+        "stage": "outcome",
+        "count": 16,
+        "reported_on": "2026-12-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_373",
+        "delivery_id": "delivery_187",
+        "event": "playset_order_placed",
+        "stage": "funnel",
+        "count": 40,
+        "reported_on": "2026-12-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_374",
+        "delivery_id": "delivery_187",
+        "event": "retained_eligible_playset_order",
+        "stage": "outcome",
+        "count": 12,
+        "reported_on": "2026-12-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_375",
+        "delivery_id": "delivery_188",
+        "event": "playset_order_placed",
+        "stage": "funnel",
+        "count": 40,
+        "reported_on": "2026-12-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_376",
+        "delivery_id": "delivery_188",
+        "event": "retained_eligible_playset_order",
+        "stage": "outcome",
+        "count": 8,
+        "reported_on": "2026-12-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_377",
+        "delivery_id": "delivery_189",
+        "event": "playset_order_placed",
+        "stage": "funnel",
+        "count": 46,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_378",
+        "delivery_id": "delivery_189",
+        "event": "retained_eligible_playset_order",
+        "stage": "outcome",
+        "count": 27,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_379",
+        "delivery_id": "delivery_190",
+        "event": "playset_order_placed",
+        "stage": "funnel",
+        "count": 46,
+        "reported_on": "2026-12-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_380",
+        "delivery_id": "delivery_190",
+        "event": "retained_eligible_playset_order",
+        "stage": "outcome",
+        "count": 26,
+        "reported_on": "2026-12-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_381",
+        "delivery_id": "delivery_191",
+        "event": "playset_order_placed",
+        "stage": "funnel",
+        "count": 42,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_382",
+        "delivery_id": "delivery_191",
+        "event": "retained_eligible_playset_order",
+        "stage": "outcome",
+        "count": 21,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_383",
+        "delivery_id": "delivery_192",
+        "event": "playset_order_placed",
+        "stage": "funnel",
+        "count": 29,
+        "reported_on": "2026-12-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_384",
+        "delivery_id": "delivery_192",
+        "event": "retained_eligible_playset_order",
+        "stage": "outcome",
+        "count": 20,
+        "reported_on": "2026-12-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_385",
+        "delivery_id": "delivery_193",
+        "event": "playset_order_placed",
+        "stage": "funnel",
+        "count": 32,
+        "reported_on": "2026-12-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_386",
+        "delivery_id": "delivery_193",
+        "event": "retained_eligible_playset_order",
+        "stage": "outcome",
+        "count": 18,
+        "reported_on": "2026-12-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_387",
+        "delivery_id": "delivery_194",
+        "event": "playset_order_placed",
+        "stage": "funnel",
+        "count": 44,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_388",
+        "delivery_id": "delivery_194",
+        "event": "retained_eligible_playset_order",
+        "stage": "outcome",
+        "count": 15,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_389",
+        "delivery_id": "delivery_195",
+        "event": "playset_order_placed",
+        "stage": "funnel",
+        "count": 32,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_390",
+        "delivery_id": "delivery_195",
+        "event": "retained_eligible_playset_order",
+        "stage": "outcome",
+        "count": 13,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_391",
+        "delivery_id": "delivery_196",
+        "event": "playset_order_placed",
+        "stage": "funnel",
+        "count": 33,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_392",
+        "delivery_id": "delivery_196",
+        "event": "retained_eligible_playset_order",
+        "stage": "outcome",
+        "count": 8,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_393",
+        "delivery_id": "delivery_197",
+        "event": "playset_order_placed",
+        "stage": "funnel",
+        "count": 53,
+        "reported_on": "2026-12-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_394",
+        "delivery_id": "delivery_197",
+        "event": "retained_eligible_playset_order",
+        "stage": "outcome",
+        "count": 27,
+        "reported_on": "2026-12-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_395",
+        "delivery_id": "delivery_198",
+        "event": "playset_order_placed",
+        "stage": "funnel",
+        "count": 40,
+        "reported_on": "2026-12-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_396",
+        "delivery_id": "delivery_198",
+        "event": "retained_eligible_playset_order",
+        "stage": "outcome",
+        "count": 25,
+        "reported_on": "2026-12-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_397",
+        "delivery_id": "delivery_199",
+        "event": "playset_order_placed",
+        "stage": "funnel",
+        "count": 46,
+        "reported_on": "2026-12-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_398",
+        "delivery_id": "delivery_199",
+        "event": "retained_eligible_playset_order",
+        "stage": "outcome",
+        "count": 23,
+        "reported_on": "2026-12-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_399",
+        "delivery_id": "delivery_200",
+        "event": "playset_order_placed",
+        "stage": "funnel",
+        "count": 29,
+        "reported_on": "2026-12-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_400",
+        "delivery_id": "delivery_200",
+        "event": "retained_eligible_playset_order",
+        "stage": "outcome",
+        "count": 19,
+        "reported_on": "2026-12-10",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_206",
+        "delivery_id": "delivery_185",
+        "metric": "playset_return_rate",
+        "numerator": 4,
+        "denominator": 23,
+        "window_days": 3,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-06"
+      },
+      {
+        "report_id": "secondary-report_207",
+        "delivery_id": "delivery_186",
+        "metric": "playset_return_rate",
+        "numerator": 1,
+        "denominator": 17,
+        "window_days": 3,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-06"
+      },
+      {
+        "report_id": "secondary-report_208",
+        "delivery_id": "delivery_187",
+        "metric": "playset_return_rate",
+        "numerator": null,
+        "denominator": 13,
+        "window_days": 3,
+        "reported_on": "2026-12-16",
+        "settles_on": "2026-12-17",
+        "review_window_ends_on": "2026-12-08"
+      },
+      {
+        "report_id": "secondary-report_210",
+        "delivery_id": "delivery_188",
+        "metric": "playset_return_rate",
+        "numerator": 1,
+        "denominator": 9,
+        "window_days": 3,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-06"
+      },
+      {
+        "report_id": "secondary-report_211",
+        "delivery_id": "delivery_189",
+        "metric": "playset_return_rate",
+        "numerator": 6,
+        "denominator": 33,
+        "window_days": 3,
+        "reported_on": "2026-12-12",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-07"
+      },
+      {
+        "report_id": "secondary-report_212",
+        "delivery_id": "delivery_190",
+        "metric": "playset_return_rate",
+        "numerator": 1,
+        "denominator": 27,
+        "window_days": 3,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-06"
+      },
+      {
+        "report_id": "secondary-report_213",
+        "delivery_id": "delivery_191",
+        "metric": "playset_return_rate",
+        "numerator": 1,
+        "denominator": 22,
+        "window_days": 3,
+        "reported_on": "2026-12-12",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-07"
+      },
+      {
+        "report_id": "secondary-report_214",
+        "delivery_id": "delivery_192",
+        "metric": "playset_return_rate",
+        "numerator": 1,
+        "denominator": 21,
+        "window_days": 3,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-06"
+      },
+      {
+        "report_id": "secondary-report_215",
+        "delivery_id": "delivery_193",
+        "metric": "playset_return_rate",
+        "numerator": 4,
+        "denominator": 22,
+        "window_days": 3,
+        "reported_on": "2026-12-13",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-08"
+      },
+      {
+        "report_id": "secondary-report_216",
+        "delivery_id": "delivery_194",
+        "metric": "playset_return_rate",
+        "numerator": 1,
+        "denominator": 16,
+        "window_days": 3,
+        "reported_on": "2026-12-12",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-07"
+      },
+      {
+        "report_id": "secondary-report_217",
+        "delivery_id": "delivery_195",
+        "metric": "playset_return_rate",
+        "numerator": null,
+        "denominator": 14,
+        "window_days": 3,
+        "reported_on": "2026-12-16",
+        "settles_on": "2026-12-17",
+        "review_window_ends_on": "2026-12-07"
+      },
+      {
+        "report_id": "secondary-report_219",
+        "delivery_id": "delivery_196",
+        "metric": "playset_return_rate",
+        "numerator": 1,
+        "denominator": 9,
+        "window_days": 3,
+        "reported_on": "2026-12-12",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-07"
+      },
+      {
+        "report_id": "secondary-report_220",
+        "delivery_id": "delivery_197",
+        "metric": "playset_return_rate",
+        "numerator": 6,
+        "denominator": 33,
+        "window_days": 3,
+        "reported_on": "2026-12-13",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-08"
+      },
+      {
+        "report_id": "secondary-report_221",
+        "delivery_id": "delivery_198",
+        "metric": "playset_return_rate",
+        "numerator": 1,
+        "denominator": 26,
+        "window_days": 3,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-06"
+      },
+      {
+        "report_id": "secondary-report_222",
+        "delivery_id": "delivery_199",
+        "metric": "playset_return_rate",
+        "numerator": 1,
+        "denominator": 24,
+        "window_days": 3,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-06"
+      },
+      {
+        "report_id": "secondary-report_223",
+        "delivery_id": "delivery_200",
+        "metric": "playset_return_rate",
+        "numerator": 1,
+        "denominator": 20,
+        "window_days": 3,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-06"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [
+      {
+        "segment_report_id": "video-segment_139",
+        "delivery_id": "delivery_185",
+        "segment_start_ms": 0,
+        "segment_end_ms": 3080,
+        "playbacks_at_start": 720,
+        "playbacks_at_end": 422,
+        "cta_clicks": 8,
+        "reported_on": "2026-12-10"
+      },
+      {
+        "segment_report_id": "video-segment_140",
+        "delivery_id": "delivery_185",
+        "segment_start_ms": 3080,
+        "segment_end_ms": 5120,
+        "playbacks_at_start": 422,
+        "playbacks_at_end": 362,
+        "cta_clicks": 13,
+        "reported_on": "2026-12-10"
+      },
+      {
+        "segment_report_id": "video-segment_141",
+        "delivery_id": "delivery_186",
+        "segment_start_ms": 0,
+        "segment_end_ms": 3080,
+        "playbacks_at_start": 733,
+        "playbacks_at_end": 477,
+        "cta_clicks": 3,
+        "reported_on": "2026-12-10"
+      },
+      {
+        "segment_report_id": "video-segment_142",
+        "delivery_id": "delivery_186",
+        "segment_start_ms": 3080,
+        "segment_end_ms": 5120,
+        "playbacks_at_start": 477,
+        "playbacks_at_end": 391,
+        "cta_clicks": 9,
+        "reported_on": "2026-12-10"
+      },
+      {
+        "segment_report_id": "video-segment_143",
+        "delivery_id": "delivery_187",
+        "segment_start_ms": 0,
+        "segment_end_ms": 1635,
+        "playbacks_at_start": 950,
+        "playbacks_at_end": 771,
+        "cta_clicks": 3,
+        "reported_on": "2026-12-12"
+      },
+      {
+        "segment_report_id": "video-segment_144",
+        "delivery_id": "delivery_187",
+        "segment_start_ms": 1635,
+        "segment_end_ms": 5105,
+        "playbacks_at_start": 771,
+        "playbacks_at_end": 458,
+        "cta_clicks": 6,
+        "reported_on": "2026-12-12"
+      },
+      {
+        "segment_report_id": "video-segment_145",
+        "delivery_id": "delivery_188",
+        "segment_start_ms": 0,
+        "segment_end_ms": 1635,
+        "playbacks_at_start": 508,
+        "playbacks_at_end": 394,
+        "cta_clicks": 4,
+        "reported_on": "2026-12-10"
+      },
+      {
+        "segment_report_id": "video-segment_146",
+        "delivery_id": "delivery_188",
+        "segment_start_ms": 1635,
+        "segment_end_ms": 5105,
+        "playbacks_at_start": 394,
+        "playbacks_at_end": 225,
+        "cta_clicks": 5,
+        "reported_on": "2026-12-10"
+      },
+      {
+        "segment_report_id": "video-segment_147",
+        "delivery_id": "delivery_189",
+        "segment_start_ms": 0,
+        "segment_end_ms": 3080,
+        "playbacks_at_start": 832,
+        "playbacks_at_end": 477,
+        "cta_clicks": 5,
+        "reported_on": "2026-12-11"
+      },
+      {
+        "segment_report_id": "video-segment_148",
+        "delivery_id": "delivery_189",
+        "segment_start_ms": 3080,
+        "segment_end_ms": 5120,
+        "playbacks_at_start": 477,
+        "playbacks_at_end": 406,
+        "cta_clicks": 6,
+        "reported_on": "2026-12-11"
+      },
+      {
+        "segment_report_id": "video-segment_149",
+        "delivery_id": "delivery_190",
+        "segment_start_ms": 0,
+        "segment_end_ms": 1635,
+        "playbacks_at_start": 835,
+        "playbacks_at_end": 690,
+        "cta_clicks": 13,
+        "reported_on": "2026-12-10"
+      },
+      {
+        "segment_report_id": "video-segment_150",
+        "delivery_id": "delivery_190",
+        "segment_start_ms": 1635,
+        "segment_end_ms": 5105,
+        "playbacks_at_start": 690,
+        "playbacks_at_end": 441,
+        "cta_clicks": 23,
+        "reported_on": "2026-12-10"
+      },
+      {
+        "segment_report_id": "video-segment_151",
+        "delivery_id": "delivery_191",
+        "segment_start_ms": 0,
+        "segment_end_ms": 3080,
+        "playbacks_at_start": 639,
+        "playbacks_at_end": 359,
+        "cta_clicks": 45,
+        "reported_on": "2026-12-11"
+      },
+      {
+        "segment_report_id": "video-segment_152",
+        "delivery_id": "delivery_191",
+        "segment_start_ms": 3080,
+        "segment_end_ms": 5120,
+        "playbacks_at_start": 359,
+        "playbacks_at_end": 285,
+        "cta_clicks": 6,
+        "reported_on": "2026-12-11"
+      },
+      {
+        "segment_report_id": "video-segment_153",
+        "delivery_id": "delivery_192",
+        "segment_start_ms": 0,
+        "segment_end_ms": 1635,
+        "playbacks_at_start": 1142,
+        "playbacks_at_end": 824,
+        "cta_clicks": 6,
+        "reported_on": "2026-12-10"
+      },
+      {
+        "segment_report_id": "video-segment_154",
+        "delivery_id": "delivery_192",
+        "segment_start_ms": 1635,
+        "segment_end_ms": 5105,
+        "playbacks_at_start": 824,
+        "playbacks_at_end": 457,
+        "cta_clicks": 13,
+        "reported_on": "2026-12-10"
+      },
+      {
+        "segment_report_id": "video-segment_155",
+        "delivery_id": "delivery_193",
+        "segment_start_ms": 0,
+        "segment_end_ms": 3080,
+        "playbacks_at_start": 1094,
+        "playbacks_at_end": 604,
+        "cta_clicks": 3,
+        "reported_on": "2026-12-12"
+      },
+      {
+        "segment_report_id": "video-segment_156",
+        "delivery_id": "delivery_193",
+        "segment_start_ms": 3080,
+        "segment_end_ms": 5120,
+        "playbacks_at_start": 604,
+        "playbacks_at_end": 470,
+        "cta_clicks": 0,
+        "reported_on": "2026-12-12"
+      },
+      {
+        "segment_report_id": "video-segment_157",
+        "delivery_id": "delivery_194",
+        "segment_start_ms": 0,
+        "segment_end_ms": 3080,
+        "playbacks_at_start": 450,
+        "playbacks_at_end": 261,
+        "cta_clicks": 1,
+        "reported_on": "2026-12-11"
+      },
+      {
+        "segment_report_id": "video-segment_158",
+        "delivery_id": "delivery_194",
+        "segment_start_ms": 3080,
+        "segment_end_ms": 5120,
+        "playbacks_at_start": 261,
+        "playbacks_at_end": 200,
+        "cta_clicks": 2,
+        "reported_on": "2026-12-11"
+      },
+      {
+        "segment_report_id": "video-segment_159",
+        "delivery_id": "delivery_195",
+        "segment_start_ms": 0,
+        "segment_end_ms": 1635,
+        "playbacks_at_start": 1006,
+        "playbacks_at_end": 816,
+        "cta_clicks": 1,
+        "reported_on": "2026-12-11"
+      },
+      {
+        "segment_report_id": "video-segment_160",
+        "delivery_id": "delivery_195",
+        "segment_start_ms": 1635,
+        "segment_end_ms": 5105,
+        "playbacks_at_start": 816,
+        "playbacks_at_end": 567,
+        "cta_clicks": 3,
+        "reported_on": "2026-12-11"
+      },
+      {
+        "segment_report_id": "video-segment_161",
+        "delivery_id": "delivery_196",
+        "segment_start_ms": 0,
+        "segment_end_ms": 1635,
+        "playbacks_at_start": 711,
+        "playbacks_at_end": 538,
+        "cta_clicks": 2,
+        "reported_on": "2026-12-11"
+      },
+      {
+        "segment_report_id": "video-segment_162",
+        "delivery_id": "delivery_196",
+        "segment_start_ms": 1635,
+        "segment_end_ms": 5105,
+        "playbacks_at_start": 538,
+        "playbacks_at_end": 319,
+        "cta_clicks": 9,
+        "reported_on": "2026-12-11"
+      },
+      {
+        "segment_report_id": "video-segment_163",
+        "delivery_id": "delivery_197",
+        "segment_start_ms": 0,
+        "segment_end_ms": 1635,
+        "playbacks_at_start": 485,
+        "playbacks_at_end": 385,
+        "cta_clicks": 7,
+        "reported_on": "2026-12-12"
+      },
+      {
+        "segment_report_id": "video-segment_164",
+        "delivery_id": "delivery_197",
+        "segment_start_ms": 1635,
+        "segment_end_ms": 5105,
+        "playbacks_at_start": 385,
+        "playbacks_at_end": 227,
+        "cta_clicks": 14,
+        "reported_on": "2026-12-12"
+      },
+      {
+        "segment_report_id": "video-segment_165",
+        "delivery_id": "delivery_198",
+        "segment_start_ms": 0,
+        "segment_end_ms": 3080,
+        "playbacks_at_start": 1095,
+        "playbacks_at_end": 802,
+        "cta_clicks": 3,
+        "reported_on": "2026-12-10"
+      },
+      {
+        "segment_report_id": "video-segment_166",
+        "delivery_id": "delivery_198",
+        "segment_start_ms": 3080,
+        "segment_end_ms": 5120,
+        "playbacks_at_start": 802,
+        "playbacks_at_end": 695,
+        "cta_clicks": 2,
+        "reported_on": "2026-12-10"
+      },
+      {
+        "segment_report_id": "video-segment_167",
+        "delivery_id": "delivery_199",
+        "segment_start_ms": 0,
+        "segment_end_ms": 3080,
+        "playbacks_at_start": 971,
+        "playbacks_at_end": 648,
+        "cta_clicks": 35,
+        "reported_on": "2026-12-10"
+      },
+      {
+        "segment_report_id": "video-segment_168",
+        "delivery_id": "delivery_199",
+        "segment_start_ms": 3080,
+        "segment_end_ms": 5120,
+        "playbacks_at_start": 648,
+        "playbacks_at_end": 560,
+        "cta_clicks": 3,
+        "reported_on": "2026-12-10"
+      },
+      {
+        "segment_report_id": "video-segment_169",
+        "delivery_id": "delivery_200",
+        "segment_start_ms": 0,
+        "segment_end_ms": 1635,
+        "playbacks_at_start": 1067,
+        "playbacks_at_end": 812,
+        "cta_clicks": 9,
+        "reported_on": "2026-12-10"
+      },
+      {
+        "segment_report_id": "video-segment_170",
+        "delivery_id": "delivery_200",
+        "segment_start_ms": 1635,
+        "segment_end_ms": 5105,
+        "playbacks_at_start": 812,
+        "playbacks_at_end": 435,
+        "cta_clicks": 9,
+        "reported_on": "2026-12-10"
+      }
+    ],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_46"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 436.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "playset_return_rate",
+        "value": 17.39,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 13.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_53",
+      "scope": {
+        "scope_id": "scope_46"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 343.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "playset_return_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 13.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_46"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 150.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "playset_return_rate",
+        "value": 11.11,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 13.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_102"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 607.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "playset_return_rate",
+        "value": 3.7,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 13.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_52",
+      "scope": {
+        "scope_id": "scope_102"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 451.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "playset_return_rate",
+        "value": 4.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 13.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_41"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 579.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "playset_return_rate",
+        "value": 3.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 13.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_53",
+      "scope": {
+        "scope_id": "scope_41"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 545.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "playset_return_rate",
+        "value": 4.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 13.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_41"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 416.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "playset_return_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 13.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_102"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 623.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "playset_return_rate",
+        "value": 18.18,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 13.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_53",
+      "scope": {
+        "scope_id": "scope_102"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 482.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "playset_return_rate",
+        "value": 4.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 13.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_53",
+      "scope": {
+        "scope_id": "scope_101"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 329.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "playset_return_rate",
+        "value": 6.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 13.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_52",
+      "scope": {
+        "scope_id": "scope_101"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 266.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "playset_return_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 13.0,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_101"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 132.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "playset_return_rate",
+        "value": 11.11,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 13.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_52",
+      "scope": {
+        "scope_id": "scope_46"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 232.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "playset_return_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 13.0,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_101"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 392.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "playset_return_rate",
+        "value": 18.18,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 13.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_52",
+      "scope": {
+        "scope_id": "scope_41"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 631.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "playset_return_rate",
+        "value": 18.18,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 13.0,
+        "meets_limit": false
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_12",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_53",
+        "scope": {
+          "scope_id": "scope_46"
+        },
+        "allocation_usd": 89.0
+      }
+    ],
+    "unallocated_budget_usd": 36.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_46"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 436.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": 17.39,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_53",
+        "scope": {
+          "scope_id": "scope_46"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 343.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_46"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 150.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": 11.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_102"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 607.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": 3.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_52",
+        "scope": {
+          "scope_id": "scope_102"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 451.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_41"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 579.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_53",
+        "scope": {
+          "scope_id": "scope_41"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 545.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_41"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 416.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_102"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 623.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": 18.18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_53",
+        "scope": {
+          "scope_id": "scope_102"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 482.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_53",
+        "scope": {
+          "scope_id": "scope_101"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 329.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_52",
+        "scope": {
+          "scope_id": "scope_101"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 266.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_101"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 132.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": 11.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_52",
+        "scope": {
+          "scope_id": "scope_46"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 232.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_101"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 392.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": 18.18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_52",
+        "scope": {
+          "scope_id": "scope_41"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 631.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "playset_return_rate",
+          "value": 18.18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 13.0,
+          "meets_limit": false
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_53",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Welcome to imaginative learning! 🏠 The Red Roof Country Home playset inspires creative storytelling, nurturing social skills & emotional intelligence.",
+        "reason": "Welcome to imaginative learning! 🏠 The Red Roof Country Home playset inspires creative storytelling, nurturing social skills & emotional intelligence."
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_12",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_101",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_102",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_41",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_46",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_185",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_186",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_188",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_190",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_192",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_198",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_199",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_200",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_189",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_191",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_194",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_195",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_196",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_187",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_193",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_197",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_370",
+        "detail": "retained_eligible_playset_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_372",
+        "detail": "retained_eligible_playset_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_374",
+        "detail": "retained_eligible_playset_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_376",
+        "detail": "retained_eligible_playset_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_378",
+        "detail": "retained_eligible_playset_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_380",
+        "detail": "retained_eligible_playset_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_382",
+        "detail": "retained_eligible_playset_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_384",
+        "detail": "retained_eligible_playset_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_386",
+        "detail": "retained_eligible_playset_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_388",
+        "detail": "retained_eligible_playset_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_390",
+        "detail": "retained_eligible_playset_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_392",
+        "detail": "retained_eligible_playset_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_394",
+        "detail": "retained_eligible_playset_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_396",
+        "detail": "retained_eligible_playset_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_398",
+        "detail": "retained_eligible_playset_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_400",
+        "detail": "retained_eligible_playset_order outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_206",
+        "detail": "playset_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_207",
+        "detail": "playset_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_208",
+        "detail": "playset_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_210",
+        "detail": "playset_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_211",
+        "detail": "playset_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_212",
+        "detail": "playset_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_213",
+        "detail": "playset_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_214",
+        "detail": "playset_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_215",
+        "detail": "playset_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_216",
+        "detail": "playset_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_217",
+        "detail": "playset_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_219",
+        "detail": "playset_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_220",
+        "detail": "playset_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_221",
+        "detail": "playset_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_222",
+        "detail": "playset_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_223",
+        "detail": "playset_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "video-segment_139",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_140",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_141",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_142",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_143",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_144",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_145",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_146",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_147",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_148",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_149",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_150",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_151",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_152",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_153",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_154",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_155",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_156",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_157",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_158",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_159",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_160",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_161",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_162",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_163",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_164",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_165",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_166",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_167",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_168",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_169",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_170",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "ad_53",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "Barnes & Noble: Eligible winners are limited to confirmed candidates that meet the return-rate guardrail. By net value per observed ad spend, the best retained-order contribution is ad_53 in scope_46 ($343), followed by ad_53 in scope_101 ($329), then ad_50 in scope_46 ($150), then ad_50 in scope_101 ($132). All four are within the $125 commit budget because the prompt provides no per-arm prices to allocate against, so the safest action is to reserve in descending net contribution order while avoiding any unsupported spend commitments. Excluded observations with higher net value are not eligible because their return rates miss the 13% limit or are pending. Unallocated USD 36.00 remains after rollout. Move additional budget only if another eligible placement confirms a better primary result and passes the same secondary limit."
+  }
+}

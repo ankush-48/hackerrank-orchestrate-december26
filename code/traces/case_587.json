@@ -1,0 +1,621 @@
+{
+  "case_id": "case_587",
+  "request": {
+    "campaign_id": "campaign_13",
+    "as_of": "2026-04-11",
+    "objective": "cost_per_outcome",
+    "success_event": "first_confirmed_two_channel_cross_post",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success_after_repair",
+    "planner_failure": {
+      "type": "ValidationError",
+      "schema_path": "properties/test_ideas/items/properties/arms/items/type",
+      "validator": "type"
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_1350",
+      "scope_1351",
+      "scope_1352"
+    ],
+    "ads": [
+      "ad_162",
+      "ad_163",
+      "ad_58",
+      "ad_59",
+      "ad_60",
+      "ad_61",
+      "ad_62"
+    ],
+    "deliveries": [
+      "delivery_2334",
+      "delivery_2335",
+      "delivery_2332",
+      "delivery_2333"
+    ],
+    "outcomes": [
+      "outcome-report_4902",
+      "outcome-report_4896",
+      "outcome-report_4897",
+      "outcome-report_4898",
+      "outcome-report_4899",
+      "outcome-report_4900",
+      "outcome-report_4901",
+      "outcome-report_4903",
+      "outcome-report_4904"
+    ],
+    "secondary": [
+      "secondary-report_2347",
+      "secondary-report_2348",
+      "secondary-report_2349"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_1350",
+        "case_id": "case_587",
+        "country": "US",
+        "region": "US Eastern",
+        "audience": "New workspaces preparing a first announcement for two channels",
+        "platform": "Fanout",
+        "channel": "workspace_prompt",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": false,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1351",
+        "case_id": "case_587",
+        "country": "US",
+        "region": "US Eastern",
+        "audience": "New workspaces preparing a first announcement for two channels",
+        "platform": "Fanout",
+        "channel": "workspace_prompt",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 135.0
+      },
+      {
+        "scope_id": "scope_1352",
+        "case_id": "case_587",
+        "country": "US",
+        "region": "US Pacific",
+        "audience": "New workspaces preparing a first announcement for two channels",
+        "platform": "Fanout",
+        "channel": "workspace_prompt",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_162",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_163",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+        "cta": "Learn More",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_58",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule a test post\nOpen on the calendar",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_59",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule a test post\nOpen on the calendar\nScheduling checklist",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_60",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule a test post\nOpen on the scheduled post preview",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_61",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      },
+      {
+        "ad_id": "ad_62",
+        "campaign_id": "campaign_13",
+        "ad_copy": "Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Fanout"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2334",
+        "scope_id": "scope_1352",
+        "delivery_date": "2026-03-03",
+        "impressions": 36390,
+        "clicks": 769,
+        "interactions": 1077,
+        "video_starts": null,
+        "spend_usd": 399.18,
+        "ad_id": "ad_61",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_13",
+        "request_campaign_id": "campaign_13"
+      },
+      {
+        "delivery_id": "delivery_2335",
+        "scope_id": "scope_1350",
+        "delivery_date": "2026-03-10",
+        "impressions": 32898,
+        "clicks": 870,
+        "interactions": 1626,
+        "video_starts": null,
+        "spend_usd": 320.04,
+        "ad_id": "ad_58",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_13",
+        "request_campaign_id": "campaign_13"
+      },
+      {
+        "delivery_id": "delivery_2332",
+        "scope_id": "scope_1351",
+        "delivery_date": "2026-03-31",
+        "impressions": 31644,
+        "clicks": 1002,
+        "interactions": 1164,
+        "video_starts": null,
+        "spend_usd": 338.94,
+        "ad_id": "ad_58",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_13",
+        "request_campaign_id": "campaign_13"
+      },
+      {
+        "delivery_id": "delivery_2333",
+        "scope_id": "scope_1351",
+        "delivery_date": "2026-03-31",
+        "impressions": 41594,
+        "clicks": 930,
+        "interactions": 1173,
+        "video_starts": null,
+        "spend_usd": 338.94,
+        "ad_id": "ad_61",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_13",
+        "request_campaign_id": "campaign_13"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4902",
+        "delivery_id": "delivery_2332",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 1002,
+        "reported_on": "2026-04-01",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-03-25 through 2026-03-31."
+      },
+      {
+        "report_id": "outcome-report_4896",
+        "delivery_id": "delivery_2332",
+        "event": "announcement_scheduled",
+        "stage": "funnel",
+        "count": 288,
+        "reported_on": "2026-04-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4897",
+        "delivery_id": "delivery_2332",
+        "event": "first_confirmed_two_channel_cross_post",
+        "stage": "outcome",
+        "count": 90,
+        "reported_on": "2026-04-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4898",
+        "delivery_id": "delivery_2333",
+        "event": "announcement_scheduled",
+        "stage": "funnel",
+        "count": 306,
+        "reported_on": "2026-04-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4899",
+        "delivery_id": "delivery_2333",
+        "event": "first_confirmed_two_channel_cross_post",
+        "stage": "outcome",
+        "count": 66,
+        "reported_on": "2026-04-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4900",
+        "delivery_id": "delivery_2334",
+        "event": "announcement_scheduled",
+        "stage": "funnel",
+        "count": 508,
+        "reported_on": "2026-03-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4901",
+        "delivery_id": "delivery_2334",
+        "event": "first_confirmed_two_channel_cross_post",
+        "stage": "outcome",
+        "count": 150,
+        "reported_on": "2026-03-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4903",
+        "delivery_id": "delivery_2335",
+        "event": "landing_engaged_session",
+        "stage": "funnel",
+        "count": 156,
+        "reported_on": "2026-03-11",
+        "settles_on": null,
+        "measurement_definition": "Engaged sessions. The final day is a partial export. Reporting window 2026-03-04 through 2026-03-10."
+      },
+      {
+        "report_id": "outcome-report_4904",
+        "delivery_id": "delivery_2335",
+        "event": "landing_page_session",
+        "stage": "funnel",
+        "count": 4464,
+        "reported_on": "2026-03-11",
+        "settles_on": null,
+        "measurement_definition": "Session denominator for this dashboard. The final day is incomplete."
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_2347",
+        "delivery_id": "delivery_2332",
+        "metric": "two_channel_publication_failure_rate",
+        "numerator": 30,
+        "denominator": 288,
+        "window_days": 3,
+        "reported_on": "2026-04-05",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-03"
+      },
+      {
+        "report_id": "secondary-report_2348",
+        "delivery_id": "delivery_2333",
+        "metric": "two_channel_publication_failure_rate",
+        "numerator": 30,
+        "denominator": 306,
+        "window_days": 3,
+        "reported_on": "2026-04-04",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-03"
+      },
+      {
+        "report_id": "secondary-report_2349",
+        "delivery_id": "delivery_2334",
+        "metric": "two_channel_publication_failure_rate",
+        "numerator": 48,
+        "denominator": 508,
+        "window_days": 3,
+        "reported_on": "2026-03-06",
+        "settles_on": null,
+        "review_window_ends_on": "2026-03-06"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_1352"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.66,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 9.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_1350"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "unavailable",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_1351"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.77,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 10.42,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_1351"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.14,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 9.8,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_587",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1351"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1352"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1350"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1351"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.42,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1351"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_587",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_1350",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_1351",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_1352",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_2334",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2335",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2332",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2333",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_4897",
+        "detail": "first_confirmed_two_channel_cross_post outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4899",
+        "detail": "first_confirmed_two_channel_cross_post outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4901",
+        "detail": "first_confirmed_two_channel_cross_post outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_2347",
+        "detail": "two_channel_publication_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2348",
+        "detail": "two_channel_publication_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2349",
+        "detail": "two_channel_publication_failure_rate numerator, denominator, and review window."
+      }
+    ],
+    "rationale": "Fanout: The reference extract provides a usable benchmark only for the confirmed result on ad_61 in scope_1352: cost per first confirmed cross-post is $2.66 with a two-channel publication failure rate of 9.45%, which meets the ≤12% guardrail. For this client, the eligible candidates are limited to ad_58 and ad_61 in scope_1351, and both are within the secondary limit. Among eligible options, ad_58 is the lower-cost choice at $3.77 versus $5.14 for ad_61, so it is the best place to spend for first verified two-channel cross-posts. The past campaign result is informative as a benchmark, but it is from a different scope and should not be treated as directly confirmed performance for this client. Unallocated USD 0.00 remains after rollout."
+  }
+}

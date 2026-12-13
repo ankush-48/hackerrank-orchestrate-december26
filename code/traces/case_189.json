@@ -1,0 +1,558 @@
+{
+  "case_id": "case_189",
+  "request": {
+    "campaign_id": "campaign_30",
+    "as_of": "2026-11-13",
+    "objective": "cost_per_outcome",
+    "success_event": "first_verified_assigned_workflow_after_install",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_415",
+      "scope_416"
+    ],
+    "ads": [
+      "ad_139",
+      "ad_140",
+      "ad_141",
+      "ad_142",
+      "ad_187",
+      "ad_202",
+      "ad_203"
+    ],
+    "deliveries": [
+      "delivery_946",
+      "delivery_947",
+      "delivery_948"
+    ],
+    "outcomes": [
+      "outcome-report_1930",
+      "outcome-report_1931",
+      "outcome-report_1934",
+      "outcome-report_1932",
+      "outcome-report_1933",
+      "outcome-report_1935",
+      "outcome-report_1936"
+    ],
+    "secondary": [
+      "secondary-report_1015",
+      "secondary-report_2516",
+      "secondary-report_1016",
+      "secondary-report_2518",
+      "secondary-report_2517",
+      "secondary-report_1017"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_415",
+        "case_id": "case_189",
+        "country": "US",
+        "region": "Northeast",
+        "audience": "Maintainers trying the assigned workflow in a practice organization",
+        "platform": "YouTube",
+        "channel": "youtube_in_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18-24",
+        "eligible": true,
+        "max_spend_usd": 130.0
+      },
+      {
+        "scope_id": "scope_416",
+        "case_id": "case_189",
+        "country": "PL",
+        "region": "Warsaw",
+        "audience": "Maintainers trying the assigned workflow in a practice organization",
+        "platform": "YouTube",
+        "channel": "youtube_in_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "18-24",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_139",
+        "campaign_id": "campaign_30",
+        "ad_copy": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+        "cta": "Download",
+        "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "ad_source": "campaign",
+        "brand": "GitHub"
+      },
+      {
+        "ad_id": "ad_140",
+        "campaign_id": "campaign_30",
+        "ad_copy": "Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.",
+        "cta": "Download",
+        "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+        "ad_source": "campaign",
+        "brand": "GitHub"
+      },
+      {
+        "ad_id": "ad_141",
+        "campaign_id": "campaign_30",
+        "ad_copy": "Apply one update wherever it’s needed, then review the results in the GitHub Copilot app. One patch, every repo",
+        "cta": "Download",
+        "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+        "ad_source": "campaign",
+        "brand": "GitHub"
+      },
+      {
+        "ad_id": "ad_142",
+        "campaign_id": "campaign_30",
+        "ad_copy": "Turn merged PRs into release notes automatically. Schedule the GitHub Copilot app to summarize the week’s key changes and draft an update.",
+        "cta": "Download",
+        "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "ad_source": "campaign",
+        "brand": "GitHub"
+      },
+      {
+        "ad_id": "ad_187",
+        "campaign_id": "campaign_30",
+        "ad_copy": "Verify the assigned workflow result before finishing the exercise.\nTry the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+        "cta": "Download",
+        "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "ad_source": "campaign",
+        "brand": "GitHub"
+      },
+      {
+        "ad_id": "ad_202",
+        "campaign_id": "campaign_30",
+        "ad_copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+        "cta": "Download",
+        "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "ad_source": "campaign",
+        "brand": "GitHub"
+      },
+      {
+        "ad_id": "ad_203",
+        "campaign_id": "campaign_30",
+        "ad_copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+        "cta": "Download",
+        "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "ad_source": "campaign",
+        "brand": "GitHub"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_946",
+        "scope_id": "scope_415",
+        "delivery_date": "2026-10-30",
+        "impressions": 68719,
+        "clicks": 2056,
+        "interactions": 2930,
+        "video_starts": 12468,
+        "spend_usd": 559.38,
+        "ad_id": "ad_139",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_30",
+        "request_campaign_id": "campaign_30"
+      },
+      {
+        "delivery_id": "delivery_947",
+        "scope_id": "scope_415",
+        "delivery_date": "2026-10-30",
+        "impressions": 41302,
+        "clicks": 1241,
+        "interactions": 1668,
+        "video_starts": 6426,
+        "spend_usd": 559.38,
+        "ad_id": "ad_140",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_30",
+        "request_campaign_id": "campaign_30"
+      },
+      {
+        "delivery_id": "delivery_948",
+        "scope_id": "scope_416",
+        "delivery_date": "2026-10-30",
+        "impressions": 66212,
+        "clicks": 2582,
+        "interactions": 3268,
+        "video_starts": 22296,
+        "spend_usd": 559.38,
+        "ad_id": "ad_139",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_30",
+        "request_campaign_id": "campaign_30"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1930",
+        "delivery_id": "delivery_946",
+        "event": "attributed_new_copilot_app_install",
+        "stage": "funnel",
+        "count": 618,
+        "reported_on": "2026-11-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1931",
+        "delivery_id": "delivery_946",
+        "event": "first_verified_assigned_workflow_after_install",
+        "stage": "outcome",
+        "count": 144,
+        "reported_on": "2026-11-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1934",
+        "delivery_id": "delivery_946",
+        "event": "first_verified_assigned_workflow_after_install",
+        "stage": "outcome",
+        "count": 84,
+        "reported_on": "2026-11-09",
+        "settles_on": null,
+        "measurement_definition": "Signed review replacing the cumulative snapshot. Exclusions include wrong assigned workflow, failed verification, or duplicate maintainer."
+      },
+      {
+        "report_id": "outcome-report_1932",
+        "delivery_id": "delivery_947",
+        "event": "attributed_new_copilot_app_install",
+        "stage": "funnel",
+        "count": 450,
+        "reported_on": "2026-11-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1933",
+        "delivery_id": "delivery_947",
+        "event": "first_verified_assigned_workflow_after_install",
+        "stage": "outcome",
+        "count": 108,
+        "reported_on": "2026-11-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1935",
+        "delivery_id": "delivery_948",
+        "event": "attributed_new_copilot_app_install",
+        "stage": "funnel",
+        "count": 792,
+        "reported_on": "2026-10-31",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1936",
+        "delivery_id": "delivery_948",
+        "event": "first_verified_assigned_workflow_after_install",
+        "stage": "outcome",
+        "count": 174,
+        "reported_on": "2026-11-03",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_1015",
+        "delivery_id": "delivery_946",
+        "metric": "workflow_verification_failure_rate",
+        "numerator": 60,
+        "denominator": 618,
+        "window_days": 3,
+        "reported_on": "2026-11-02",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-02"
+      },
+      {
+        "report_id": "secondary-report_2516",
+        "delivery_id": "delivery_946",
+        "metric": "correct_practice_org_share_of_workflow_starts",
+        "numerator": 50,
+        "denominator": 60,
+        "window_days": 7,
+        "reported_on": "2026-11-12",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-06"
+      },
+      {
+        "report_id": "secondary-report_1016",
+        "delivery_id": "delivery_947",
+        "metric": "workflow_verification_failure_rate",
+        "numerator": 42,
+        "denominator": 450,
+        "window_days": 3,
+        "reported_on": "2026-11-02",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-02"
+      },
+      {
+        "report_id": "secondary-report_2518",
+        "delivery_id": "delivery_947",
+        "metric": "correct_practice_org_share_of_workflow_starts",
+        "numerator": 85,
+        "denominator": 98,
+        "window_days": 7,
+        "reported_on": "2026-11-09",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-06"
+      },
+      {
+        "report_id": "secondary-report_2517",
+        "delivery_id": "delivery_947",
+        "metric": "correct_practice_org_share_of_workflow_starts",
+        "numerator": null,
+        "denominator": 98,
+        "window_days": 7,
+        "reported_on": "2026-11-12",
+        "settles_on": "2026-11-18",
+        "review_window_ends_on": "2026-11-06"
+      },
+      {
+        "report_id": "secondary-report_1017",
+        "delivery_id": "delivery_948",
+        "metric": "workflow_verification_failure_rate",
+        "numerator": 78,
+        "denominator": 792,
+        "window_days": 3,
+        "reported_on": "2026-11-03",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-02"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_415"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.66,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "correct_practice_org_share_of_workflow_starts",
+        "value": 83.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 82.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_140",
+      "scope": {
+        "scope_id": "scope_415"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.18,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "correct_practice_org_share_of_workflow_starts",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": ">=",
+        "limit": 82.0,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_416"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "correct_practice_org_share_of_workflow_starts",
+        "value": null,
+        "unit": "percent",
+        "status": "unavailable",
+        "operator": ">=",
+        "limit": 82.0,
+        "meets_limit": null
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_189",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": 83.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_416"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": null
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_189",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_415",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_416",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_946",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_947",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_948",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_1931",
+        "detail": "first_verified_assigned_workflow_after_install outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1934",
+        "detail": "first_verified_assigned_workflow_after_install outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1933",
+        "detail": "first_verified_assigned_workflow_after_install outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1936",
+        "detail": "first_verified_assigned_workflow_after_install outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_2516",
+        "detail": "correct_practice_org_share_of_workflow_starts numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2518",
+        "detail": "correct_practice_org_share_of_workflow_starts numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2517",
+        "detail": "correct_practice_org_share_of_workflow_starts numerator, denominator, and review window."
+      }
+    ],
+    "rationale": "GitHub: Use the latest published audited snapshot before booking. Among the eligible candidates, ad_139 in scope_415 has a confirmed primary cost per verified first completion of $6.66 and a confirmed audited practice-organization share of 83.33%, which meets the required 82% minimum. Ad_140 is cheaper at $5.18 but its secondary audit is still pending, so it should not be booked under the instruction to defer pending audit and use a settled eligible alternative if available. The scope_416 entry for ad_139 has a lower primary value but its secondary audit is unavailable, so it is not eligible for this decision. Unallocated USD 0.00 remains after rollout."
+  }
+}

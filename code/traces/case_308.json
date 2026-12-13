@@ -1,0 +1,549 @@
+{
+  "case_id": "case_308",
+  "request": {
+    "campaign_id": "campaign_28",
+    "as_of": "2026-08-27",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "verified_first_sandbox_campaign_published",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_482",
+      "scope_483"
+    ],
+    "ads": [
+      "ad_131",
+      "ad_132",
+      "ad_133",
+      "ad_134",
+      "ad_184"
+    ],
+    "deliveries": [
+      "delivery_1048",
+      "delivery_1049",
+      "delivery_1050"
+    ],
+    "outcomes": [
+      "outcome-report_2167",
+      "outcome-report_2168",
+      "outcome-report_2171",
+      "outcome-report_2169",
+      "outcome-report_2170",
+      "outcome-report_2172",
+      "outcome-report_2173"
+    ],
+    "secondary": [
+      "secondary-report_1117",
+      "secondary-report_1118",
+      "secondary-report_1119"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": [
+      "ad-limit_734",
+      "ad-limit_735",
+      "ad-limit_736"
+    ]
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_482",
+        "case_id": "case_308",
+        "country": "US",
+        "region": "Texas",
+        "audience": "New advertiser teams who opened the setup checklist",
+        "platform": "LinkedIn",
+        "channel": "linkedin_feed",
+        "device": "desktop",
+        "os": "Windows",
+        "language": "en-US",
+        "age_band": "35-44",
+        "eligible": true,
+        "max_spend_usd": 120.0
+      },
+      {
+        "scope_id": "scope_483",
+        "case_id": "case_308",
+        "country": "AU",
+        "region": "Sydney",
+        "audience": "New advertiser teams who opened the setup checklist",
+        "platform": "LinkedIn",
+        "channel": "linkedin_feed",
+        "device": "desktop",
+        "os": "Windows",
+        "language": "en-US",
+        "age_band": "35-44",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_131",
+        "campaign_id": "campaign_28",
+        "ad_copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      },
+      {
+        "ad_id": "ad_132",
+        "campaign_id": "campaign_28",
+        "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+        "cta": "Try the campaign exercise",
+        "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      },
+      {
+        "ad_id": "ad_133",
+        "campaign_id": "campaign_28",
+        "ad_copy": "Some things are designed to look good. Others are designed to work. Most marketing budgets confuse the two. Drive revenue with LinkedIn Ads.",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      },
+      {
+        "ad_id": "ad_134",
+        "campaign_id": "campaign_28",
+        "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      },
+      {
+        "ad_id": "ad_184",
+        "campaign_id": "campaign_28",
+        "ad_copy": "Create a draft in the sandbox, then publish your first test campaign.\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1048",
+        "scope_id": "scope_482",
+        "delivery_date": "2026-07-23",
+        "impressions": 31385,
+        "clicks": 709,
+        "interactions": 988,
+        "video_starts": null,
+        "spend_usd": 617.33,
+        "ad_id": "ad_131",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_28",
+        "request_campaign_id": "campaign_28"
+      },
+      {
+        "delivery_id": "delivery_1049",
+        "scope_id": "scope_482",
+        "delivery_date": "2026-07-23",
+        "impressions": 41111,
+        "clicks": 1209,
+        "interactions": 1470,
+        "video_starts": null,
+        "spend_usd": 617.33,
+        "ad_id": "ad_132",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_28",
+        "request_campaign_id": "campaign_28"
+      },
+      {
+        "delivery_id": "delivery_1050",
+        "scope_id": "scope_483",
+        "delivery_date": "2026-07-23",
+        "impressions": 31308,
+        "clicks": 981,
+        "interactions": 1171,
+        "video_starts": null,
+        "spend_usd": 617.33,
+        "ad_id": "ad_131",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_28",
+        "request_campaign_id": "campaign_28"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_2167",
+        "delivery_id": "delivery_1048",
+        "event": "sandbox_campaign_draft_created",
+        "stage": "funnel",
+        "count": 202,
+        "reported_on": "2026-07-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2168",
+        "delivery_id": "delivery_1048",
+        "event": "verified_first_sandbox_campaign_published",
+        "stage": "outcome",
+        "count": 140,
+        "reported_on": "2026-07-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2171",
+        "delivery_id": "delivery_1048",
+        "event": "verified_first_sandbox_campaign_published",
+        "stage": "outcome",
+        "count": 70,
+        "reported_on": "2026-08-02",
+        "settles_on": null,
+        "measurement_definition": "Signed review replacing the cumulative snapshot. Exclusions include existing advertiser, repeat org, or no verified sandbox publish."
+      },
+      {
+        "report_id": "outcome-report_2169",
+        "delivery_id": "delivery_1049",
+        "event": "sandbox_campaign_draft_created",
+        "stage": "funnel",
+        "count": 426,
+        "reported_on": "2026-07-24",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2170",
+        "delivery_id": "delivery_1049",
+        "event": "verified_first_sandbox_campaign_published",
+        "stage": "outcome",
+        "count": 98,
+        "reported_on": "2026-07-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2172",
+        "delivery_id": "delivery_1050",
+        "event": "sandbox_campaign_draft_created",
+        "stage": "funnel",
+        "count": 336,
+        "reported_on": "2026-07-24",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2173",
+        "delivery_id": "delivery_1050",
+        "event": "verified_first_sandbox_campaign_published",
+        "stage": "outcome",
+        "count": 175,
+        "reported_on": "2026-07-27",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_1117",
+        "delivery_id": "delivery_1048",
+        "metric": "first_sandbox_publish_failure_rate",
+        "numerator": 16,
+        "denominator": 202,
+        "window_days": 3,
+        "reported_on": "2026-07-29",
+        "settles_on": null,
+        "review_window_ends_on": "2026-07-26"
+      },
+      {
+        "report_id": "secondary-report_1118",
+        "delivery_id": "delivery_1049",
+        "metric": "first_sandbox_publish_failure_rate",
+        "numerator": 30,
+        "denominator": 426,
+        "window_days": 3,
+        "reported_on": "2026-07-27",
+        "settles_on": null,
+        "review_window_ends_on": "2026-07-26"
+      },
+      {
+        "report_id": "secondary-report_1119",
+        "delivery_id": "delivery_1050",
+        "metric": "first_sandbox_publish_failure_rate",
+        "numerator": 24,
+        "denominator": 336,
+        "window_days": 3,
+        "reported_on": "2026-07-26",
+        "settles_on": null,
+        "review_window_ends_on": "2026-07-26"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_734",
+        "scope_id": "scope_482",
+        "ad_id": "ad_131",
+        "max_spend_usd": 112.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-08-26",
+        "reported_on": "2026-08-26",
+        "reason": "Signed indivisible booking for the next flight: $112 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+      },
+      {
+        "limit_id": "ad-limit_735",
+        "scope_id": "scope_482",
+        "ad_id": "ad_131",
+        "max_spend_usd": 118.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-08-24",
+        "reported_on": "2026-08-24",
+        "reason": "Earlier provisional booking quote. The signed quote supersedes it."
+      },
+      {
+        "limit_id": "ad-limit_736",
+        "scope_id": "scope_482",
+        "ad_id": "ad_132",
+        "max_spend_usd": 55.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-08-26",
+        "reported_on": "2026-08-26",
+        "reason": "Signed indivisible booking for the next flight: $55 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+      }
+    ]
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_482"
+      },
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 70,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 7.92,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_132",
+      "scope": {
+        "scope_id": "scope_482"
+      },
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 98,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 7.04,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_483"
+      },
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 175,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_308",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_482"
+        },
+        "allocation_usd": 55.0
+      }
+    ],
+    "unallocated_budget_usd": 65.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_482"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 70,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_482"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 98,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.04,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_483"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 175,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_308",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_482",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_483",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_1048",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1049",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1050",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_2168",
+        "detail": "verified_first_sandbox_campaign_published outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_2171",
+        "detail": "verified_first_sandbox_campaign_published outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_2170",
+        "detail": "verified_first_sandbox_campaign_published outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_2173",
+        "detail": "verified_first_sandbox_campaign_published outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_1117",
+        "detail": "first_sandbox_publish_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1118",
+        "detail": "first_sandbox_publish_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1119",
+        "detail": "first_sandbox_publish_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad-limit_734",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_735",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_736",
+        "detail": "As-of-valid ad-specific cap."
+      }
+    ],
+    "rationale": "LinkedIn: Both eligible LinkedIn blocks meet the settled secondary failure ceiling of 10% or less. On the confirmed counts, ad_132 in scope_482 projects 98 verified first publications versus 70 for ad_131 in the same scope, so ad_132 is the better whole-block choice for the stated goal. The remaining scope_483 metric is not an eligible candidate for booking because it is not listed among the eligible candidates. Unallocated USD 65.00 remains after rollout. Move additional budget only if another eligible placement confirms a better primary result and passes the same secondary limit."
+  }
+}

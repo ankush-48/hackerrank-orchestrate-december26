@@ -1,0 +1,630 @@
+{
+  "case_id": "case_274",
+  "request": {
+    "campaign_id": "campaign_01",
+    "as_of": "2026-01-31",
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_kit_request",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_1201",
+      "scope_1202",
+      "scope_1203"
+    ],
+    "ads": [
+      "ad_01",
+      "ad_02",
+      "ad_03",
+      "ad_04",
+      "ad_05",
+      "ad_143",
+      "ad_144",
+      "ad_212",
+      "ad_213"
+    ],
+    "deliveries": [
+      "delivery_2131",
+      "delivery_2132",
+      "delivery_2129",
+      "delivery_2130"
+    ],
+    "outcomes": [
+      "outcome-report_4477",
+      "outcome-report_4471",
+      "outcome-report_4472",
+      "outcome-report_4473",
+      "outcome-report_4474",
+      "outcome-report_4475",
+      "outcome-report_4476",
+      "outcome-report_4478"
+    ],
+    "secondary": [
+      "secondary-report_2176",
+      "secondary-report_2177",
+      "secondary-report_2178"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_1201",
+        "case_id": "case_274",
+        "country": "US",
+        "region": "New York City",
+        "audience": "Households replacing missing IKEA wall anchors",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": false,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1202",
+        "case_id": "case_274",
+        "country": "US",
+        "region": "New York City",
+        "audience": "Households replacing missing IKEA wall anchors",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 120.0
+      },
+      {
+        "scope_id": "scope_1203",
+        "case_id": "case_274",
+        "country": "US",
+        "region": "Chicago",
+        "audience": "Households replacing missing IKEA wall anchors",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_01",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_02",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Get your free kit Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_03",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_04",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_05",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_143",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_144",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+        "cta": "See Details",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_212",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_213",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2131",
+        "scope_id": "scope_1203",
+        "delivery_date": "2025-12-23",
+        "impressions": 46358,
+        "clicks": 1060,
+        "interactions": 1662,
+        "video_starts": null,
+        "spend_usd": 593.75,
+        "ad_id": "ad_05",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_01",
+        "request_campaign_id": "campaign_01"
+      },
+      {
+        "delivery_id": "delivery_2132",
+        "scope_id": "scope_1201",
+        "delivery_date": "2025-12-30",
+        "impressions": 40165,
+        "clicks": 1180,
+        "interactions": 1590,
+        "video_starts": null,
+        "spend_usd": 476.15,
+        "ad_id": "ad_01",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_01",
+        "request_campaign_id": "campaign_01"
+      },
+      {
+        "delivery_id": "delivery_2129",
+        "scope_id": "scope_1202",
+        "delivery_date": "2026-01-20",
+        "impressions": 37035,
+        "clicks": 645,
+        "interactions": 865,
+        "video_starts": null,
+        "spend_usd": 504.15,
+        "ad_id": "ad_01",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_01",
+        "request_campaign_id": "campaign_01"
+      },
+      {
+        "delivery_id": "delivery_2130",
+        "scope_id": "scope_1202",
+        "delivery_date": "2026-01-20",
+        "impressions": 29982,
+        "clicks": 753,
+        "interactions": 1208,
+        "video_starts": null,
+        "spend_usd": 504.15,
+        "ad_id": "ad_05",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_01",
+        "request_campaign_id": "campaign_01"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4477",
+        "delivery_id": "delivery_2129",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 645,
+        "reported_on": "2026-01-21",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-01-14 through 2026-01-20."
+      },
+      {
+        "report_id": "outcome-report_4471",
+        "delivery_id": "delivery_2129",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 220,
+        "reported_on": "2026-01-23",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4472",
+        "delivery_id": "delivery_2129",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 80,
+        "reported_on": "2026-01-23",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4473",
+        "delivery_id": "delivery_2130",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 325,
+        "reported_on": "2026-01-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4474",
+        "delivery_id": "delivery_2130",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 60,
+        "reported_on": "2026-01-23",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4475",
+        "delivery_id": "delivery_2131",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 635,
+        "reported_on": "2025-12-24",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4476",
+        "delivery_id": "delivery_2131",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 130,
+        "reported_on": "2025-12-26",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4478",
+        "delivery_id": "delivery_2132",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 1180,
+        "reported_on": "2025-12-31",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2025-12-24 through 2025-12-30."
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_2176",
+        "delivery_id": "delivery_2129",
+        "metric": "kit_eligibility_rejection_rate",
+        "numerator": 20,
+        "denominator": 220,
+        "window_days": 3,
+        "reported_on": "2026-01-26",
+        "settles_on": null,
+        "review_window_ends_on": "2026-01-23"
+      },
+      {
+        "report_id": "secondary-report_2177",
+        "delivery_id": "delivery_2130",
+        "metric": "kit_eligibility_rejection_rate",
+        "numerator": 30,
+        "denominator": 325,
+        "window_days": 3,
+        "reported_on": "2026-01-23",
+        "settles_on": null,
+        "review_window_ends_on": "2026-01-23"
+      },
+      {
+        "report_id": "secondary-report_2178",
+        "delivery_id": "delivery_2131",
+        "metric": "kit_eligibility_rejection_rate",
+        "numerator": 60,
+        "denominator": 635,
+        "window_days": 3,
+        "reported_on": "2025-12-26",
+        "settles_on": null,
+        "review_window_ends_on": "2025-12-26"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_05",
+      "scope": {
+        "scope_id": "scope_1203"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.57,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_1201"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "unavailable",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_1202"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.3,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.09,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_05",
+      "scope": {
+        "scope_id": "scope_1202"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.4,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.23,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_274",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_1202"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_1203"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_1201"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_1202"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_1202"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_274",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_1201",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_1202",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_1203",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_2131",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2132",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2129",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2130",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_4472",
+        "detail": "confirmed_eligible_kit_request outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4474",
+        "detail": "confirmed_eligible_kit_request outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4476",
+        "detail": "confirmed_eligible_kit_request outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_2176",
+        "detail": "kit_eligibility_rejection_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2177",
+        "detail": "kit_eligibility_rejection_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2178",
+        "detail": "kit_eligibility_rejection_rate numerator, denominator, and review window."
+      }
+    ],
+    "rationale": "IKEA: delivery_2132 shows confirmed eligible kit-request performance only for scope_1202, where both eligible candidates meet the secondary guardrail (rejection rate <= 12%). The better benchmark is ad_01 in scope_1202 at $6.30 per confirmed eligible kit request versus ad_05 in the same scope at $8.40. The other extracted result (scope_1203 for ad_05 at $4.57) is not an eligible candidate here, so it should not be used for spend allocation. For verified eligible kit requests, prioritize the lower-cost eligible candidate and leave any remainder unallocated because support is incomplete for the other available result. Unallocated USD 0.00 remains after rollout."
+  }
+}

@@ -1,0 +1,591 @@
+{
+  "case_id": "case_162",
+  "request": {
+    "campaign_id": "campaign_17",
+    "as_of": "2026-04-24",
+    "objective": "cost_per_outcome",
+    "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_1146",
+      "scope_1147"
+    ],
+    "ads": [
+      "ad_168",
+      "ad_169",
+      "ad_75",
+      "ad_76",
+      "ad_77",
+      "ad_78",
+      "ad_79",
+      "ad_80"
+    ],
+    "deliveries": [
+      "delivery_2053",
+      "delivery_2051",
+      "delivery_2052"
+    ],
+    "outcomes": [
+      "outcome-report_4309",
+      "outcome-report_4310",
+      "outcome-report_4311",
+      "outcome-report_4312",
+      "outcome-report_4313",
+      "outcome-report_4314"
+    ],
+    "secondary": [
+      "secondary-report_2107",
+      "secondary-report_2108",
+      "secondary-report_2109"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": [
+      "ad-limit_686",
+      "ad-limit_685",
+      "ad-limit_689",
+      "ad-limit_688"
+    ]
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_1146",
+        "case_id": "case_162",
+        "country": "GB",
+        "region": "Greater London",
+        "audience": "Local tradespeople weighing an electric van test drive",
+        "platform": "Google Ads",
+        "channel": "google_display",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-GB",
+        "age_band": "25-44",
+        "eligible": true,
+        "max_spend_usd": 155.0
+      },
+      {
+        "scope_id": "scope_1147",
+        "case_id": "case_162",
+        "country": "GB",
+        "region": "West Midlands",
+        "audience": "Local tradespeople weighing an electric van test drive",
+        "platform": "Google Ads",
+        "channel": "google_display",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-GB",
+        "age_band": "25-44",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_168",
+        "campaign_id": "campaign_17",
+        "ad_copy": "Ask a participating dealer to book a Kangoo E-Tech electric test drive.\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+        "cta": "Learn More",
+        "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "ad_source": "campaign",
+        "brand": "Renault"
+      },
+      {
+        "ad_id": "ad_169",
+        "campaign_id": "campaign_17",
+        "ad_copy": "Ask a participating dealer to book a Kangoo E-Tech electric test drive.\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+        "cta": "See Details",
+        "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "ad_source": "campaign",
+        "brand": "Renault"
+      },
+      {
+        "ad_id": "ad_75",
+        "campaign_id": "campaign_17",
+        "ad_copy": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+        "cta": "Learn More",
+        "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "ad_source": "campaign",
+        "brand": "Renault"
+      },
+      {
+        "ad_id": "ad_76",
+        "campaign_id": "campaign_17",
+        "ad_copy": "Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.",
+        "cta": "Book Now",
+        "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "ad_source": "campaign",
+        "brand": "Renault"
+      },
+      {
+        "ad_id": "ad_77",
+        "campaign_id": "campaign_17",
+        "ad_copy": "Take the road less paved. Experience a 72-hour test drive in the Ranger Plug-In Hybrid.",
+        "cta": "Book Now",
+        "media_path": "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+        "ad_source": "peer",
+        "brand": "Ford Pro UK"
+      },
+      {
+        "ad_id": "ad_78",
+        "campaign_id": "campaign_17",
+        "ad_copy": "The E-Transit Custom is the ultimate electrified workhorse. Eligible for the £5,000 Gov Plug-in Van Grant. Find out more today",
+        "cta": "Learn More",
+        "media_path": "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+        "ad_source": "peer",
+        "brand": "Ford Pro UK"
+      },
+      {
+        "ad_id": "ad_79",
+        "campaign_id": "campaign_17",
+        "ad_copy": "discover Renault Kangoo Kangoo",
+        "cta": "Learn More",
+        "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "ad_source": "campaign",
+        "brand": "Renault"
+      },
+      {
+        "ad_id": "ad_80",
+        "campaign_id": "campaign_17",
+        "ad_copy": "book a test drive at a retailer near you Renault Kangoo E-Tech electric",
+        "cta": "Book Now",
+        "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "ad_source": "campaign",
+        "brand": "Renault"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2053",
+        "scope_id": "scope_1147",
+        "delivery_date": "2026-02-11",
+        "impressions": 46492,
+        "clicks": 1959,
+        "interactions": 2380,
+        "video_starts": null,
+        "spend_usd": 515.28,
+        "ad_id": "ad_169",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_17",
+        "request_campaign_id": "campaign_17"
+      },
+      {
+        "delivery_id": "delivery_2051",
+        "scope_id": "scope_1146",
+        "delivery_date": "2026-02-25",
+        "impressions": 62786,
+        "clicks": 1353,
+        "interactions": 1703,
+        "video_starts": null,
+        "spend_usd": 455.64,
+        "ad_id": "ad_75",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_17",
+        "request_campaign_id": "campaign_17"
+      },
+      {
+        "delivery_id": "delivery_2052",
+        "scope_id": "scope_1146",
+        "delivery_date": "2026-02-25",
+        "impressions": 57433,
+        "clicks": 1071,
+        "interactions": 1441,
+        "video_starts": null,
+        "spend_usd": 455.64,
+        "ad_id": "ad_76",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_17",
+        "request_campaign_id": "campaign_17"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4309",
+        "delivery_id": "delivery_2051",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 300,
+        "reported_on": "2026-02-26",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4310",
+        "delivery_id": "delivery_2051",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 72,
+        "reported_on": "2026-03-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4311",
+        "delivery_id": "delivery_2052",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 273,
+        "reported_on": "2026-02-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4312",
+        "delivery_id": "delivery_2052",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 72,
+        "reported_on": "2026-03-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4313",
+        "delivery_id": "delivery_2053",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 530,
+        "reported_on": "2026-02-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4314",
+        "delivery_id": "delivery_2053",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 108,
+        "reported_on": "2026-02-17",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_2107",
+        "delivery_id": "delivery_2051",
+        "metric": "dealer_no_show_rate",
+        "numerator": 42,
+        "denominator": 300,
+        "window_days": 3,
+        "reported_on": "2026-03-02",
+        "settles_on": null,
+        "review_window_ends_on": "2026-02-28"
+      },
+      {
+        "report_id": "secondary-report_2108",
+        "delivery_id": "delivery_2052",
+        "metric": "dealer_no_show_rate",
+        "numerator": 39,
+        "denominator": 273,
+        "window_days": 3,
+        "reported_on": "2026-03-01",
+        "settles_on": null,
+        "review_window_ends_on": "2026-02-28"
+      },
+      {
+        "report_id": "secondary-report_2109",
+        "delivery_id": "delivery_2053",
+        "metric": "dealer_no_show_rate",
+        "numerator": 85,
+        "denominator": 530,
+        "window_days": 3,
+        "reported_on": "2026-02-17",
+        "settles_on": null,
+        "review_window_ends_on": "2026-02-14"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_686",
+        "scope_id": "scope_1146",
+        "ad_id": "ad_75",
+        "max_spend_usd": 155.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-04-23",
+        "reported_on": "2026-04-23",
+        "reason": "The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title. Direct dealer-calendar bookings are a separate placement."
+      },
+      {
+        "limit_id": "ad-limit_685",
+        "scope_id": "scope_1146",
+        "ad_id": "ad_75",
+        "max_spend_usd": 155.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-04-20",
+        "reported_on": "2026-04-20",
+        "reason": "The provisional layout was for the direct dealer calendar with an E-Tech artwork label."
+      },
+      {
+        "limit_id": "ad-limit_689",
+        "scope_id": "scope_1146",
+        "ad_id": "ad_76",
+        "max_spend_usd": 155.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-04-23",
+        "reported_on": "2026-04-23",
+        "reason": "Cross-check this unit against the same placement sign-off. The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title. Direct dealer-calendar bookings are a separate placement."
+      },
+      {
+        "limit_id": "ad-limit_688",
+        "scope_id": "scope_1146",
+        "ad_id": "ad_76",
+        "max_spend_usd": 155.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-04-20",
+        "reported_on": "2026-04-20",
+        "reason": "The provisional layout was for the direct dealer calendar with an E-Tech artwork label."
+      }
+    ]
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_169",
+      "scope": {
+        "scope_id": "scope_1147"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.77,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 16.04,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_1146"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 14.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_1146"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 14.29,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_162",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1146"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_169",
+        "scope": {
+          "scope_id": "scope_1147"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.04,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1146"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1146"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+        "reason": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive."
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_162",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_1146",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_1147",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_2053",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2051",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2052",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_4310",
+        "detail": "attended_eligible_kangoo_e_tech_test_drive outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4312",
+        "detail": "attended_eligible_kangoo_e_tech_test_drive outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4314",
+        "detail": "attended_eligible_kangoo_e_tech_test_drive outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_2107",
+        "detail": "dealer_no_show_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2108",
+        "detail": "dealer_no_show_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2109",
+        "detail": "dealer_no_show_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad-limit_686",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_685",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_689",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_688",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "Renault: Reserve ad_75 for Greater London. It has the same confirmed cost per attended eligible test drive as ad_76 ($6.33) and both meet the secondary no-show limit, so there is no performance reason in the supplied evidence to prefer ad_76. Use the signed creative as-is: retain the caption wording ‘Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.’ and keep the button aligned to booking a test drive. The qualifying outcome is one attended test drive in the featured trim per eligible business. Unallocated USD 0.00 remains after rollout."
+  }
+}

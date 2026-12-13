@@ -1,0 +1,519 @@
+{
+  "case_id": "case_466",
+  "request": {
+    "campaign_id": "campaign_02",
+    "as_of": "2026-12-20",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "net_fulfilled_featured_apple_unit",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_562",
+      "scope_563"
+    ],
+    "ads": [
+      "ad_06",
+      "ad_07",
+      "ad_08",
+      "ad_09",
+      "ad_10",
+      "ad_11",
+      "ad_145"
+    ],
+    "deliveries": [
+      "delivery_1171",
+      "delivery_1169",
+      "delivery_1170"
+    ],
+    "outcomes": [
+      "outcome-report_2442",
+      "outcome-report_2443",
+      "outcome-report_2444",
+      "outcome-report_2445",
+      "outcome-report_2446",
+      "outcome-report_2447"
+    ],
+    "secondary": [
+      "secondary-report_1238",
+      "secondary-report_1239",
+      "secondary-report_1240"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_562",
+        "case_id": "case_466",
+        "country": "US",
+        "region": "Twin Cities",
+        "audience": "Gift shoppers checking stock for same-day Apple pickup",
+        "platform": "Google Ads",
+        "channel": "google_display",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "35-54",
+        "eligible": true,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_563",
+        "case_id": "case_466",
+        "country": "US",
+        "region": "Chicago",
+        "audience": "Gift shoppers checking stock for same-day Apple pickup",
+        "platform": "Google Ads",
+        "channel": "google_display",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "35-54",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_06",
+        "campaign_id": "campaign_02",
+        "ad_copy": "Shopping for Apple gifts? Check which featured products can reach your ZIP code in time for the holidays.",
+        "cta": "Shop Now",
+        "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+        "ad_source": "campaign",
+        "brand": "Target"
+      },
+      {
+        "ad_id": "ad_07",
+        "campaign_id": "campaign_02",
+        "ad_copy": "Shop the latest at Target. Apple AirPods Max - Blue",
+        "cta": "Shop Now",
+        "media_path": "media/target/airpods-max-product-still-1136690552479592.jpg",
+        "ad_source": "campaign",
+        "brand": "Target"
+      },
+      {
+        "ad_id": "ad_08",
+        "campaign_id": "campaign_02",
+        "ad_copy": "Explore Apple upgrades & add-ons for holiday gifting. Save 5% with Target Circle Card. See Target.com/CircleCard for details.",
+        "cta": "Shop Now",
+        "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+        "ad_source": "campaign",
+        "brand": "Target"
+      },
+      {
+        "ad_id": "ad_09",
+        "campaign_id": "campaign_02",
+        "ad_copy": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+        "cta": "Shop Now",
+        "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+        "ad_source": "campaign",
+        "brand": "Target"
+      },
+      {
+        "ad_id": "ad_10",
+        "campaign_id": "campaign_02",
+        "ad_copy": "When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy. Garmin fēnix 8 Smartwatch.",
+        "cta": "Shop Now",
+        "media_path": "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+        "ad_source": "peer",
+        "brand": "Best Buy"
+      },
+      {
+        "ad_id": "ad_11",
+        "campaign_id": "campaign_02",
+        "ad_copy": "Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+        "cta": "Shop Now",
+        "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+        "ad_source": "campaign",
+        "brand": "Target"
+      },
+      {
+        "ad_id": "ad_145",
+        "campaign_id": "campaign_02",
+        "ad_copy": "Check holiday pickup availability for this Apple Watch before you order.\nApple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+        "cta": "Shop Now",
+        "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+        "ad_source": "campaign",
+        "brand": "Target"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1171",
+        "scope_id": "scope_563",
+        "delivery_date": "2026-11-27",
+        "impressions": 107043,
+        "clicks": 3906,
+        "interactions": 4500,
+        "video_starts": null,
+        "spend_usd": 1011.69,
+        "ad_id": "ad_09",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_02",
+        "request_campaign_id": "campaign_02"
+      },
+      {
+        "delivery_id": "delivery_1169",
+        "scope_id": "scope_562",
+        "delivery_date": "2026-12-09",
+        "impressions": 77164,
+        "clicks": 1755,
+        "interactions": 2358,
+        "video_starts": null,
+        "spend_usd": 809.28,
+        "ad_id": "ad_09",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_02",
+        "request_campaign_id": "campaign_02"
+      },
+      {
+        "delivery_id": "delivery_1170",
+        "scope_id": "scope_562",
+        "delivery_date": "2026-12-09",
+        "impressions": 83873,
+        "clicks": 3915,
+        "interactions": 4428,
+        "video_starts": null,
+        "spend_usd": 809.28,
+        "ad_id": "ad_11",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_02",
+        "request_campaign_id": "campaign_02"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_2442",
+        "delivery_id": "delivery_1169",
+        "event": "featured_units_ordered",
+        "stage": "funnel",
+        "count": 756,
+        "reported_on": "2026-12-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2443",
+        "delivery_id": "delivery_1169",
+        "event": "net_fulfilled_featured_apple_unit",
+        "stage": "outcome",
+        "count": 198,
+        "reported_on": "2026-12-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2444",
+        "delivery_id": "delivery_1170",
+        "event": "featured_units_ordered",
+        "stage": "funnel",
+        "count": 774,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2445",
+        "delivery_id": "delivery_1170",
+        "event": "net_fulfilled_featured_apple_unit",
+        "stage": "outcome",
+        "count": 153,
+        "reported_on": "2026-12-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2446",
+        "delivery_id": "delivery_1171",
+        "event": "featured_units_ordered",
+        "stage": "funnel",
+        "count": 1179,
+        "reported_on": "2026-11-28",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2447",
+        "delivery_id": "delivery_1171",
+        "event": "net_fulfilled_featured_apple_unit",
+        "stage": "outcome",
+        "count": 252,
+        "reported_on": "2026-12-02",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_1238",
+        "delivery_id": "delivery_1169",
+        "metric": "late_gift_fulfillment_rate",
+        "numerator": 49,
+        "denominator": 700,
+        "window_days": 3,
+        "reported_on": "2026-12-14",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-12"
+      },
+      {
+        "report_id": "secondary-report_1239",
+        "delivery_id": "delivery_1170",
+        "metric": "late_gift_fulfillment_rate",
+        "numerator": 30,
+        "denominator": 750,
+        "window_days": 3,
+        "reported_on": "2026-12-13",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-12"
+      },
+      {
+        "report_id": "secondary-report_1240",
+        "delivery_id": "delivery_1171",
+        "metric": "late_gift_fulfillment_rate",
+        "numerator": 45,
+        "denominator": 900,
+        "window_days": 3,
+        "reported_on": "2026-12-01",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-30"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_563"
+      },
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 252,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_562"
+      },
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 198,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 7.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_562"
+      },
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 153,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 4.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_466",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_562"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_563"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 252,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_562"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 198,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_562"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 153,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_11",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+        "reason": "Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_466",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_562",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_563",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_1171",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1169",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1170",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_2443",
+        "detail": "net_fulfilled_featured_apple_unit outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_2445",
+        "detail": "net_fulfilled_featured_apple_unit outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_2447",
+        "detail": "net_fulfilled_featured_apple_unit outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_1238",
+        "detail": "late_gift_fulfillment_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1239",
+        "detail": "late_gift_fulfillment_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1240",
+        "detail": "late_gift_fulfillment_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "Target: ad_09 in scope_563 has the highest confirmed net fulfilled featured Apple units at 252 and its late gift fulfillment rate is 5.0%, which meets the 6% cap. ad_09 in scope_562 is disqualified by the secondary limit at 7.0%, and ad_11 in scope_562 has only 153 confirmed outcomes even though it meets the limit. The next $125 should therefore go to ad_09 in scope_563. Unallocated USD 0.00 remains after rollout."
+  }
+}

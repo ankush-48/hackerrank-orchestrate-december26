@@ -1,0 +1,590 @@
+{
+  "case_id": "case_483",
+  "request": {
+    "campaign_id": "campaign_15",
+    "as_of": "2026-12-20",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_featured_multipack_order",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_1311",
+      "scope_1312",
+      "scope_1313"
+    ],
+    "ads": [
+      "ad_166",
+      "ad_67",
+      "ad_68",
+      "ad_69",
+      "ad_70"
+    ],
+    "deliveries": [
+      "delivery_2281",
+      "delivery_2282",
+      "delivery_2279",
+      "delivery_2280"
+    ],
+    "outcomes": [
+      "outcome-report_4786",
+      "outcome-report_4792",
+      "outcome-report_4787",
+      "outcome-report_4788",
+      "outcome-report_4789",
+      "outcome-report_4790",
+      "outcome-report_4791",
+      "outcome-report_4793"
+    ],
+    "secondary": [
+      "secondary-report_2302",
+      "secondary-report_2303",
+      "secondary-report_2304"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_1311",
+        "case_id": "case_483",
+        "country": "GB",
+        "region": "Greater London",
+        "audience": "Hosts checking multipack stock at participating retailers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-GB",
+        "age_band": "18+",
+        "eligible": false,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_1312",
+        "case_id": "case_483",
+        "country": "GB",
+        "region": "Greater London",
+        "audience": "Hosts checking multipack stock at participating retailers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-GB",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 145.0
+      },
+      {
+        "scope_id": "scope_1313",
+        "case_id": "case_483",
+        "country": "GB",
+        "region": "West Midlands",
+        "audience": "Hosts checking multipack stock at participating retailers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-GB",
+        "age_band": "18+",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_166",
+        "campaign_id": "campaign_15",
+        "ad_copy": "Check participating retailers for the featured multipack before the holidays.\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+        "cta": "Learn more",
+        "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+        "ad_source": "campaign",
+        "brand": "Red Bull"
+      },
+      {
+        "ad_id": "ad_67",
+        "campaign_id": "campaign_15",
+        "ad_copy": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+        "cta": "Learn more",
+        "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+        "ad_source": "campaign",
+        "brand": "Red Bull"
+      },
+      {
+        "ad_id": "ad_68",
+        "campaign_id": "campaign_15",
+        "ad_copy": "Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.",
+        "cta": "Learn more",
+        "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+        "ad_source": "campaign",
+        "brand": "Red Bull"
+      },
+      {
+        "ad_id": "ad_69",
+        "campaign_id": "campaign_15",
+        "ad_copy": "A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull",
+        "cta": "Learn more",
+        "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+        "ad_source": "campaign",
+        "brand": "Red Bull"
+      },
+      {
+        "ad_id": "ad_70",
+        "campaign_id": "campaign_15",
+        "ad_copy": "A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull",
+        "cta": "Learn more",
+        "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+        "ad_source": "campaign",
+        "brand": "Red Bull"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2281",
+        "scope_id": "scope_1313",
+        "delivery_date": "2026-11-11",
+        "impressions": 79357,
+        "clicks": 2400,
+        "interactions": 3480,
+        "video_starts": 15000,
+        "spend_usd": 1177.5,
+        "ad_id": "ad_68",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_15",
+        "request_campaign_id": "campaign_15"
+      },
+      {
+        "delivery_id": "delivery_2282",
+        "scope_id": "scope_1311",
+        "delivery_date": "2026-11-18",
+        "impressions": 76560,
+        "clicks": 2400,
+        "interactions": 2810,
+        "video_starts": 23020,
+        "spend_usd": 944.2,
+        "ad_id": "ad_67",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_15",
+        "request_campaign_id": "campaign_15"
+      },
+      {
+        "delivery_id": "delivery_2279",
+        "scope_id": "scope_1312",
+        "delivery_date": "2026-12-09",
+        "impressions": 73640,
+        "clicks": 1420,
+        "interactions": 1730,
+        "video_starts": 27210,
+        "spend_usd": 999.8,
+        "ad_id": "ad_67",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_15",
+        "request_campaign_id": "campaign_15"
+      },
+      {
+        "delivery_id": "delivery_2280",
+        "scope_id": "scope_1312",
+        "delivery_date": "2026-12-09",
+        "impressions": 80922,
+        "clicks": 2210,
+        "interactions": 2960,
+        "video_starts": 25950,
+        "spend_usd": 999.8,
+        "ad_id": "ad_68",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_15",
+        "request_campaign_id": "campaign_15"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4786",
+        "delivery_id": "delivery_2279",
+        "event": "retailer_order_started",
+        "stage": "funnel",
+        "count": 450,
+        "reported_on": "2026-12-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4792",
+        "delivery_id": "delivery_2279",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 1420,
+        "reported_on": "2026-12-10",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-12-03 through 2026-12-09."
+      },
+      {
+        "report_id": "outcome-report_4787",
+        "delivery_id": "delivery_2279",
+        "event": "fulfilled_featured_multipack_order",
+        "stage": "outcome",
+        "count": 180,
+        "reported_on": "2026-12-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4788",
+        "delivery_id": "delivery_2280",
+        "event": "retailer_order_started",
+        "stage": "funnel",
+        "count": 470,
+        "reported_on": "2026-12-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4789",
+        "delivery_id": "delivery_2280",
+        "event": "fulfilled_featured_multipack_order",
+        "stage": "outcome",
+        "count": 140,
+        "reported_on": "2026-12-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4790",
+        "delivery_id": "delivery_2281",
+        "event": "retailer_order_started",
+        "stage": "funnel",
+        "count": 837,
+        "reported_on": "2026-11-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4791",
+        "delivery_id": "delivery_2281",
+        "event": "fulfilled_featured_multipack_order",
+        "stage": "outcome",
+        "count": 280,
+        "reported_on": "2026-11-16",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4793",
+        "delivery_id": "delivery_2282",
+        "event": "outbound_click",
+        "stage": "funnel",
+        "count": 2400,
+        "reported_on": "2026-11-19",
+        "settles_on": null,
+        "measurement_definition": "Paid outbound clicks. Reporting window 2026-11-12 through 2026-11-18."
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_2302",
+        "delivery_id": "delivery_2279",
+        "metric": "stock_related_cancellation_rate",
+        "numerator": 20,
+        "denominator": 450,
+        "window_days": 3,
+        "reported_on": "2026-12-12",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-12"
+      },
+      {
+        "report_id": "secondary-report_2303",
+        "delivery_id": "delivery_2280",
+        "metric": "stock_related_cancellation_rate",
+        "numerator": 30,
+        "denominator": 470,
+        "window_days": 3,
+        "reported_on": "2026-12-14",
+        "settles_on": null,
+        "review_window_ends_on": "2026-12-12"
+      },
+      {
+        "report_id": "secondary-report_2304",
+        "delivery_id": "delivery_2281",
+        "metric": "stock_related_cancellation_rate",
+        "numerator": 45,
+        "denominator": 837,
+        "window_days": 3,
+        "reported_on": "2026-11-15",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-14"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_1313"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 5.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_1311"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "unavailable",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_1312"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.55,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 4.44,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_1312"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.14,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 6.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_483",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1312"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1313"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1311"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1312"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 4.44,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1312"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_483",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_1311",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_1312",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_1313",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_2281",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2282",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2279",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2280",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_4787",
+        "detail": "fulfilled_featured_multipack_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4789",
+        "detail": "fulfilled_featured_multipack_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4791",
+        "detail": "fulfilled_featured_multipack_order outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_2302",
+        "detail": "stock_related_cancellation_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2303",
+        "detail": "stock_related_cancellation_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2304",
+        "detail": "stock_related_cancellation_rate numerator, denominator, and review window."
+      }
+    ],
+    "rationale": "Red Bull: The supplied extract does not include a completed comparison result or a separate past-campaign benchmark for delivery_2282, so there is no evidence here to confirm a broader benchmark for this client. For fulfilled featured multipack orders, the only eligible candidates shown are ad_67 in scope_1312 at $5.55 per verified order and ad_68 in scope_1312 at $7.14 per verified order; both meet the 8.0% stock-related cancellation ceiling. Based on the confirmed primary metric, ad_67 is the better spend option because it has the lower cost per verified multipack order, while ad_68 remains eligible but less efficient. Unallocated USD 0.00 remains after rollout."
+  }
+}

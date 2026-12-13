@@ -1,0 +1,803 @@
+{
+  "case_id": "case_376",
+  "request": {
+    "campaign_id": "campaign_23",
+    "as_of": "2026-10-23",
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_assigned_test_mode_checkout",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "fallback_invalid_response",
+    "planner_failure": {
+      "type": "ValidationError",
+      "schema_path": "properties/test_ideas/items/properties/arms/items/type",
+      "validator": "type"
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_1263",
+      "scope_1264"
+    ],
+    "ads": [
+      "ad_107",
+      "ad_108",
+      "ad_109",
+      "ad_110",
+      "ad_111",
+      "ad_112",
+      "ad_177",
+      "ad_178",
+      "ad_191",
+      "ad_204",
+      "ad_205"
+    ],
+    "deliveries": [
+      "delivery_2214",
+      "delivery_2212",
+      "delivery_2213"
+    ],
+    "outcomes": [
+      "outcome-report_4648",
+      "outcome-report_4649",
+      "outcome-report_5242",
+      "outcome-report_4650",
+      "outcome-report_4651",
+      "outcome-report_5243",
+      "outcome-report_4652",
+      "outcome-report_4653"
+    ],
+    "secondary": [
+      "secondary-report_2242",
+      "secondary-report_2243",
+      "secondary-report_2244"
+    ],
+    "comparisons": [
+      "ab-test_376",
+      "ab-test_376"
+    ],
+    "video_segments": [
+      "video-segment_582",
+      "video-segment_583",
+      "video-segment_584",
+      "video-segment_579",
+      "video-segment_580",
+      "video-segment_581"
+    ],
+    "ad_limits": [
+      "ad-limit_844",
+      "ad-limit_841",
+      "ad-limit_843",
+      "ad-limit_839"
+    ]
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_1263",
+        "case_id": "case_376",
+        "country": "US",
+        "region": "US Eastern",
+        "audience": "Small merchants trying Payment Links with a test customer",
+        "platform": "LinkedIn",
+        "channel": "linkedin_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 140.0
+      },
+      {
+        "scope_id": "scope_1264",
+        "case_id": "case_376",
+        "country": "US",
+        "region": "US Pacific",
+        "audience": "Small merchants trying Payment Links with a test customer",
+        "platform": "LinkedIn",
+        "channel": "linkedin_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_107",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_108",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_109",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Automate billing by storing customer cards on file — which means you get paid faster. Get Square Invoices now.",
+        "cta": "Learn More",
+        "media_path": "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+        "ad_source": "peer",
+        "brand": "Square"
+      },
+      {
+        "ad_id": "ad_110",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Square makes it easy to get your business set up and ready to take payments. Sign up and start selling today.",
+        "cta": "See details",
+        "media_path": "media/square/merchant-payment-setup-1430259711995845.jpg",
+        "ad_source": "peer",
+        "brand": "Square"
+      },
+      {
+        "ad_id": "ad_111",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Create a payment link and share with your customers across multiple channels. Get started with Stripe",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_112",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Get paid today with no code, no website. Launch today",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_177",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Open the assigned Payment Link in test mode before starting checkout.\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_178",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Open the assigned Payment Link in test mode before starting checkout.\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+        "cta": "Learn More",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_191",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_204",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Use the assigned Stripe Payment Link to complete a test-mode checkout.",
+        "cta": "Learn More",
+        "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_205",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Use the assigned Stripe Payment Link to complete a test-mode checkout.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2214",
+        "scope_id": "scope_1264",
+        "delivery_date": "2026-09-25",
+        "impressions": 21550,
+        "clicks": 1025,
+        "interactions": 1245,
+        "video_starts": 7660,
+        "spend_usd": 419.7,
+        "ad_id": "ad_178",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_23",
+        "request_campaign_id": "campaign_23"
+      },
+      {
+        "delivery_id": "delivery_2212",
+        "scope_id": "scope_1263",
+        "delivery_date": "2026-10-09",
+        "impressions": 28350,
+        "clicks": 525,
+        "interactions": 680,
+        "video_starts": 6520,
+        "spend_usd": 362.2,
+        "ad_id": "ad_205",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_23",
+        "request_campaign_id": "campaign_23"
+      },
+      {
+        "delivery_id": "delivery_2213",
+        "scope_id": "scope_1263",
+        "delivery_date": "2026-10-09",
+        "impressions": 23628,
+        "clicks": 520,
+        "interactions": 765,
+        "video_starts": 5434,
+        "spend_usd": 362.2,
+        "ad_id": "ad_204",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_23",
+        "request_campaign_id": "campaign_23"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4648",
+        "delivery_id": "delivery_2212",
+        "event": "assigned_test_checkout_started",
+        "stage": "funnel",
+        "count": 220,
+        "reported_on": "2026-10-10",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4649",
+        "delivery_id": "delivery_2212",
+        "event": "first_completed_assigned_test_mode_checkout",
+        "stage": "outcome",
+        "count": 60,
+        "reported_on": "2026-10-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5242",
+        "delivery_id": "delivery_2212",
+        "event": "first_completed_assigned_test_mode_checkout",
+        "stage": "outcome",
+        "count": 46,
+        "reported_on": "2026-10-23",
+        "settles_on": null,
+        "measurement_definition": "Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule."
+      },
+      {
+        "report_id": "outcome-report_4650",
+        "delivery_id": "delivery_2213",
+        "event": "assigned_test_checkout_started",
+        "stage": "funnel",
+        "count": 275,
+        "reported_on": "2026-10-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4651",
+        "delivery_id": "delivery_2213",
+        "event": "first_completed_assigned_test_mode_checkout",
+        "stage": "outcome",
+        "count": 60,
+        "reported_on": "2026-10-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5243",
+        "delivery_id": "delivery_2213",
+        "event": "first_completed_assigned_test_mode_checkout",
+        "stage": "outcome",
+        "count": 34,
+        "reported_on": "2026-10-23",
+        "settles_on": null,
+        "measurement_definition": "Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule."
+      },
+      {
+        "report_id": "outcome-report_4652",
+        "delivery_id": "delivery_2214",
+        "event": "assigned_test_checkout_started",
+        "stage": "funnel",
+        "count": 475,
+        "reported_on": "2026-09-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4653",
+        "delivery_id": "delivery_2214",
+        "event": "first_completed_assigned_test_mode_checkout",
+        "stage": "outcome",
+        "count": 90,
+        "reported_on": "2026-09-28",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_2242",
+        "delivery_id": "delivery_2212",
+        "metric": "live_mode_misrouting_rate",
+        "numerator": 0,
+        "denominator": 220,
+        "window_days": 3,
+        "reported_on": "2026-10-14",
+        "settles_on": null,
+        "review_window_ends_on": "2026-10-12"
+      },
+      {
+        "report_id": "secondary-report_2243",
+        "delivery_id": "delivery_2213",
+        "metric": "live_mode_misrouting_rate",
+        "numerator": 0,
+        "denominator": 275,
+        "window_days": 3,
+        "reported_on": "2026-10-13",
+        "settles_on": null,
+        "review_window_ends_on": "2026-10-12"
+      },
+      {
+        "report_id": "secondary-report_2244",
+        "delivery_id": "delivery_2214",
+        "metric": "live_mode_misrouting_rate",
+        "numerator": 0,
+        "denominator": 475,
+        "window_days": 3,
+        "reported_on": "2026-09-29",
+        "settles_on": null,
+        "review_window_ends_on": "2026-09-28"
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_376",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_2213",
+        "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2213 and its ad ID.",
+        "changed_element": "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "reported_on": "2026-10-22"
+      },
+      {
+        "comparison_id": "ab-test_376",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_2212",
+        "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2212 and its ad ID.",
+        "changed_element": "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "reported_on": "2026-10-22"
+      }
+    ],
+    "video_segments": [
+      {
+        "segment_report_id": "video-segment_582",
+        "delivery_id": "delivery_2212",
+        "segment_start_ms": 21000,
+        "segment_end_ms": 22547,
+        "playbacks_at_start": 6520,
+        "playbacks_at_end": 5150,
+        "cta_clicks": 15,
+        "reported_on": "2026-10-22"
+      },
+      {
+        "segment_report_id": "video-segment_583",
+        "delivery_id": "delivery_2212",
+        "segment_start_ms": 22547,
+        "segment_end_ms": 24433,
+        "playbacks_at_start": 5150,
+        "playbacks_at_end": 4042,
+        "cta_clicks": 26,
+        "reported_on": "2026-10-22"
+      },
+      {
+        "segment_report_id": "video-segment_584",
+        "delivery_id": "delivery_2212",
+        "segment_start_ms": 24433,
+        "segment_end_ms": 25800,
+        "playbacks_at_start": 4042,
+        "playbacks_at_end": 3586,
+        "cta_clicks": 21,
+        "reported_on": "2026-10-22"
+      },
+      {
+        "segment_report_id": "video-segment_579",
+        "delivery_id": "delivery_2213",
+        "segment_start_ms": 20700,
+        "segment_end_ms": 21915,
+        "playbacks_at_start": 5434,
+        "playbacks_at_end": 4292,
+        "cta_clicks": 15,
+        "reported_on": "2026-10-22"
+      },
+      {
+        "segment_report_id": "video-segment_580",
+        "delivery_id": "delivery_2213",
+        "segment_start_ms": 21915,
+        "segment_end_ms": 23397,
+        "playbacks_at_start": 4292,
+        "playbacks_at_end": 3369,
+        "cta_clicks": 26,
+        "reported_on": "2026-10-22"
+      },
+      {
+        "segment_report_id": "video-segment_581",
+        "delivery_id": "delivery_2213",
+        "segment_start_ms": 23397,
+        "segment_end_ms": 24500,
+        "playbacks_at_start": 3369,
+        "playbacks_at_end": 2988,
+        "cta_clicks": 20,
+        "reported_on": "2026-10-22"
+      }
+    ],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_844",
+        "scope_id": "scope_1263",
+        "ad_id": "ad_204",
+        "max_spend_usd": 140.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-10-22",
+        "reported_on": "2026-10-22",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "limit_id": "ad-limit_841",
+        "scope_id": "scope_1263",
+        "ad_id": "ad_204",
+        "max_spend_usd": 140.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-10-20",
+        "reported_on": "2026-10-20",
+        "reason": "Preliminary slot spec superseded by the signed handoff. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise."
+      },
+      {
+        "limit_id": "ad-limit_843",
+        "scope_id": "scope_1263",
+        "ad_id": "ad_205",
+        "max_spend_usd": 140.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-10-22",
+        "reported_on": "2026-10-22",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "limit_id": "ad-limit_839",
+        "scope_id": "scope_1263",
+        "ad_id": "ad_205",
+        "max_spend_usd": 140.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-10-20",
+        "reported_on": "2026-10-20",
+        "reason": "Preliminary slot spec superseded by the signed handoff. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise."
+      }
+    ]
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_178",
+      "scope": {
+        "scope_id": "scope_1264"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.66,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_205",
+      "scope": {
+        "scope_id": "scope_1263"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.87,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_204",
+      "scope": {
+        "scope_id": "scope_1263"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.65,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_376",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_205",
+        "scope": {
+          "scope_id": "scope_1263"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_178",
+        "scope": {
+          "scope_id": "scope_1264"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_205",
+        "scope": {
+          "scope_id": "scope_1263"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_204",
+        "scope": {
+          "scope_id": "scope_1263"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_205",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Use the assigned Stripe Payment Link to complete a test-mode checkout.",
+        "reason": "Use the assigned Stripe Payment Link to complete a test-mode checkout."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_376",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "[{\"comparison_id\":\"ab-test_376\",\"arm_id\":\"arm_01\",\"delivery_ids\":[\"delivery_2213\"],\"pooling_supported\":true,\"spend_usd\":362.2,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.652941176470588,\"unit\":\"USD\",\"status\":\"confirmed\",\"spend_usd\":362.2,\"qualifying_outcomes\":34},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"numerator\":0,\"denominator\":275,\"meets_limit\":true}},{\"comparison_id\":\"ab-test_376\",\"arm_id\":\"arm_02\",\"delivery_ids\":[\"delivery_2212\"],\"pooling_supported\":true,\"spend_usd\":362.2,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.873913043478261,\"unit\":\"USD\",\"status\":\"confirmed\",\"spend_usd\":362.2,\"qualifying_outcomes\":46},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"numerator\":0,\"denominator\":220,\"meets_limit\":true}}]"
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad variant ad_178",
+          "ad variant ad_178 with the requested change"
+        ],
+        "varied": [
+          "The requested test change"
+        ],
+        "held_fixed": [
+          "Audience",
+          "placement",
+          "offer",
+          "budget per arm"
+        ],
+        "decision_rule": "Adopt the variant only if cost_per_outcome improves and live_mode_misrouting_rate meets <= 2% after both arms are confirmed."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_376",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_1263",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_1264",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_2214",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2212",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2213",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_4649",
+        "detail": "first_completed_assigned_test_mode_checkout outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_5242",
+        "detail": "first_completed_assigned_test_mode_checkout outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4651",
+        "detail": "first_completed_assigned_test_mode_checkout outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_5243",
+        "detail": "first_completed_assigned_test_mode_checkout outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4653",
+        "detail": "first_completed_assigned_test_mode_checkout outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_2242",
+        "detail": "live_mode_misrouting_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2243",
+        "detail": "live_mode_misrouting_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2244",
+        "detail": "live_mode_misrouting_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad-limit_844",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_841",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_843",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_839",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ab-test_376",
+        "detail": "Completed comparison design and arm assignment."
+      },
+      {
+        "source_id": "video-segment_582",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_583",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_584",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_579",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_580",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_581",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "ad_205",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "Stripe: Objective cost_per_outcome uses qualifying event first_completed_assigned_test_mode_checkout; unverified placements remain unfunded. Unallocated USD 0.00 remains after rollout."
+  }
+}

@@ -1,0 +1,1896 @@
+{
+  "case_id": "case_18",
+  "request": {
+    "campaign_id": "campaign_17",
+    "as_of": "2026-04-13",
+    "objective": "cost_per_outcome",
+    "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "cache_miss_fallback",
+    "planner_status": "warm",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_12",
+      "scope_122",
+      "scope_16",
+      "scope_20"
+    ],
+    "ads": [
+      "ad_168",
+      "ad_169",
+      "ad_75",
+      "ad_76",
+      "ad_77",
+      "ad_78",
+      "ad_79",
+      "ad_80"
+    ],
+    "deliveries": [
+      "delivery_288",
+      "delivery_296",
+      "delivery_297",
+      "delivery_300",
+      "delivery_285",
+      "delivery_289",
+      "delivery_290",
+      "delivery_291",
+      "delivery_292",
+      "delivery_293",
+      "delivery_294",
+      "delivery_299",
+      "delivery_286",
+      "delivery_287",
+      "delivery_295",
+      "delivery_298"
+    ],
+    "outcomes": [
+      "outcome-report_569",
+      "outcome-report_570",
+      "outcome-report_571",
+      "outcome-report_572",
+      "outcome-report_573",
+      "outcome-report_574",
+      "outcome-report_575",
+      "outcome-report_576",
+      "outcome-report_577",
+      "outcome-report_578",
+      "outcome-report_579",
+      "outcome-report_580",
+      "outcome-report_581",
+      "outcome-report_582",
+      "outcome-report_583",
+      "outcome-report_584",
+      "outcome-report_585",
+      "outcome-report_586",
+      "outcome-report_587",
+      "outcome-report_588",
+      "outcome-report_589",
+      "outcome-report_590",
+      "outcome-report_591",
+      "outcome-report_592",
+      "outcome-report_593",
+      "outcome-report_594",
+      "outcome-report_595",
+      "outcome-report_596",
+      "outcome-report_597",
+      "outcome-report_598",
+      "outcome-report_599",
+      "outcome-report_600"
+    ],
+    "secondary": [
+      "secondary-report_318",
+      "secondary-report_319",
+      "secondary-report_320",
+      "secondary-report_322",
+      "secondary-report_323",
+      "secondary-report_324",
+      "secondary-report_325",
+      "secondary-report_326",
+      "secondary-report_327",
+      "secondary-report_328",
+      "secondary-report_329",
+      "secondary-report_331",
+      "secondary-report_332",
+      "secondary-report_333",
+      "secondary-report_334",
+      "secondary-report_335"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_12",
+        "case_id": "case_18",
+        "country": "GB",
+        "region": "West Midlands",
+        "audience": "eligible owner-operators and small fleets",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-GB",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 78.0
+      },
+      {
+        "scope_id": "scope_122",
+        "case_id": "case_18",
+        "country": "GB",
+        "region": "Greater London",
+        "audience": "eligible owner-operators and small fleets",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-GB",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 68.0
+      },
+      {
+        "scope_id": "scope_16",
+        "case_id": "case_18",
+        "country": "NL",
+        "region": "Rotterdam",
+        "audience": "small logistics operators evaluating electric vans",
+        "platform": "Instagram",
+        "channel": "instagram_reels",
+        "device": "mobile",
+        "os": "Android",
+        "language": "nl-NL",
+        "age_band": "25–54",
+        "eligible": false,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_20",
+        "case_id": "case_18",
+        "country": "FR",
+        "region": "Lyon",
+        "audience": "fleet managers at municipal services and facility contractors",
+        "platform": "Instagram",
+        "channel": "instagram_reels",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "fr-FR",
+        "age_band": "30–59",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_168",
+        "campaign_id": "campaign_17",
+        "ad_copy": "Ask a participating dealer to book a Kangoo E-Tech electric test drive.\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+        "cta": "Learn More",
+        "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "ad_source": "campaign",
+        "brand": "Renault"
+      },
+      {
+        "ad_id": "ad_169",
+        "campaign_id": "campaign_17",
+        "ad_copy": "Ask a participating dealer to book a Kangoo E-Tech electric test drive.\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+        "cta": "See Details",
+        "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "ad_source": "campaign",
+        "brand": "Renault"
+      },
+      {
+        "ad_id": "ad_75",
+        "campaign_id": "campaign_17",
+        "ad_copy": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+        "cta": "Learn More",
+        "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "ad_source": "campaign",
+        "brand": "Renault"
+      },
+      {
+        "ad_id": "ad_76",
+        "campaign_id": "campaign_17",
+        "ad_copy": "Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.",
+        "cta": "Book Now",
+        "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "ad_source": "campaign",
+        "brand": "Renault"
+      },
+      {
+        "ad_id": "ad_77",
+        "campaign_id": "campaign_17",
+        "ad_copy": "Take the road less paved. Experience a 72-hour test drive in the Ranger Plug-In Hybrid.",
+        "cta": "Book Now",
+        "media_path": "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+        "ad_source": "peer",
+        "brand": "Ford Pro UK"
+      },
+      {
+        "ad_id": "ad_78",
+        "campaign_id": "campaign_17",
+        "ad_copy": "The E-Transit Custom is the ultimate electrified workhorse. Eligible for the £5,000 Gov Plug-in Van Grant. Find out more today",
+        "cta": "Learn More",
+        "media_path": "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+        "ad_source": "peer",
+        "brand": "Ford Pro UK"
+      },
+      {
+        "ad_id": "ad_79",
+        "campaign_id": "campaign_17",
+        "ad_copy": "discover Renault Kangoo Kangoo",
+        "cta": "Learn More",
+        "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "ad_source": "campaign",
+        "brand": "Renault"
+      },
+      {
+        "ad_id": "ad_80",
+        "campaign_id": "campaign_17",
+        "ad_copy": "book a test drive at a retailer near you Renault Kangoo E-Tech electric",
+        "cta": "Book Now",
+        "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "ad_source": "campaign",
+        "brand": "Renault"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_288",
+        "scope_id": "scope_122",
+        "delivery_date": "2026-03-31",
+        "impressions": 3947,
+        "clicks": 104,
+        "interactions": 113,
+        "video_starts": null,
+        "spend_usd": 77.0,
+        "ad_id": "ad_79",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_17",
+        "request_campaign_id": "campaign_17"
+      },
+      {
+        "delivery_id": "delivery_296",
+        "scope_id": "scope_12",
+        "delivery_date": "2026-03-31",
+        "impressions": 7408,
+        "clicks": 139,
+        "interactions": 164,
+        "video_starts": null,
+        "spend_usd": 71.0,
+        "ad_id": "ad_80",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_17",
+        "request_campaign_id": "campaign_17"
+      },
+      {
+        "delivery_id": "delivery_297",
+        "scope_id": "scope_16",
+        "delivery_date": "2026-03-31",
+        "impressions": 7772,
+        "clicks": 182,
+        "interactions": 213,
+        "video_starts": null,
+        "spend_usd": 51.0,
+        "ad_id": "ad_79",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_17",
+        "request_campaign_id": "campaign_17"
+      },
+      {
+        "delivery_id": "delivery_300",
+        "scope_id": "scope_16",
+        "delivery_date": "2026-03-31",
+        "impressions": 4310,
+        "clicks": 120,
+        "interactions": 129,
+        "video_starts": null,
+        "spend_usd": 66.0,
+        "ad_id": "ad_76",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_17",
+        "request_campaign_id": "campaign_17"
+      },
+      {
+        "delivery_id": "delivery_285",
+        "scope_id": "scope_122",
+        "delivery_date": "2026-04-01",
+        "impressions": 7256,
+        "clicks": 124,
+        "interactions": 145,
+        "video_starts": null,
+        "spend_usd": 72.0,
+        "ad_id": "ad_80",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_17",
+        "request_campaign_id": "campaign_17"
+      },
+      {
+        "delivery_id": "delivery_289",
+        "scope_id": "scope_20",
+        "delivery_date": "2026-04-01",
+        "impressions": 9243,
+        "clicks": 156,
+        "interactions": 163,
+        "video_starts": null,
+        "spend_usd": 62.0,
+        "ad_id": "ad_80",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_17",
+        "request_campaign_id": "campaign_17"
+      },
+      {
+        "delivery_id": "delivery_290",
+        "scope_id": "scope_20",
+        "delivery_date": "2026-04-01",
+        "impressions": 8367,
+        "clicks": 115,
+        "interactions": 146,
+        "video_starts": null,
+        "spend_usd": 67.0,
+        "ad_id": "ad_79",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_17",
+        "request_campaign_id": "campaign_17"
+      },
+      {
+        "delivery_id": "delivery_291",
+        "scope_id": "scope_20",
+        "delivery_date": "2026-04-01",
+        "impressions": 5232,
+        "clicks": 112,
+        "interactions": 121,
+        "video_starts": null,
+        "spend_usd": 65.0,
+        "ad_id": "ad_75",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_17",
+        "request_campaign_id": "campaign_17"
+      },
+      {
+        "delivery_id": "delivery_292",
+        "scope_id": "scope_20",
+        "delivery_date": "2026-04-01",
+        "impressions": 5993,
+        "clicks": 108,
+        "interactions": 113,
+        "video_starts": null,
+        "spend_usd": 55.0,
+        "ad_id": "ad_76",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_17",
+        "request_campaign_id": "campaign_17"
+      },
+      {
+        "delivery_id": "delivery_293",
+        "scope_id": "scope_12",
+        "delivery_date": "2026-04-01",
+        "impressions": 4435,
+        "clicks": 102,
+        "interactions": 109,
+        "video_starts": null,
+        "spend_usd": 79.0,
+        "ad_id": "ad_79",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_17",
+        "request_campaign_id": "campaign_17"
+      },
+      {
+        "delivery_id": "delivery_294",
+        "scope_id": "scope_12",
+        "delivery_date": "2026-04-01",
+        "impressions": 6669,
+        "clicks": 94,
+        "interactions": 100,
+        "video_starts": null,
+        "spend_usd": 50.0,
+        "ad_id": "ad_76",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_17",
+        "request_campaign_id": "campaign_17"
+      },
+      {
+        "delivery_id": "delivery_299",
+        "scope_id": "scope_16",
+        "delivery_date": "2026-04-01",
+        "impressions": 4495,
+        "clicks": 175,
+        "interactions": 198,
+        "video_starts": null,
+        "spend_usd": 58.0,
+        "ad_id": "ad_80",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_17",
+        "request_campaign_id": "campaign_17"
+      },
+      {
+        "delivery_id": "delivery_286",
+        "scope_id": "scope_122",
+        "delivery_date": "2026-04-02",
+        "impressions": 6523,
+        "clicks": 149,
+        "interactions": 163,
+        "video_starts": null,
+        "spend_usd": 71.0,
+        "ad_id": "ad_75",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_17",
+        "request_campaign_id": "campaign_17"
+      },
+      {
+        "delivery_id": "delivery_287",
+        "scope_id": "scope_122",
+        "delivery_date": "2026-04-02",
+        "impressions": 6381,
+        "clicks": 128,
+        "interactions": 146,
+        "video_starts": null,
+        "spend_usd": 67.0,
+        "ad_id": "ad_76",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_17",
+        "request_campaign_id": "campaign_17"
+      },
+      {
+        "delivery_id": "delivery_295",
+        "scope_id": "scope_12",
+        "delivery_date": "2026-04-02",
+        "impressions": 3757,
+        "clicks": 122,
+        "interactions": 153,
+        "video_starts": null,
+        "spend_usd": 78.0,
+        "ad_id": "ad_75",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_17",
+        "request_campaign_id": "campaign_17"
+      },
+      {
+        "delivery_id": "delivery_298",
+        "scope_id": "scope_16",
+        "delivery_date": "2026-04-02",
+        "impressions": 7095,
+        "clicks": 156,
+        "interactions": 183,
+        "video_starts": null,
+        "spend_usd": 50.0,
+        "ad_id": "ad_75",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_17",
+        "request_campaign_id": "campaign_17"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_569",
+        "delivery_id": "delivery_285",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 29,
+        "reported_on": "2026-04-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_570",
+        "delivery_id": "delivery_285",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 16,
+        "reported_on": "2026-04-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_571",
+        "delivery_id": "delivery_286",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 37,
+        "reported_on": "2026-04-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_572",
+        "delivery_id": "delivery_286",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 12,
+        "reported_on": "2026-04-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_573",
+        "delivery_id": "delivery_287",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 32,
+        "reported_on": "2026-04-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_574",
+        "delivery_id": "delivery_287",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 10,
+        "reported_on": "2026-04-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_575",
+        "delivery_id": "delivery_288",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 34,
+        "reported_on": "2026-04-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_576",
+        "delivery_id": "delivery_288",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 7,
+        "reported_on": "2026-04-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_577",
+        "delivery_id": "delivery_289",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 44,
+        "reported_on": "2026-04-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_578",
+        "delivery_id": "delivery_289",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 26,
+        "reported_on": "2026-04-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_579",
+        "delivery_id": "delivery_290",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 37,
+        "reported_on": "2026-04-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_580",
+        "delivery_id": "delivery_290",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 23,
+        "reported_on": "2026-04-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_581",
+        "delivery_id": "delivery_291",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 48,
+        "reported_on": "2026-04-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_582",
+        "delivery_id": "delivery_291",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 19,
+        "reported_on": "2026-04-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_583",
+        "delivery_id": "delivery_292",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 29,
+        "reported_on": "2026-04-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_584",
+        "delivery_id": "delivery_292",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 17,
+        "reported_on": "2026-04-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_585",
+        "delivery_id": "delivery_293",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 34,
+        "reported_on": "2026-04-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_586",
+        "delivery_id": "delivery_293",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 15,
+        "reported_on": "2026-04-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_587",
+        "delivery_id": "delivery_294",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 43,
+        "reported_on": "2026-04-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_588",
+        "delivery_id": "delivery_294",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 13,
+        "reported_on": "2026-04-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_589",
+        "delivery_id": "delivery_295",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 36,
+        "reported_on": "2026-04-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_590",
+        "delivery_id": "delivery_295",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 10,
+        "reported_on": "2026-04-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_591",
+        "delivery_id": "delivery_296",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 49,
+        "reported_on": "2026-04-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_592",
+        "delivery_id": "delivery_296",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 6,
+        "reported_on": "2026-04-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_593",
+        "delivery_id": "delivery_297",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 38,
+        "reported_on": "2026-04-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_594",
+        "delivery_id": "delivery_297",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 25,
+        "reported_on": "2026-04-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_595",
+        "delivery_id": "delivery_298",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 30,
+        "reported_on": "2026-04-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_596",
+        "delivery_id": "delivery_298",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 22,
+        "reported_on": "2026-04-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_597",
+        "delivery_id": "delivery_299",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 47,
+        "reported_on": "2026-04-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_598",
+        "delivery_id": "delivery_299",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 19,
+        "reported_on": "2026-04-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_599",
+        "delivery_id": "delivery_300",
+        "event": "test_drive_booked",
+        "stage": "funnel",
+        "count": 37,
+        "reported_on": "2026-04-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_600",
+        "delivery_id": "delivery_300",
+        "event": "attended_eligible_kangoo_e_tech_test_drive",
+        "stage": "outcome",
+        "count": 16,
+        "reported_on": "2026-04-06",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_318",
+        "delivery_id": "delivery_285",
+        "metric": "dealer_no_show_rate",
+        "numerator": 4,
+        "denominator": 20,
+        "window_days": 3,
+        "reported_on": "2026-04-09",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-04"
+      },
+      {
+        "report_id": "secondary-report_319",
+        "delivery_id": "delivery_286",
+        "metric": "dealer_no_show_rate",
+        "numerator": 1,
+        "denominator": 13,
+        "window_days": 3,
+        "reported_on": "2026-04-10",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-05"
+      },
+      {
+        "report_id": "secondary-report_320",
+        "delivery_id": "delivery_287",
+        "metric": "dealer_no_show_rate",
+        "numerator": null,
+        "denominator": 11,
+        "window_days": 3,
+        "reported_on": "2026-04-13",
+        "settles_on": "2026-04-14",
+        "review_window_ends_on": "2026-04-05"
+      },
+      {
+        "report_id": "secondary-report_322",
+        "delivery_id": "delivery_288",
+        "metric": "dealer_no_show_rate",
+        "numerator": 1,
+        "denominator": 8,
+        "window_days": 3,
+        "reported_on": "2026-04-08",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-03"
+      },
+      {
+        "report_id": "secondary-report_323",
+        "delivery_id": "delivery_289",
+        "metric": "dealer_no_show_rate",
+        "numerator": 6,
+        "denominator": 32,
+        "window_days": 3,
+        "reported_on": "2026-04-09",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-04"
+      },
+      {
+        "report_id": "secondary-report_324",
+        "delivery_id": "delivery_290",
+        "metric": "dealer_no_show_rate",
+        "numerator": 1,
+        "denominator": 24,
+        "window_days": 3,
+        "reported_on": "2026-04-09",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-04"
+      },
+      {
+        "report_id": "secondary-report_325",
+        "delivery_id": "delivery_291",
+        "metric": "dealer_no_show_rate",
+        "numerator": 1,
+        "denominator": 20,
+        "window_days": 3,
+        "reported_on": "2026-04-09",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-04"
+      },
+      {
+        "report_id": "secondary-report_326",
+        "delivery_id": "delivery_292",
+        "metric": "dealer_no_show_rate",
+        "numerator": 1,
+        "denominator": 18,
+        "window_days": 3,
+        "reported_on": "2026-04-09",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-04"
+      },
+      {
+        "report_id": "secondary-report_327",
+        "delivery_id": "delivery_293",
+        "metric": "dealer_no_show_rate",
+        "numerator": 3,
+        "denominator": 18,
+        "window_days": 3,
+        "reported_on": "2026-04-09",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-04"
+      },
+      {
+        "report_id": "secondary-report_328",
+        "delivery_id": "delivery_294",
+        "metric": "dealer_no_show_rate",
+        "numerator": 1,
+        "denominator": 14,
+        "window_days": 3,
+        "reported_on": "2026-04-09",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-04"
+      },
+      {
+        "report_id": "secondary-report_329",
+        "delivery_id": "delivery_295",
+        "metric": "dealer_no_show_rate",
+        "numerator": null,
+        "denominator": 11,
+        "window_days": 3,
+        "reported_on": "2026-04-13",
+        "settles_on": "2026-04-14",
+        "review_window_ends_on": "2026-04-05"
+      },
+      {
+        "report_id": "secondary-report_331",
+        "delivery_id": "delivery_296",
+        "metric": "dealer_no_show_rate",
+        "numerator": 1,
+        "denominator": 7,
+        "window_days": 3,
+        "reported_on": "2026-04-08",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-03"
+      },
+      {
+        "report_id": "secondary-report_332",
+        "delivery_id": "delivery_297",
+        "metric": "dealer_no_show_rate",
+        "numerator": 6,
+        "denominator": 31,
+        "window_days": 3,
+        "reported_on": "2026-04-08",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-03"
+      },
+      {
+        "report_id": "secondary-report_333",
+        "delivery_id": "delivery_298",
+        "metric": "dealer_no_show_rate",
+        "numerator": 1,
+        "denominator": 23,
+        "window_days": 3,
+        "reported_on": "2026-04-10",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-05"
+      },
+      {
+        "report_id": "secondary-report_334",
+        "delivery_id": "delivery_299",
+        "metric": "dealer_no_show_rate",
+        "numerator": 1,
+        "denominator": 20,
+        "window_days": 3,
+        "reported_on": "2026-04-09",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-04"
+      },
+      {
+        "report_id": "secondary-report_335",
+        "delivery_id": "delivery_300",
+        "metric": "dealer_no_show_rate",
+        "numerator": 1,
+        "denominator": 17,
+        "window_days": 3,
+        "reported_on": "2026-04-08",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-03"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_79",
+      "scope": {
+        "scope_id": "scope_122"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 12.5,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_80",
+      "scope": {
+        "scope_id": "scope_12"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.83,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 14.29,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_79",
+      "scope": {
+        "scope_id": "scope_16"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.04,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 19.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_16"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.12,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_80",
+      "scope": {
+        "scope_id": "scope_122"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.5,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 20.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_80",
+      "scope": {
+        "scope_id": "scope_20"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.38,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 18.75,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_79",
+      "scope": {
+        "scope_id": "scope_20"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.91,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 4.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_20"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.42,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_20"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.24,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_79",
+      "scope": {
+        "scope_id": "scope_12"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.27,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 16.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_12"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.85,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_80",
+      "scope": {
+        "scope_id": "scope_16"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.05,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_122"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.92,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_122"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.7,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_12"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.8,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_16"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.27,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 4.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_18",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_12"
+        },
+        "allocation_usd": 78.0
+      }
+    ],
+    "unallocated_budget_usd": 122.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_79",
+        "scope": {
+          "scope_id": "scope_122"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 12.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_80",
+        "scope": {
+          "scope_id": "scope_12"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_79",
+        "scope": {
+          "scope_id": "scope_16"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 19.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_16"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_80",
+        "scope": {
+          "scope_id": "scope_122"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_80",
+        "scope": {
+          "scope_id": "scope_20"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 18.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_79",
+        "scope": {
+          "scope_id": "scope_20"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.91,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_20"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_20"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_79",
+        "scope": {
+          "scope_id": "scope_12"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_12"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.85,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_80",
+        "scope": {
+          "scope_id": "scope_16"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_122"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_122"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_12"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_16"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_18",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_12",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_122",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_16",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_20",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_288",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_296",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_297",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_300",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_285",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_289",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_290",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_291",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_292",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_293",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_294",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_299",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_286",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_287",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_295",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_298",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_570",
+        "detail": "attended_eligible_kangoo_e_tech_test_drive outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_572",
+        "detail": "attended_eligible_kangoo_e_tech_test_drive outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_574",
+        "detail": "attended_eligible_kangoo_e_tech_test_drive outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_576",
+        "detail": "attended_eligible_kangoo_e_tech_test_drive outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_578",
+        "detail": "attended_eligible_kangoo_e_tech_test_drive outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_580",
+        "detail": "attended_eligible_kangoo_e_tech_test_drive outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_582",
+        "detail": "attended_eligible_kangoo_e_tech_test_drive outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_584",
+        "detail": "attended_eligible_kangoo_e_tech_test_drive outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_586",
+        "detail": "attended_eligible_kangoo_e_tech_test_drive outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_588",
+        "detail": "attended_eligible_kangoo_e_tech_test_drive outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_590",
+        "detail": "attended_eligible_kangoo_e_tech_test_drive outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_592",
+        "detail": "attended_eligible_kangoo_e_tech_test_drive outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_594",
+        "detail": "attended_eligible_kangoo_e_tech_test_drive outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_596",
+        "detail": "attended_eligible_kangoo_e_tech_test_drive outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_598",
+        "detail": "attended_eligible_kangoo_e_tech_test_drive outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_600",
+        "detail": "attended_eligible_kangoo_e_tech_test_drive outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_318",
+        "detail": "dealer_no_show_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_319",
+        "detail": "dealer_no_show_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_320",
+        "detail": "dealer_no_show_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_322",
+        "detail": "dealer_no_show_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_323",
+        "detail": "dealer_no_show_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_324",
+        "detail": "dealer_no_show_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_325",
+        "detail": "dealer_no_show_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_326",
+        "detail": "dealer_no_show_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_327",
+        "detail": "dealer_no_show_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_328",
+        "detail": "dealer_no_show_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_329",
+        "detail": "dealer_no_show_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_331",
+        "detail": "dealer_no_show_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_332",
+        "detail": "dealer_no_show_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_333",
+        "detail": "dealer_no_show_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_334",
+        "detail": "dealer_no_show_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_335",
+        "detail": "dealer_no_show_rate numerator, denominator, and review window."
+      }
+    ],
+    "rationale": "Renault: The approved Greater London and West Midlands reports show that the funded dealers vary materially in attendance efficiency when you convert reviewed no-show rates into attendance rates (attendance rate = 100% - no-show rate). For the two funded dealer reports, the stronger attendance performers are: scope_16/ad_76 at 94.12% attendance (5.88% no-show) and scope_20/ad_79 at 95.83% attendance (4.17% no-show), while the weaker funded examples include scope_122/ad_79 at 87.5% attendance (12.5% no-show) and scope_12/ad_80 at 85.71% attendance (14.29% no-show). This makes clear that raw booking volume alone is not comparable without attendance conversion. The eligible candidate set is limited to the approved deals in the provided list, and the lowest confirmed cost per attended eligible test drive among them is ad_76 in scope_12 at $3.85, with no-show rate 7.14% meeting the guardrail. Unallocated USD 122.00 remains after rollout. Move additional budget only if another eligible placement confirms a better primary result and passes the same secondary limit."
+  }
+}

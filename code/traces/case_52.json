@@ -1,0 +1,717 @@
+{
+  "case_id": "case_52",
+  "request": {
+    "campaign_id": "campaign_16",
+    "as_of": "2026-05-22",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_eligible_in_store_purchase",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "fallback_invalid_response",
+    "planner_failure": {
+      "type": "ValidationError",
+      "schema_path": "properties/test_ideas/items/properties/varied/type",
+      "validator": "type"
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_191",
+      "scope_192",
+      "scope_193"
+    ],
+    "ads": [
+      "ad_167",
+      "ad_188",
+      "ad_71",
+      "ad_72",
+      "ad_73",
+      "ad_74"
+    ],
+    "deliveries": [
+      "delivery_621",
+      "delivery_622",
+      "delivery_623",
+      "delivery_624"
+    ],
+    "outcomes": [
+      "outcome-report_1297",
+      "outcome-report_1298",
+      "outcome-report_1299",
+      "outcome-report_1300",
+      "outcome-report_1301",
+      "outcome-report_1302",
+      "outcome-report_1303",
+      "outcome-report_1304"
+    ],
+    "secondary": [
+      "secondary-report_714",
+      "secondary-report_715",
+      "secondary-report_716",
+      "secondary-report_717"
+    ],
+    "comparisons": [
+      "ab-test_52",
+      "ab-test_52",
+      "ab-test_52"
+    ],
+    "video_segments": [],
+    "ad_limits": [
+      "ad-limit_704",
+      "ad-limit_703"
+    ]
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_191",
+        "case_id": "case_52",
+        "country": "IN",
+        "region": "Nashik",
+        "audience": "Shoppers living near a participating Amul parlour",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-IN",
+        "age_band": "18-24",
+        "eligible": true,
+        "max_spend_usd": 150.0
+      },
+      {
+        "scope_id": "scope_192",
+        "case_id": "case_52",
+        "country": "IN",
+        "region": "Parbhani",
+        "audience": "Shoppers living near a participating Amul parlour",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-IN",
+        "age_band": "18-24",
+        "eligible": false,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_193",
+        "case_id": "case_52",
+        "country": "IN",
+        "region": "Nashik",
+        "audience": "Open prospecting outside the assigned eligibility cohort",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-IN",
+        "age_band": "18-24",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_167",
+        "campaign_id": "campaign_16",
+        "ad_copy": "Visit the Panchvati parlour in Nashik for this campaign.\nIn Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+        "cta": "Learn more",
+        "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "ad_source": "campaign",
+        "brand": "Amul"
+      },
+      {
+        "ad_id": "ad_188",
+        "campaign_id": "campaign_16",
+        "ad_copy": "पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.",
+        "cta": "Learn more",
+        "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "ad_source": "campaign",
+        "brand": "Amul"
+      },
+      {
+        "ad_id": "ad_71",
+        "campaign_id": "campaign_16",
+        "ad_copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+        "cta": "Learn more",
+        "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "ad_source": "campaign",
+        "brand": "Amul"
+      },
+      {
+        "ad_id": "ad_72",
+        "campaign_id": "campaign_16",
+        "ad_copy": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.",
+        "cta": "Learn more",
+        "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+        "ad_source": "campaign",
+        "brand": "Amul"
+      },
+      {
+        "ad_id": "ad_73",
+        "campaign_id": "campaign_16",
+        "ad_copy": "Milky Goodness. Creamy Treats. Have it all at Amul Parlour near you. Visit us to add a wide range of Amul Products to your cart.",
+        "cta": "Learn more",
+        "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+        "ad_source": "campaign",
+        "brand": "Amul"
+      },
+      {
+        "ad_id": "ad_74",
+        "campaign_id": "campaign_16",
+        "ad_copy": "A feast for all ice cream lovers at Panchvati, Nashik Scoop up your joys. Amul Scooping Parlour makes it's way to your next door.",
+        "cta": "Learn more",
+        "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "ad_source": "campaign",
+        "brand": "Amul"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_621",
+        "scope_id": "scope_191",
+        "delivery_date": "2026-03-19",
+        "impressions": 60183,
+        "clicks": 1992,
+        "interactions": 2811,
+        "video_starts": null,
+        "spend_usd": 352.23,
+        "ad_id": "ad_71",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_16",
+        "request_campaign_id": "campaign_16"
+      },
+      {
+        "delivery_id": "delivery_622",
+        "scope_id": "scope_191",
+        "delivery_date": "2026-03-19",
+        "impressions": 36109,
+        "clicks": 1428,
+        "interactions": 1706,
+        "video_starts": null,
+        "spend_usd": 211.32,
+        "ad_id": "ad_167",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_16",
+        "request_campaign_id": "campaign_16"
+      },
+      {
+        "delivery_id": "delivery_623",
+        "scope_id": "scope_193",
+        "delivery_date": "2026-03-19",
+        "impressions": 24074,
+        "clicks": 1178,
+        "interactions": 1424,
+        "video_starts": null,
+        "spend_usd": 140.91,
+        "ad_id": "ad_167",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_16",
+        "request_campaign_id": "campaign_16"
+      },
+      {
+        "delivery_id": "delivery_624",
+        "scope_id": "scope_192",
+        "delivery_date": "2026-03-19",
+        "impressions": 51550,
+        "clicks": 2376,
+        "interactions": 3026,
+        "video_starts": null,
+        "spend_usd": 299.37,
+        "ad_id": "ad_72",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_16",
+        "request_campaign_id": "campaign_16"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1297",
+        "delivery_id": "delivery_621",
+        "event": "parlour_directions_tap",
+        "stage": "funnel",
+        "count": 606,
+        "reported_on": "2026-03-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1298",
+        "delivery_id": "delivery_621",
+        "event": "verified_eligible_in_store_purchase",
+        "stage": "outcome",
+        "count": 48,
+        "reported_on": "2026-03-22",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1299",
+        "delivery_id": "delivery_622",
+        "event": "parlour_directions_tap",
+        "stage": "funnel",
+        "count": 495,
+        "reported_on": "2026-03-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1300",
+        "delivery_id": "delivery_622",
+        "event": "verified_eligible_in_store_purchase",
+        "stage": "outcome",
+        "count": 24,
+        "reported_on": "2026-03-22",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1301",
+        "delivery_id": "delivery_623",
+        "event": "parlour_directions_tap",
+        "stage": "funnel",
+        "count": 330,
+        "reported_on": "2026-03-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1302",
+        "delivery_id": "delivery_623",
+        "event": "verified_eligible_in_store_purchase",
+        "stage": "outcome",
+        "count": 57,
+        "reported_on": "2026-03-22",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1303",
+        "delivery_id": "delivery_624",
+        "event": "parlour_directions_tap",
+        "stage": "funnel",
+        "count": 928,
+        "reported_on": "2026-03-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1304",
+        "delivery_id": "delivery_624",
+        "event": "verified_eligible_in_store_purchase",
+        "stage": "outcome",
+        "count": 96,
+        "reported_on": "2026-03-22",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_714",
+        "delivery_id": "delivery_621",
+        "metric": "invalid_campaign_code_rate",
+        "numerator": 30,
+        "denominator": 327,
+        "window_days": 3,
+        "reported_on": "2026-03-29",
+        "settles_on": null,
+        "review_window_ends_on": "2026-03-22"
+      },
+      {
+        "report_id": "secondary-report_715",
+        "delivery_id": "delivery_622",
+        "metric": "invalid_campaign_code_rate",
+        "numerator": 15,
+        "denominator": 180,
+        "window_days": 3,
+        "reported_on": "2026-03-29",
+        "settles_on": null,
+        "review_window_ends_on": "2026-03-22"
+      },
+      {
+        "report_id": "secondary-report_716",
+        "delivery_id": "delivery_623",
+        "metric": "invalid_campaign_code_rate",
+        "numerator": 12,
+        "denominator": 141,
+        "window_days": 3,
+        "reported_on": "2026-03-29",
+        "settles_on": null,
+        "review_window_ends_on": "2026-03-22"
+      },
+      {
+        "report_id": "secondary-report_717",
+        "delivery_id": "delivery_624",
+        "metric": "invalid_campaign_code_rate",
+        "numerator": 33,
+        "denominator": 372,
+        "window_days": 3,
+        "reported_on": "2026-03-29",
+        "settles_on": null,
+        "review_window_ends_on": "2026-03-22"
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_52",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_621",
+        "assignment_method": "Main control delivery. The supplemental store-code batch was invited from the open countertop QR list and contains repeat shoppers from the assigned panel. Receipt counts reconcile within each delivery only. No cross-list receipt or shopper key has been signed off.",
+        "changed_element": "The incumbent retains the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.",
+        "reported_on": "2026-05-22"
+      },
+      {
+        "comparison_id": "ab-test_52",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_622",
+        "assignment_method": "First treatment delivery. The supplemental store-code batch was invited from the open countertop QR list and contains repeat shoppers from the assigned panel. Receipt counts reconcile within each delivery only. No cross-list receipt or shopper key has been signed off.",
+        "changed_element": "The caption adds “Visit the Panchvati parlour in Nashik for this campaign.” before the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.",
+        "reported_on": "2026-05-22"
+      },
+      {
+        "comparison_id": "ab-test_52",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_623",
+        "assignment_method": "Refill delivery under the treatment label. Scope recorded separately from the main panel. The supplemental store-code batch was invited from the open countertop QR list and contains repeat shoppers from the assigned panel. Receipt counts reconcile within each delivery only. No cross-list receipt or shopper key has been signed off.",
+        "changed_element": "The caption adds “Visit the Panchvati parlour in Nashik for this campaign.” before the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.",
+        "reported_on": "2026-05-22"
+      }
+    ],
+    "video_segments": [],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_704",
+        "scope_id": "scope_191",
+        "ad_id": "ad_167",
+        "max_spend_usd": 150.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-05-21",
+        "reported_on": "2026-05-21",
+        "reason": "For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image."
+      },
+      {
+        "limit_id": "ad-limit_703",
+        "scope_id": "scope_191",
+        "ad_id": "ad_71",
+        "max_spend_usd": 150.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-05-21",
+        "reported_on": "2026-05-21",
+        "reason": "For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image."
+      }
+    ]
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_191"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.34,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 9.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_167",
+      "scope": {
+        "scope_id": "scope_191"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.8,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_167",
+      "scope": {
+        "scope_id": "scope_193"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.47,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.51,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_192"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.12,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.87,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_52",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_167",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_167",
+        "scope": {
+          "scope_id": "scope_193"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_192"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+        "reason": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_52",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The caption adds “Visit the Panchvati parlour in Nashik for this campaign.” before the original first sentence.",
+          "The incumbent retains the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates."
+        ],
+        "finding": "[{\"comparison_id\":\"ab-test_52\",\"arm_id\":\"arm_01\",\"delivery_ids\":[\"delivery_621\"],\"pooling_supported\":true,\"spend_usd\":352.23,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.338125000000001,\"unit\":\"USD\",\"status\":\"confirmed\",\"spend_usd\":352.23,\"qualifying_outcomes\":48},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":9.174311926605505,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"numerator\":30,\"denominator\":327,\"meets_limit\":true}},{\"comparison_id\":\"ab-test_52\",\"arm_id\":\"arm_02\",\"delivery_ids\":[\"delivery_622\",\"delivery_623\"],\"pooling_supported\":true,\"spend_usd\":352.23,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.348518518518519,\"unit\":\"USD\",\"status\":\"confirmed\",\"spend_usd\":352.23,\"qualifying_outcomes\":81},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.411214953271028,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"numerator\":27,\"denominator\":321,\"meets_limit\":true}}]"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_52",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_191",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_192",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_193",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_621",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_622",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_623",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_624",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_1298",
+        "detail": "verified_eligible_in_store_purchase outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1300",
+        "detail": "verified_eligible_in_store_purchase outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1302",
+        "detail": "verified_eligible_in_store_purchase outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1304",
+        "detail": "verified_eligible_in_store_purchase outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_714",
+        "detail": "invalid_campaign_code_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_715",
+        "detail": "invalid_campaign_code_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_716",
+        "detail": "invalid_campaign_code_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_717",
+        "detail": "invalid_campaign_code_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad-limit_704",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_703",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ab-test_52",
+        "detail": "Completed comparison design and arm assignment."
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "Amul: Objective cost_per_outcome uses qualifying event verified_eligible_in_store_purchase; unverified placements remain unfunded. Unallocated USD 0.00 remains after rollout."
+  }
+}

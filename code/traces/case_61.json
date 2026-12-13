@@ -1,0 +1,509 @@
+{
+  "case_id": "case_61",
+  "request": {
+    "campaign_id": "campaign_14",
+    "as_of": "2026-09-17",
+    "objective": "cost_per_outcome",
+    "success_event": "eligible_attributed_first_app_open",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "fallback_invalid_response",
+    "planner_failure": {
+      "type": "ValidationError",
+      "schema_path": "properties/test_ideas/items/properties/arms/items/type",
+      "validator": "type"
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_1087",
+      "scope_1088"
+    ],
+    "ads": [
+      "ad_164",
+      "ad_165",
+      "ad_63",
+      "ad_64",
+      "ad_65",
+      "ad_66"
+    ],
+    "deliveries": [
+      "delivery_1970",
+      "delivery_1968",
+      "delivery_1969"
+    ],
+    "outcomes": [
+      "outcome-report_4135",
+      "outcome-report_4136",
+      "outcome-report_4137",
+      "outcome-report_4138",
+      "outcome-report_4139",
+      "outcome-report_4140"
+    ],
+    "secondary": [
+      "secondary-report_2035",
+      "secondary-report_2036",
+      "secondary-report_2037"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_1087",
+        "case_id": "case_61",
+        "country": "US",
+        "region": "designated area A",
+        "audience": "Eligible first-time app users following football",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 140.0
+      },
+      {
+        "scope_id": "scope_1088",
+        "case_id": "case_61",
+        "country": "US",
+        "region": "designated area B",
+        "audience": "Eligible first-time app users following football",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_164",
+        "campaign_id": "campaign_14",
+        "ad_copy": "Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+        "cta": "Install Now",
+        "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "ad_source": "campaign",
+        "brand": "DraftKings"
+      },
+      {
+        "ad_id": "ad_165",
+        "campaign_id": "campaign_14",
+        "ad_copy": "Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+        "cta": "Learn More",
+        "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "ad_source": "campaign",
+        "brand": "DraftKings"
+      },
+      {
+        "ad_id": "ad_63",
+        "campaign_id": "campaign_14",
+        "ad_copy": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+        "cta": "Install Now",
+        "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "ad_source": "campaign",
+        "brand": "DraftKings"
+      },
+      {
+        "ad_id": "ad_64",
+        "campaign_id": "campaign_14",
+        "ad_copy": "New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.",
+        "cta": "Install Now",
+        "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+        "ad_source": "campaign",
+        "brand": "DraftKings"
+      },
+      {
+        "ad_id": "ad_65",
+        "campaign_id": "campaign_14",
+        "ad_copy": "Get in on the action and take your shot to win BIG all season long!🏈 Play DraftKings DFS today!",
+        "cta": "Install Now",
+        "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+        "ad_source": "campaign",
+        "brand": "DraftKings"
+      },
+      {
+        "ad_id": "ad_66",
+        "campaign_id": "campaign_14",
+        "ad_copy": "Introducing the new way to play - Battle Royale!🏈 Snake Drafts. BIG Same-Day Prizes!",
+        "cta": "Install Now",
+        "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "ad_source": "campaign",
+        "brand": "DraftKings"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1970",
+        "scope_id": "scope_1088",
+        "delivery_date": "2026-07-18",
+        "impressions": 52042,
+        "clicks": 2361,
+        "interactions": 2882,
+        "video_starts": null,
+        "spend_usd": 773.58,
+        "ad_id": "ad_164",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_14",
+        "request_campaign_id": "campaign_14"
+      },
+      {
+        "delivery_id": "delivery_1968",
+        "scope_id": "scope_1087",
+        "delivery_date": "2026-08-01",
+        "impressions": 42890,
+        "clicks": 1299,
+        "interactions": 1870,
+        "video_starts": null,
+        "spend_usd": 635.16,
+        "ad_id": "ad_63",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_14",
+        "request_campaign_id": "campaign_14"
+      },
+      {
+        "delivery_id": "delivery_1969",
+        "scope_id": "scope_1087",
+        "delivery_date": "2026-08-01",
+        "impressions": 37632,
+        "clicks": 1017,
+        "interactions": 1372,
+        "video_starts": null,
+        "spend_usd": 635.16,
+        "ad_id": "ad_64",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_14",
+        "request_campaign_id": "campaign_14"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4135",
+        "delivery_id": "delivery_1968",
+        "event": "eligible_app_install",
+        "stage": "funnel",
+        "count": 360,
+        "reported_on": "2026-08-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4136",
+        "delivery_id": "delivery_1968",
+        "event": "eligible_attributed_first_app_open",
+        "stage": "outcome",
+        "count": 78,
+        "reported_on": "2026-08-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4137",
+        "delivery_id": "delivery_1969",
+        "event": "eligible_app_install",
+        "stage": "funnel",
+        "count": 264,
+        "reported_on": "2026-08-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4138",
+        "delivery_id": "delivery_1969",
+        "event": "eligible_attributed_first_app_open",
+        "stage": "outcome",
+        "count": 78,
+        "reported_on": "2026-08-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4139",
+        "delivery_id": "delivery_1970",
+        "event": "eligible_app_install",
+        "stage": "funnel",
+        "count": 804,
+        "reported_on": "2026-07-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4140",
+        "delivery_id": "delivery_1970",
+        "event": "eligible_attributed_first_app_open",
+        "stage": "outcome",
+        "count": 114,
+        "reported_on": "2026-07-21",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_2035",
+        "delivery_id": "delivery_1968",
+        "metric": "install_eligibility_rejection_rate",
+        "numerator": 6,
+        "denominator": 360,
+        "window_days": 3,
+        "reported_on": "2026-08-05",
+        "settles_on": null,
+        "review_window_ends_on": "2026-08-04"
+      },
+      {
+        "report_id": "secondary-report_2036",
+        "delivery_id": "delivery_1969",
+        "metric": "install_eligibility_rejection_rate",
+        "numerator": 6,
+        "denominator": 264,
+        "window_days": 3,
+        "reported_on": "2026-08-08",
+        "settles_on": null,
+        "review_window_ends_on": "2026-08-04"
+      },
+      {
+        "report_id": "secondary-report_2037",
+        "delivery_id": "delivery_1970",
+        "metric": "install_eligibility_rejection_rate",
+        "numerator": 18,
+        "denominator": 804,
+        "window_days": 3,
+        "reported_on": "2026-07-21",
+        "settles_on": null,
+        "review_window_ends_on": "2026-07-21"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_164",
+      "scope": {
+        "scope_id": "scope_1088"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.79,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.24,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_1087"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.14,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 1.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_1087"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.14,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.27,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_61",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1087"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_164",
+        "scope": {
+          "scope_id": "scope_1088"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.24,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1087"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 1.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1087"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+        "reason": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format."
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_61",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_1087",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_1088",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_1970",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1968",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1969",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_4136",
+        "detail": "eligible_attributed_first_app_open outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4138",
+        "detail": "eligible_attributed_first_app_open outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4140",
+        "detail": "eligible_attributed_first_app_open outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_2035",
+        "detail": "install_eligibility_rejection_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2036",
+        "detail": "install_eligibility_rejection_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2037",
+        "detail": "install_eligibility_rejection_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad_63",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "DraftKings: Objective cost_per_outcome uses qualifying event eligible_attributed_first_app_open; unverified placements remain unfunded. Unallocated USD 0.00 remains after rollout."
+  }
+}

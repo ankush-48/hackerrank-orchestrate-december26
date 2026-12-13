@@ -1,0 +1,473 @@
+{
+  "case_id": "case_392",
+  "request": {
+    "campaign_id": "campaign_05",
+    "as_of": "2026-02-18",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_intended_guide_download",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "fallback_invalid_response",
+    "planner_failure": {
+      "type": "ValidationError",
+      "schema_path": "properties/test_ideas/items/properties/arms/items/type",
+      "validator": "type"
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_1421",
+      "scope_1422"
+    ],
+    "ads": [
+      "ad_149",
+      "ad_150",
+      "ad_210",
+      "ad_211",
+      "ad_24",
+      "ad_25",
+      "ad_26",
+      "ad_27"
+    ],
+    "deliveries": [
+      "delivery_2426",
+      "delivery_2427"
+    ],
+    "outcomes": [
+      "outcome-report_5087",
+      "outcome-report_5088",
+      "outcome-report_5089",
+      "outcome-report_5090"
+    ],
+    "secondary": [
+      "secondary-report_2437",
+      "secondary-report_2438"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": [
+      "ad-limit_566",
+      "ad-limit_565",
+      "ad-limit_567"
+    ]
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_1421",
+        "case_id": "case_392",
+        "country": "US",
+        "region": "United States",
+        "audience": "API owners who visited the governance guide page",
+        "platform": "LinkedIn",
+        "channel": "linkedin_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 115.0
+      },
+      {
+        "scope_id": "scope_1422",
+        "case_id": "case_392",
+        "country": "CA",
+        "region": "Canada",
+        "audience": "API owners who visited the governance guide page",
+        "platform": "LinkedIn",
+        "channel": "linkedin_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-CA",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 140.0
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_149",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Find out who owns each API before your next platform review.\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_150",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Find out who owns each API before your next platform review.\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+        "cta": "Learn More",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_210",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Download the assigned Postman guide to managing API sprawl.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_211",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Download the assigned Postman guide to managing API sprawl.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_24",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_25",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_26",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Short-term efficiency leads to long-term API debt. Learn how to avoid API sprawl, broken governance, and breaking changes that surprise everyone.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_27",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Platform engineering leaders! This playbook demonstrates how short-term efficiency creates long-term debt, resulting in multiple implementations to maintain, governance that developers avoid, and breaking changes",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2426",
+        "scope_id": "scope_1421",
+        "delivery_date": "2025-09-27",
+        "impressions": 44559,
+        "clicks": 1045,
+        "interactions": 1544,
+        "video_starts": null,
+        "spend_usd": 797.3,
+        "ad_id": "ad_24",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_05",
+        "request_campaign_id": "campaign_05"
+      },
+      {
+        "delivery_id": "delivery_2427",
+        "scope_id": "scope_1422",
+        "delivery_date": "2025-09-27",
+        "impressions": 55435,
+        "clicks": 1627,
+        "interactions": 1968,
+        "video_starts": null,
+        "spend_usd": 797.3,
+        "ad_id": "ad_25",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_05",
+        "request_campaign_id": "campaign_05"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_5087",
+        "delivery_id": "delivery_2426",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 348,
+        "reported_on": "2025-09-28",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5088",
+        "delivery_id": "delivery_2426",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 140,
+        "reported_on": "2025-09-30",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5089",
+        "delivery_id": "delivery_2427",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 528,
+        "reported_on": "2025-09-28",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5090",
+        "delivery_id": "delivery_2427",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 98,
+        "reported_on": "2025-09-30",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_2437",
+        "delivery_id": "delivery_2426",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 16,
+        "denominator": 348,
+        "window_days": 3,
+        "reported_on": "2025-10-02",
+        "settles_on": null,
+        "review_window_ends_on": "2025-09-30"
+      },
+      {
+        "report_id": "secondary-report_2438",
+        "delivery_id": "delivery_2427",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 30,
+        "denominator": 528,
+        "window_days": 3,
+        "reported_on": "2025-10-01",
+        "settles_on": null,
+        "review_window_ends_on": "2025-09-30"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_566",
+        "scope_id": "scope_1421",
+        "ad_id": "ad_24",
+        "max_spend_usd": 80.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-02-17",
+        "reported_on": "2026-02-17",
+        "reason": "Current signed spend clearance for this placement."
+      },
+      {
+        "limit_id": "ad-limit_565",
+        "scope_id": "scope_1421",
+        "ad_id": "ad_24",
+        "max_spend_usd": 92.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-02-11",
+        "reported_on": "2026-02-11",
+        "reason": "Earlier provisional allocation limit."
+      },
+      {
+        "limit_id": "ad-limit_567",
+        "scope_id": "scope_1422",
+        "ad_id": "ad_25",
+        "max_spend_usd": 60.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-02-17",
+        "reported_on": "2026-02-17",
+        "reason": "Current signed spend clearance for this placement."
+      }
+    ]
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_1421"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.69,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 4.6,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_1422"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.14,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.68,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_392",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_1421"
+        },
+        "allocation_usd": 80.0
+      }
+    ],
+    "unallocated_budget_usd": 60.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_1421"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 4.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_1422"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+        "reason": "Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance."
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_392",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_1421",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_1422",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_2426",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2427",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_5088",
+        "detail": "unique_confirmed_intended_guide_download outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_5090",
+        "detail": "unique_confirmed_intended_guide_download outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_2437",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2438",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad-limit_566",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_565",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_567",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad_24",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "Postman: Objective cost_per_outcome uses qualifying event unique_confirmed_intended_guide_download; unverified placements remain unfunded. Unallocated USD 60.00 remains after rollout. Move additional budget only if another eligible placement confirms a better primary result and passes the same secondary limit."
+  }
+}

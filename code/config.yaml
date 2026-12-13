@@ -1,0 +1,16 @@
+dataset_dir: ../dataset
+briefs_dir: ../dataset/campaign_briefs
+cache_dir: .cache
+sqlite_timeout_seconds: 10
+date_cutoff_inclusive: true
+models:
+  request_rules: gpt-5.4-mini
+  creative_inspection: gpt-5.4-mini
+pricing:
+  source_url: https://developers.openai.com/api/docs/models/gpt-5.4-mini
+  verified_on: 2026-12-13
+  per_1m_tokens_usd:
+    gpt-5.4-mini:
+      input: 0.75
+      cached_input: 0.075
+      output: 4.5

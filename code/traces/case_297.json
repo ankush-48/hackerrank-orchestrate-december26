@@ -1,0 +1,836 @@
+{
+  "case_id": "case_297",
+  "request": {
+    "campaign_id": "campaign_27",
+    "as_of": "2026-05-08",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_order_with_featured_creme_bar",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_831",
+      "scope_832",
+      "scope_833"
+    ],
+    "ads": [
+      "ad_127",
+      "ad_128",
+      "ad_129",
+      "ad_130",
+      "ad_183",
+      "ad_208",
+      "ad_209"
+    ],
+    "deliveries": [
+      "delivery_1592",
+      "delivery_1593",
+      "delivery_1594",
+      "delivery_1595",
+      "delivery_1596",
+      "delivery_1597"
+    ],
+    "outcomes": [
+      "outcome-report_3348",
+      "outcome-report_3349",
+      "outcome-report_3350",
+      "outcome-report_3351",
+      "outcome-report_3352",
+      "outcome-report_3353",
+      "outcome-report_3354",
+      "outcome-report_3355",
+      "outcome-report_3356",
+      "outcome-report_3357",
+      "outcome-report_3358",
+      "outcome-report_3359"
+    ],
+    "secondary": [
+      "secondary-report_1661",
+      "secondary-report_1662",
+      "secondary-report_1663",
+      "secondary-report_1664",
+      "secondary-report_1665",
+      "secondary-report_1666"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_831",
+        "case_id": "case_297",
+        "country": "US",
+        "region": "Northeast",
+        "audience": "Chocolate shoppers who used the Creme Bars store finder",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "25-34",
+        "eligible": true,
+        "max_spend_usd": 160.0
+      },
+      {
+        "scope_id": "scope_832",
+        "case_id": "case_297",
+        "country": "US",
+        "region": "Northeast",
+        "audience": "Chocolate shoppers who used the Creme Bars store finder",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "25-34",
+        "eligible": true,
+        "max_spend_usd": 0.0
+      },
+      {
+        "scope_id": "scope_833",
+        "case_id": "case_297",
+        "country": "US",
+        "region": "Midwest",
+        "audience": "Chocolate shoppers who used the Creme Bars store finder",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "25-34",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_127",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_128",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_129",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_130",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_183",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Look for the Affogato Creme Bar in your retailer’s current stock.\nPick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_208",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      },
+      {
+        "ad_id": "ad_209",
+        "campaign_id": "campaign_27",
+        "ad_copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "ad_source": "campaign",
+        "brand": "Hershey’s"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1592",
+        "scope_id": "scope_831",
+        "delivery_date": "2026-04-20",
+        "impressions": 97849,
+        "clicks": 6299,
+        "interactions": 7711,
+        "video_starts": 26516,
+        "spend_usd": 1494.22,
+        "ad_id": "ad_127",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_27",
+        "request_campaign_id": "campaign_27"
+      },
+      {
+        "delivery_id": "delivery_1593",
+        "scope_id": "scope_831",
+        "delivery_date": "2026-04-20",
+        "impressions": 122010,
+        "clicks": 4919,
+        "interactions": 6049,
+        "video_starts": 24780,
+        "spend_usd": 1494.22,
+        "ad_id": "ad_128",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_27",
+        "request_campaign_id": "campaign_27"
+      },
+      {
+        "delivery_id": "delivery_1594",
+        "scope_id": "scope_832",
+        "delivery_date": "2026-04-20",
+        "impressions": 101839,
+        "clicks": 3963,
+        "interactions": 4855,
+        "video_starts": 26642,
+        "spend_usd": 1494.22,
+        "ad_id": "ad_127",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_27",
+        "request_campaign_id": "campaign_27"
+      },
+      {
+        "delivery_id": "delivery_1595",
+        "scope_id": "scope_832",
+        "delivery_date": "2026-04-20",
+        "impressions": 107635,
+        "clicks": 5283,
+        "interactions": 6385,
+        "video_starts": 31528,
+        "spend_usd": 1494.22,
+        "ad_id": "ad_128",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_27",
+        "request_campaign_id": "campaign_27"
+      },
+      {
+        "delivery_id": "delivery_1596",
+        "scope_id": "scope_833",
+        "delivery_date": "2026-04-20",
+        "impressions": 291123,
+        "clicks": 8340,
+        "interactions": 9771,
+        "video_starts": 98644,
+        "spend_usd": 3984.82,
+        "ad_id": "ad_127",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_27",
+        "request_campaign_id": "campaign_27"
+      },
+      {
+        "delivery_id": "delivery_1597",
+        "scope_id": "scope_833",
+        "delivery_date": "2026-04-20",
+        "impressions": 179746,
+        "clicks": 4291,
+        "interactions": 5175,
+        "video_starts": 44226,
+        "spend_usd": 2822.68,
+        "ad_id": "ad_128",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_27",
+        "request_campaign_id": "campaign_27"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_3348",
+        "delivery_id": "delivery_1592",
+        "event": "featured_bar_order_placed",
+        "stage": "funnel",
+        "count": 1876,
+        "reported_on": "2026-04-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3349",
+        "delivery_id": "delivery_1592",
+        "event": "retained_order_with_featured_creme_bar",
+        "stage": "outcome",
+        "count": 238,
+        "reported_on": "2026-04-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3350",
+        "delivery_id": "delivery_1593",
+        "event": "featured_bar_order_placed",
+        "stage": "funnel",
+        "count": 1176,
+        "reported_on": "2026-04-23",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3351",
+        "delivery_id": "delivery_1593",
+        "event": "retained_order_with_featured_creme_bar",
+        "stage": "outcome",
+        "count": 126,
+        "reported_on": "2026-04-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3352",
+        "delivery_id": "delivery_1594",
+        "event": "featured_bar_order_placed",
+        "stage": "funnel",
+        "count": 1008,
+        "reported_on": "2026-04-22",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3353",
+        "delivery_id": "delivery_1594",
+        "event": "retained_order_with_featured_creme_bar",
+        "stage": "outcome",
+        "count": 112,
+        "reported_on": "2026-04-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3354",
+        "delivery_id": "delivery_1595",
+        "event": "featured_bar_order_placed",
+        "stage": "funnel",
+        "count": 1176,
+        "reported_on": "2026-04-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3355",
+        "delivery_id": "delivery_1595",
+        "event": "retained_order_with_featured_creme_bar",
+        "stage": "outcome",
+        "count": 294,
+        "reported_on": "2026-04-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3356",
+        "delivery_id": "delivery_1596",
+        "event": "featured_bar_order_placed",
+        "stage": "funnel",
+        "count": 1316,
+        "reported_on": "2026-04-23",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3357",
+        "delivery_id": "delivery_1596",
+        "event": "retained_order_with_featured_creme_bar",
+        "stage": "outcome",
+        "count": 280,
+        "reported_on": "2026-04-25",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3358",
+        "delivery_id": "delivery_1597",
+        "event": "featured_bar_order_placed",
+        "stage": "funnel",
+        "count": 518,
+        "reported_on": "2026-04-23",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3359",
+        "delivery_id": "delivery_1597",
+        "event": "retained_order_with_featured_creme_bar",
+        "stage": "outcome",
+        "count": 406,
+        "reported_on": "2026-04-25",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_1661",
+        "delivery_id": "delivery_1592",
+        "metric": "featured_bar_substitution_rate",
+        "numerator": 154,
+        "denominator": 1876,
+        "window_days": 3,
+        "reported_on": "2026-04-24",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-23"
+      },
+      {
+        "report_id": "secondary-report_1662",
+        "delivery_id": "delivery_1593",
+        "metric": "featured_bar_substitution_rate",
+        "numerator": 84,
+        "denominator": 1176,
+        "window_days": 3,
+        "reported_on": "2026-04-25",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-23"
+      },
+      {
+        "report_id": "secondary-report_1663",
+        "delivery_id": "delivery_1594",
+        "metric": "featured_bar_substitution_rate",
+        "numerator": 70,
+        "denominator": 1008,
+        "window_days": 3,
+        "reported_on": "2026-04-23",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-23"
+      },
+      {
+        "report_id": "secondary-report_1664",
+        "delivery_id": "delivery_1595",
+        "metric": "featured_bar_substitution_rate",
+        "numerator": 98,
+        "denominator": 1176,
+        "window_days": 3,
+        "reported_on": "2026-04-26",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-23"
+      },
+      {
+        "report_id": "secondary-report_1665",
+        "delivery_id": "delivery_1596",
+        "metric": "featured_bar_substitution_rate",
+        "numerator": 98,
+        "denominator": 1316,
+        "window_days": 3,
+        "reported_on": "2026-04-26",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-23"
+      },
+      {
+        "report_id": "secondary-report_1666",
+        "delivery_id": "delivery_1597",
+        "metric": "featured_bar_substitution_rate",
+        "numerator": 28,
+        "denominator": 518,
+        "window_days": 3,
+        "reported_on": "2026-04-24",
+        "settles_on": null,
+        "review_window_ends_on": "2026-04-23"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_831"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 8.21,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_128",
+      "scope": {
+        "scope_id": "scope_831"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.86,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_832"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 13.34,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 6.94,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_128",
+      "scope": {
+        "scope_id": "scope_832"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.08,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 8.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_833"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 14.23,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 7.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_128",
+      "scope": {
+        "scope_id": "scope_833"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.95,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 5.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_297",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_831"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_831"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.21,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_831"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_832"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_832"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_833"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_833"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 5.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_297",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_831",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_832",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_833",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_1592",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1593",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1594",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1595",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1596",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1597",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_3349",
+        "detail": "retained_order_with_featured_creme_bar outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3351",
+        "detail": "retained_order_with_featured_creme_bar outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3353",
+        "detail": "retained_order_with_featured_creme_bar outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3355",
+        "detail": "retained_order_with_featured_creme_bar outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3357",
+        "detail": "retained_order_with_featured_creme_bar outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3359",
+        "detail": "retained_order_with_featured_creme_bar outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_1661",
+        "detail": "featured_bar_substitution_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1662",
+        "detail": "featured_bar_substitution_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1663",
+        "detail": "featured_bar_substitution_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1664",
+        "detail": "featured_bar_substitution_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1665",
+        "detail": "featured_bar_substitution_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1666",
+        "detail": "featured_bar_substitution_rate numerator, denominator, and review window."
+      }
+    ],
+    "rationale": "Hershey’s: The best confirmed qualified delivery is ad_128 in scope_832 at $5.08 per retained order containing a featured Creme Bar. It also meets the secondary guardrail with a featured bar substitution rate of 8.33%, which is within the ≤10% limit. The relevant breakdown is ad variant × scope, because the same ad performs very differently across scopes: ad_128 is much better in scope_832 ($5.08) than in scope_831 ($11.86), while ad_127 is better in scope_831 ($6.28) than in scope_832 ($13.34). Based on the retained-order objective, next spend should go to ad_128 in scope_832. Unallocated USD 0.00 remains after rollout."
+  }
+}

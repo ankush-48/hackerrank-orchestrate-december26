@@ -1,0 +1,553 @@
+{
+  "case_id": "case_486",
+  "request": {
+    "campaign_id": "campaign_14",
+    "as_of": "2026-09-18",
+    "objective": "cost_per_outcome",
+    "success_event": "eligible_attributed_first_app_open",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_183",
+      "scope_184"
+    ],
+    "ads": [
+      "ad_164",
+      "ad_165",
+      "ad_63",
+      "ad_64",
+      "ad_65",
+      "ad_66"
+    ],
+    "deliveries": [
+      "delivery_608",
+      "delivery_609",
+      "delivery_610"
+    ],
+    "outcomes": [
+      "outcome-report_1271",
+      "outcome-report_1272",
+      "outcome-report_1273",
+      "outcome-report_1274",
+      "outcome-report_1275",
+      "outcome-report_1276"
+    ],
+    "secondary": [
+      "secondary-report_700",
+      "secondary-report_701",
+      "secondary-report_702"
+    ],
+    "comparisons": [
+      "ab-test_486",
+      "ab-test_486"
+    ],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_183",
+        "case_id": "case_486",
+        "country": "US",
+        "region": "designated area A",
+        "audience": "Eligible adults exploring their first fantasy football app",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 140.0
+      },
+      {
+        "scope_id": "scope_184",
+        "case_id": "case_486",
+        "country": "US",
+        "region": "designated area B",
+        "audience": "Eligible adults exploring their first fantasy football app",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_164",
+        "campaign_id": "campaign_14",
+        "ad_copy": "Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+        "cta": "Install Now",
+        "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "ad_source": "campaign",
+        "brand": "DraftKings"
+      },
+      {
+        "ad_id": "ad_165",
+        "campaign_id": "campaign_14",
+        "ad_copy": "Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+        "cta": "Learn More",
+        "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "ad_source": "campaign",
+        "brand": "DraftKings"
+      },
+      {
+        "ad_id": "ad_63",
+        "campaign_id": "campaign_14",
+        "ad_copy": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+        "cta": "Install Now",
+        "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "ad_source": "campaign",
+        "brand": "DraftKings"
+      },
+      {
+        "ad_id": "ad_64",
+        "campaign_id": "campaign_14",
+        "ad_copy": "New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.",
+        "cta": "Install Now",
+        "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+        "ad_source": "campaign",
+        "brand": "DraftKings"
+      },
+      {
+        "ad_id": "ad_65",
+        "campaign_id": "campaign_14",
+        "ad_copy": "Get in on the action and take your shot to win BIG all season long!🏈 Play DraftKings DFS today!",
+        "cta": "Install Now",
+        "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+        "ad_source": "campaign",
+        "brand": "DraftKings"
+      },
+      {
+        "ad_id": "ad_66",
+        "campaign_id": "campaign_14",
+        "ad_copy": "Introducing the new way to play - Battle Royale!🏈 Snake Drafts. BIG Same-Day Prizes!",
+        "cta": "Install Now",
+        "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "ad_source": "campaign",
+        "brand": "DraftKings"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_608",
+        "scope_id": "scope_183",
+        "delivery_date": "2026-09-04",
+        "impressions": 48215,
+        "clicks": 1782,
+        "interactions": 2300,
+        "video_starts": null,
+        "spend_usd": 614.18,
+        "ad_id": "ad_63",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_14",
+        "request_campaign_id": "campaign_14"
+      },
+      {
+        "delivery_id": "delivery_609",
+        "scope_id": "scope_183",
+        "delivery_date": "2026-09-04",
+        "impressions": 48215,
+        "clicks": 1918,
+        "interactions": 2416,
+        "video_starts": null,
+        "spend_usd": 614.18,
+        "ad_id": "ad_165",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_14",
+        "request_campaign_id": "campaign_14"
+      },
+      {
+        "delivery_id": "delivery_610",
+        "scope_id": "scope_184",
+        "delivery_date": "2026-09-04",
+        "impressions": 45109,
+        "clicks": 2386,
+        "interactions": 3203,
+        "video_starts": null,
+        "spend_usd": 522.06,
+        "ad_id": "ad_64",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_14",
+        "request_campaign_id": "campaign_14"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1271",
+        "delivery_id": "delivery_608",
+        "event": "eligible_app_install",
+        "stage": "funnel",
+        "count": 462,
+        "reported_on": "2026-09-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1272",
+        "delivery_id": "delivery_608",
+        "event": "eligible_attributed_first_app_open",
+        "stage": "outcome",
+        "count": 91,
+        "reported_on": "2026-09-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1273",
+        "delivery_id": "delivery_609",
+        "event": "eligible_app_install",
+        "stage": "funnel",
+        "count": 568,
+        "reported_on": "2026-09-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1274",
+        "delivery_id": "delivery_609",
+        "event": "eligible_attributed_first_app_open",
+        "stage": "outcome",
+        "count": 189,
+        "reported_on": "2026-09-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1275",
+        "delivery_id": "delivery_610",
+        "event": "eligible_app_install",
+        "stage": "funnel",
+        "count": 755,
+        "reported_on": "2026-09-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1276",
+        "delivery_id": "delivery_610",
+        "event": "eligible_attributed_first_app_open",
+        "stage": "outcome",
+        "count": 224,
+        "reported_on": "2026-09-07",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_700",
+        "delivery_id": "delivery_608",
+        "metric": "install_eligibility_rejection_rate",
+        "numerator": 15,
+        "denominator": 410,
+        "window_days": 3,
+        "reported_on": "2026-09-14",
+        "settles_on": null,
+        "review_window_ends_on": "2026-09-07"
+      },
+      {
+        "report_id": "secondary-report_701",
+        "delivery_id": "delivery_609",
+        "metric": "install_eligibility_rejection_rate",
+        "numerator": 24,
+        "denominator": 552,
+        "window_days": 3,
+        "reported_on": "2026-09-14",
+        "settles_on": null,
+        "review_window_ends_on": "2026-09-07"
+      },
+      {
+        "report_id": "secondary-report_702",
+        "delivery_id": "delivery_610",
+        "metric": "install_eligibility_rejection_rate",
+        "numerator": 21,
+        "denominator": 609,
+        "window_days": 3,
+        "reported_on": "2026-09-14",
+        "settles_on": null,
+        "review_window_ends_on": "2026-09-07"
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_486",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_608",
+        "assignment_method": "Arm A drew its control group at random from “Eligible adults exploring their first fantasy football app”. DraftKings ran this ad in designated area A on 2026-09-04.",
+        "changed_element": "This is the DraftKings control in designated area A. The caption opens with “Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the…” The button reads “Install Now”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Install Now” to “Learn More”.",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The DraftKings control ran on Facebook feed in designated area A on 2026-09-04.",
+        "reported_on": "2026-09-13"
+      },
+      {
+        "comparison_id": "ab-test_486",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_609",
+        "assignment_method": "Arm B received a randomized share of “Eligible adults exploring their first fantasy football app”. DraftKings ran this ad in designated area A on 2026-09-04.",
+        "changed_element": "This is the DraftKings treatment in designated area A. The caption opens with “Eligible adults can open the fantasy app to see the Battle Royale format.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA changed from “Install Now” to “Learn More”.",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The DraftKings treatment ran on Facebook feed in designated area A on 2026-09-04.",
+        "reported_on": "2026-09-13"
+      }
+    ],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_183"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 3.66,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_165",
+      "scope": {
+        "scope_id": "scope_183"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.25,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 4.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_184"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 3.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_486",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_165",
+        "scope": {
+          "scope_id": "scope_183"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_183"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 3.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_165",
+        "scope": {
+          "scope_id": "scope_183"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_184"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_165",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+        "reason": "Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_486",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the DraftKings control in designated area A. The caption opens with “Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the…” The button reads “Install Now”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Install Now” to “Learn More”.",
+          "This is the DraftKings treatment in designated area A. The caption opens with “Eligible adults can open the fantasy app to see the Battle Royale format.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA changed from “Install Now” to “Learn More”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The DraftKings control ran on Facebook feed in designated area A on 2026-09-04.",
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The DraftKings treatment ran on Facebook feed in designated area A on 2026-09-04."
+        ],
+        "finding": "[{\"comparison_id\":\"ab-test_486\",\"arm_id\":\"arm_01\",\"delivery_ids\":[\"delivery_608\"],\"pooling_supported\":true,\"spend_usd\":614.18,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.749230769230769,\"unit\":\"USD\",\"status\":\"confirmed\",\"spend_usd\":614.18,\"qualifying_outcomes\":91},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":3.658536585365854,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"numerator\":15,\"denominator\":410,\"meets_limit\":true}},{\"comparison_id\":\"ab-test_486\",\"arm_id\":\"arm_02\",\"delivery_ids\":[\"delivery_609\"],\"pooling_supported\":true,\"spend_usd\":614.18,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.2496296296296294,\"unit\":\"USD\",\"status\":\"confirmed\",\"spend_usd\":614.18,\"qualifying_outcomes\":189},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":4.3478260869565215,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"numerator\":24,\"denominator\":552,\"meets_limit\":true}}]"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_486",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_183",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_184",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_608",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_609",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_610",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_1272",
+        "detail": "eligible_attributed_first_app_open outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1274",
+        "detail": "eligible_attributed_first_app_open outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1276",
+        "detail": "eligible_attributed_first_app_open outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_700",
+        "detail": "install_eligibility_rejection_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_701",
+        "detail": "install_eligibility_rejection_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_702",
+        "detail": "install_eligibility_rejection_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ab-test_486",
+        "detail": "Completed comparison design and arm assignment."
+      },
+      {
+        "source_id": "ad_165",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "DraftKings: The completed comparison shows the treatment in scope_183 beat the control on the primary metric: 3.2496 USD per eligible first app open versus 6.7492 USD, while both arms also met the secondary guardrail because install eligibility rejection rate stayed below 5% (4.35% and 3.66%). Based on the supplied evidence, the claim we can make is limited to this comparison: the edited creative with the added opening line and changed CTA to “Learn More” performed better than the control creative in designated area A. The only eligible repeat candidate in the provided list that matches the winning scope is ad_165 in scope_183; ad_63 is the control and performed worse. A separate scope_184 result exists for ad_64, but it is not part of the completed comparison and should not be treated as evidence for repeating the same edit there. Unallocated USD 0.00 remains after rollout."
+  }
+}

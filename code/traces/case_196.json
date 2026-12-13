@@ -1,0 +1,563 @@
+{
+  "case_id": "case_196",
+  "request": {
+    "campaign_id": "campaign_18",
+    "as_of": "2026-07-04",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_eligible_first_grocery_order",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success_after_repair",
+    "planner_failure": {
+      "type": "ValidationError",
+      "schema_path": "properties/test_ideas/items/properties/arms/items/type",
+      "validator": "type"
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_198",
+      "scope_199"
+    ],
+    "ads": [
+      "ad_170",
+      "ad_220",
+      "ad_221",
+      "ad_81",
+      "ad_82",
+      "ad_83",
+      "ad_84"
+    ],
+    "deliveries": [
+      "delivery_631",
+      "delivery_632",
+      "delivery_633"
+    ],
+    "outcomes": [
+      "outcome-report_1317",
+      "outcome-report_1318",
+      "outcome-report_1319",
+      "outcome-report_1320",
+      "outcome-report_1321",
+      "outcome-report_1322"
+    ],
+    "secondary": [
+      "secondary-report_724",
+      "secondary-report_725",
+      "secondary-report_726"
+    ],
+    "comparisons": [
+      "ab-test_196",
+      "ab-test_196"
+    ],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_198",
+        "case_id": "case_196",
+        "country": "US",
+        "region": "Atlanta",
+        "audience": "New Amazon Grocery customers checking ZIP-code delivery",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "55+",
+        "eligible": true,
+        "max_spend_usd": 160.0
+      },
+      {
+        "scope_id": "scope_199",
+        "case_id": "case_196",
+        "country": "US",
+        "region": "Chicago",
+        "audience": "New Amazon Grocery customers checking ZIP-code delivery",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "55+",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_170",
+        "campaign_id": "campaign_18",
+        "ad_copy": "Check grocery delivery for your ZIP code before building a basket.\nPlanning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+        "ad_source": "campaign",
+        "brand": "Amazon"
+      },
+      {
+        "ad_id": "ad_220",
+        "campaign_id": "campaign_18",
+        "ad_copy": "Check delivery for your ZIP code before building your first Amazon Grocery basket.",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "ad_source": "campaign",
+        "brand": "Amazon"
+      },
+      {
+        "ad_id": "ad_221",
+        "campaign_id": "campaign_18",
+        "ad_copy": "Check delivery for your ZIP code before building your first Amazon Grocery basket.",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+        "ad_source": "campaign",
+        "brand": "Amazon"
+      },
+      {
+        "ad_id": "ad_81",
+        "campaign_id": "campaign_18",
+        "ad_copy": "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+        "ad_source": "campaign",
+        "brand": "Amazon"
+      },
+      {
+        "ad_id": "ad_82",
+        "campaign_id": "campaign_18",
+        "ad_copy": "Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "ad_source": "campaign",
+        "brand": "Amazon"
+      },
+      {
+        "ad_id": "ad_83",
+        "campaign_id": "campaign_18",
+        "ad_copy": "Spend less on the many, many, many mouths you feed on Amazon Grocery. 🥪🥪🥪 Spend Less. Amazon Grocery. Shop 1000+ items under $5",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+        "ad_source": "campaign",
+        "brand": "Amazon"
+      },
+      {
+        "ad_id": "ad_84",
+        "campaign_id": "campaign_18",
+        "ad_copy": "Fibermaxxing leading to walletmaxxing? Spend less on your latest health trends on Amazon Grocery. 🥬🍎🥕 Spend Less. Amazon Grocery. Shop 1000+ items under $5",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "ad_source": "campaign",
+        "brand": "Amazon"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_631",
+        "scope_id": "scope_198",
+        "delivery_date": "2026-06-19",
+        "impressions": 45088,
+        "clicks": 1713,
+        "interactions": 2216,
+        "video_starts": 4926,
+        "spend_usd": 673.5,
+        "ad_id": "ad_81",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_18",
+        "request_campaign_id": "campaign_18"
+      },
+      {
+        "delivery_id": "delivery_632",
+        "scope_id": "scope_198",
+        "delivery_date": "2026-06-19",
+        "impressions": 45088,
+        "clicks": 1769,
+        "interactions": 2337,
+        "video_starts": 6306,
+        "spend_usd": 673.5,
+        "ad_id": "ad_170",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_18",
+        "request_campaign_id": "campaign_18"
+      },
+      {
+        "delivery_id": "delivery_633",
+        "scope_id": "scope_199",
+        "delivery_date": "2026-06-19",
+        "impressions": 43495,
+        "clicks": 1961,
+        "interactions": 2441,
+        "video_starts": 7410,
+        "spend_usd": 572.52,
+        "ad_id": "ad_82",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_18",
+        "request_campaign_id": "campaign_18"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1317",
+        "delivery_id": "delivery_631",
+        "event": "first_grocery_cart_started",
+        "stage": "funnel",
+        "count": 947,
+        "reported_on": "2026-06-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1318",
+        "delivery_id": "delivery_631",
+        "event": "fulfilled_eligible_first_grocery_order",
+        "stage": "outcome",
+        "count": 78,
+        "reported_on": "2026-06-23",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1319",
+        "delivery_id": "delivery_632",
+        "event": "first_grocery_cart_started",
+        "stage": "funnel",
+        "count": 937,
+        "reported_on": "2026-06-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1320",
+        "delivery_id": "delivery_632",
+        "event": "fulfilled_eligible_first_grocery_order",
+        "stage": "outcome",
+        "count": 132,
+        "reported_on": "2026-06-23",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1321",
+        "delivery_id": "delivery_633",
+        "event": "first_grocery_cart_started",
+        "stage": "funnel",
+        "count": 1187,
+        "reported_on": "2026-06-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1322",
+        "delivery_id": "delivery_633",
+        "event": "fulfilled_eligible_first_grocery_order",
+        "stage": "outcome",
+        "count": 162,
+        "reported_on": "2026-06-23",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_724",
+        "delivery_id": "delivery_631",
+        "metric": "substitution_rate",
+        "numerator": 60,
+        "denominator": 678,
+        "window_days": 3,
+        "reported_on": "2026-06-29",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-22"
+      },
+      {
+        "report_id": "secondary-report_725",
+        "delivery_id": "delivery_632",
+        "metric": "substitution_rate",
+        "numerator": 48,
+        "denominator": 528,
+        "window_days": 3,
+        "reported_on": "2026-06-29",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-22"
+      },
+      {
+        "report_id": "secondary-report_726",
+        "delivery_id": "delivery_633",
+        "metric": "substitution_rate",
+        "numerator": 66,
+        "denominator": 720,
+        "window_days": 3,
+        "reported_on": "2026-06-29",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-22"
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_196",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_631",
+        "assignment_method": "Arm A drew its control group at random from “New Amazon Grocery customers checking ZIP-code delivery”. Amazon ran this ad in Atlanta on 2026-06-19.",
+        "changed_element": "This is the Amazon control in Atlanta. The caption opens with “Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP…” The button reads “Shop Now”. Arm B contains the change. Added an opening line to the existing ad copy.",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Amazon control ran on Instagram feed in Atlanta on 2026-06-19.",
+        "reported_on": "2026-06-28"
+      },
+      {
+        "comparison_id": "ab-test_196",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_632",
+        "assignment_method": "Arm B received a randomized share of “New Amazon Grocery customers checking ZIP-code delivery”. Amazon ran this ad in Atlanta on 2026-06-19.",
+        "changed_element": "This is the Amazon treatment in Atlanta. The caption opens with “Check grocery delivery for your ZIP code before building a basket.” The button reads “Shop Now”. Added an opening line to the existing ad copy.",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Amazon treatment ran on Instagram feed in Atlanta on 2026-06-19.",
+        "reported_on": "2026-06-28"
+      }
+    ],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_198"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.63,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 8.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_170",
+      "scope": {
+        "scope_id": "scope_198"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.1,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 9.09,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_82",
+      "scope": {
+        "scope_id": "scope_199"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.53,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 9.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_196",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_170",
+        "scope": {
+          "scope_id": "scope_198"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_198"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_170",
+        "scope": {
+          "scope_id": "scope_198"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_199"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_170",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Check grocery delivery for your ZIP code before building a basket.\nPlanning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+        "reason": "Check grocery delivery for your ZIP code before building a basket.\nPlanning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_196",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Amazon control in Atlanta. The caption opens with “Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP…” The button reads “Shop Now”. Arm B contains the change. Added an opening line to the existing ad copy.",
+          "This is the Amazon treatment in Atlanta. The caption opens with “Check grocery delivery for your ZIP code before building a basket.” The button reads “Shop Now”. Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Amazon control ran on Instagram feed in Atlanta on 2026-06-19.",
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Amazon treatment ran on Instagram feed in Atlanta on 2026-06-19."
+        ],
+        "finding": "[{\"comparison_id\":\"ab-test_196\",\"arm_id\":\"arm_01\",\"delivery_ids\":[\"delivery_631\"],\"pooling_supported\":true,\"spend_usd\":673.5,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.634615384615385,\"unit\":\"USD\",\"status\":\"confirmed\",\"spend_usd\":673.5,\"qualifying_outcomes\":78},\"secondary\":{\"name\":\"substitution_rate\",\"value\":8.849557522123893,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"numerator\":60,\"denominator\":678,\"meets_limit\":true}},{\"comparison_id\":\"ab-test_196\",\"arm_id\":\"arm_02\",\"delivery_ids\":[\"delivery_632\"],\"pooling_supported\":true,\"spend_usd\":673.5,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.1022727272727275,\"unit\":\"USD\",\"status\":\"confirmed\",\"spend_usd\":673.5,\"qualifying_outcomes\":132},\"secondary\":{\"name\":\"substitution_rate\",\"value\":9.090909090909092,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"numerator\":48,\"denominator\":528,\"meets_limit\":true}}]"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_196",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_198",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_199",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_631",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_632",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_633",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_1318",
+        "detail": "fulfilled_eligible_first_grocery_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1320",
+        "detail": "fulfilled_eligible_first_grocery_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1322",
+        "detail": "fulfilled_eligible_first_grocery_order outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_724",
+        "detail": "substitution_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_725",
+        "detail": "substitution_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_726",
+        "detail": "substitution_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ab-test_196",
+        "detail": "Completed comparison design and arm assignment."
+      },
+      {
+        "source_id": "ad_170",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "Amazon: The completed Atlanta comparison (ab-test_196) shows the treatment arm had the lower confirmed cost per fulfilled first grocery order ($5.10 vs $8.63), while both arms met the substitution-rate guardrail (9.09% and 8.85%, both <= 10%). The proposed creative edit for ad_170 is to keep the current creative pending a controlled change test; there is not enough evidence to apply it immediately before the next flight based on the supplied report. Since the question asks only to review existing evidence and there is no test deadline or follow-up request, no proposed test is included. Unallocated USD 0.00 remains after rollout."
+  }
+}

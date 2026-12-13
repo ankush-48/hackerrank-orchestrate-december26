@@ -1,0 +1,591 @@
+{
+  "case_id": "case_63",
+  "request": {
+    "campaign_id": "campaign_06",
+    "as_of": "2026-03-13",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "four_distinct_lines_active_and_ports_complete",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_345",
+      "scope_346"
+    ],
+    "ads": [
+      "ad_151",
+      "ad_152",
+      "ad_196",
+      "ad_197",
+      "ad_28",
+      "ad_29",
+      "ad_30",
+      "ad_31"
+    ],
+    "deliveries": [
+      "delivery_837",
+      "delivery_838",
+      "delivery_839"
+    ],
+    "outcomes": [
+      "outcome-report_1678",
+      "outcome-report_1679",
+      "outcome-report_1682",
+      "outcome-report_1680",
+      "outcome-report_1681",
+      "outcome-report_1683",
+      "outcome-report_1684"
+    ],
+    "secondary": [
+      "secondary-report_906",
+      "secondary-report_907",
+      "secondary-report_908"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": [
+      "ad-limit_707",
+      "ad-limit_708",
+      "ad-limit_709"
+    ]
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_345",
+        "case_id": "case_63",
+        "country": "US",
+        "region": "Dallas–Fort Worth",
+        "audience": "Shoppers checking whether all four phones can switch together",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "35-54",
+        "eligible": true,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_346",
+        "case_id": "case_63",
+        "country": "MX",
+        "region": "Monterrey",
+        "audience": "Shoppers checking whether all four phones can switch together",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "35-54",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_151",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_152",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_196",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_197",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_28",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_29",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_30",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      },
+      {
+        "ad_id": "ad_31",
+        "campaign_id": "campaign_06",
+        "ad_copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "ad_source": "campaign",
+        "brand": "AT&T"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_837",
+        "scope_id": "scope_345",
+        "delivery_date": "2026-02-13",
+        "impressions": 31024,
+        "clicks": 1242,
+        "interactions": 1449,
+        "video_starts": null,
+        "spend_usd": 414.16,
+        "ad_id": "ad_28",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_06",
+        "request_campaign_id": "campaign_06"
+      },
+      {
+        "delivery_id": "delivery_838",
+        "scope_id": "scope_345",
+        "delivery_date": "2026-02-13",
+        "impressions": 28937,
+        "clicks": 958,
+        "interactions": 1250,
+        "video_starts": 6496,
+        "spend_usd": 414.16,
+        "ad_id": "ad_29",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_06",
+        "request_campaign_id": "campaign_06"
+      },
+      {
+        "delivery_id": "delivery_839",
+        "scope_id": "scope_346",
+        "delivery_date": "2026-02-13",
+        "impressions": 34935,
+        "clicks": 827,
+        "interactions": 1026,
+        "video_starts": null,
+        "spend_usd": 414.16,
+        "ad_id": "ad_28",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_06",
+        "request_campaign_id": "campaign_06"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1678",
+        "delivery_id": "delivery_837",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 468,
+        "reported_on": "2026-02-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1679",
+        "delivery_id": "delivery_837",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 88,
+        "reported_on": "2026-02-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1682",
+        "delivery_id": "delivery_837",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 48,
+        "reported_on": "2026-02-23",
+        "settles_on": null,
+        "measurement_definition": "Signed review replacing the cumulative snapshot. Exclusions include duplicate line event, incomplete port, or fewer than four distinct active lines."
+      },
+      {
+        "report_id": "outcome-report_1680",
+        "delivery_id": "delivery_838",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 268,
+        "reported_on": "2026-02-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1681",
+        "delivery_id": "delivery_838",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 64,
+        "reported_on": "2026-02-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1683",
+        "delivery_id": "delivery_839",
+        "event": "household_switch_started",
+        "stage": "funnel",
+        "count": 372,
+        "reported_on": "2026-02-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1684",
+        "delivery_id": "delivery_839",
+        "event": "four_distinct_lines_active_and_ports_complete",
+        "stage": "outcome",
+        "count": 108,
+        "reported_on": "2026-02-21",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_906",
+        "delivery_id": "delivery_837",
+        "metric": "number_transfer_failure_rate",
+        "numerator": 36,
+        "denominator": 468,
+        "window_days": 3,
+        "reported_on": "2026-02-19",
+        "settles_on": null,
+        "review_window_ends_on": "2026-02-16"
+      },
+      {
+        "report_id": "secondary-report_907",
+        "delivery_id": "delivery_838",
+        "metric": "number_transfer_failure_rate",
+        "numerator": 20,
+        "denominator": 268,
+        "window_days": 3,
+        "reported_on": "2026-02-18",
+        "settles_on": null,
+        "review_window_ends_on": "2026-02-16"
+      },
+      {
+        "report_id": "secondary-report_908",
+        "delivery_id": "delivery_839",
+        "metric": "number_transfer_failure_rate",
+        "numerator": 27,
+        "denominator": 372,
+        "window_days": 3,
+        "reported_on": "2026-02-18",
+        "settles_on": null,
+        "review_window_ends_on": "2026-02-16"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_707",
+        "scope_id": "scope_345",
+        "ad_id": "ad_28",
+        "max_spend_usd": 131.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-03-12",
+        "reported_on": "2026-03-12",
+        "reason": "Signed indivisible booking for the next flight: $131 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+      },
+      {
+        "limit_id": "ad-limit_708",
+        "scope_id": "scope_345",
+        "ad_id": "ad_28",
+        "max_spend_usd": 137.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-03-10",
+        "reported_on": "2026-03-10",
+        "reason": "Earlier provisional booking quote. The signed quote supersedes it."
+      },
+      {
+        "limit_id": "ad-limit_709",
+        "scope_id": "scope_345",
+        "ad_id": "ad_29",
+        "max_spend_usd": 62.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-03-12",
+        "reported_on": "2026-03-12",
+        "reason": "Signed indivisible booking for the next flight: $62 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+      }
+    ]
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_345"
+      },
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 48,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_345"
+      },
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 64,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.46,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_346"
+      },
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 108,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.26,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_63",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_345"
+        },
+        "allocation_usd": 62.0
+      }
+    ],
+    "unallocated_budget_usd": 83.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_345"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 48,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_345"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 64,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_346"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 108,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_29",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+        "reason": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch."
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_63",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_345",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_346",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_837",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_838",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_839",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_1679",
+        "detail": "four_distinct_lines_active_and_ports_complete outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1682",
+        "detail": "four_distinct_lines_active_and_ports_complete outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1681",
+        "detail": "four_distinct_lines_active_and_ports_complete outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1684",
+        "detail": "four_distinct_lines_active_and_ports_complete outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_906",
+        "detail": "number_transfer_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_907",
+        "detail": "number_transfer_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_908",
+        "detail": "number_transfer_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad-limit_707",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_708",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_709",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad_29",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "AT&T: Both eligible Dallas–Fort Worth blocks meet the settled secondary transfer-failure ceiling (ad_29: 7.46% <= 10.0%; ad_28: 7.69% <= 10.0%). The question asks which produces more completed four-line households before the cutoff, using the signed block quotes and historical spend. However, the input does not provide the signed block quotes or the historical spend values needed to compute the projected household count by the stated formula, so a defensible comparison cannot be completed from the supplied evidence. No allocation should be made on incomplete support. Unallocated USD 83.00 remains after rollout. Move additional budget only if another eligible placement confirms a better primary result and passes the same secondary limit."
+  }
+}

@@ -1,0 +1,691 @@
+{
+  "case_id": "case_409",
+  "request": {
+    "campaign_id": "campaign_01",
+    "as_of": "2026-01-29",
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_kit_request",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "fallback_invalid_response",
+    "planner_failure": {
+      "type": "ValidationError",
+      "schema_path": "properties/test_ideas/items/properties/arms/items/type",
+      "validator": "type"
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_1281",
+      "scope_1282"
+    ],
+    "ads": [
+      "ad_01",
+      "ad_02",
+      "ad_03",
+      "ad_04",
+      "ad_05",
+      "ad_143",
+      "ad_144",
+      "ad_212",
+      "ad_213"
+    ],
+    "deliveries": [
+      "delivery_2240",
+      "delivery_2238",
+      "delivery_2239"
+    ],
+    "outcomes": [
+      "outcome-report_4702",
+      "outcome-report_4703",
+      "outcome-report_5260",
+      "outcome-report_4704",
+      "outcome-report_4705",
+      "outcome-report_5261",
+      "outcome-report_4706",
+      "outcome-report_4707"
+    ],
+    "secondary": [
+      "secondary-report_2266",
+      "secondary-report_2267",
+      "secondary-report_2268"
+    ],
+    "comparisons": [
+      "ab-test_409",
+      "ab-test_409"
+    ],
+    "video_segments": [],
+    "ad_limits": [
+      "ad-limit_898",
+      "ad-limit_895",
+      "ad-limit_897",
+      "ad-limit_893"
+    ]
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_1281",
+        "case_id": "case_409",
+        "country": "US",
+        "region": "New York City",
+        "audience": "Dresser owners checking whether their model qualifies",
+        "platform": "Google Ads",
+        "channel": "google_display",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "45-54",
+        "eligible": true,
+        "max_spend_usd": 120.0
+      },
+      {
+        "scope_id": "scope_1282",
+        "case_id": "case_409",
+        "country": "US",
+        "region": "Chicago",
+        "audience": "Dresser owners checking whether their model qualifies",
+        "platform": "Google Ads",
+        "channel": "google_display",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "45-54",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_01",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_02",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Get your free kit Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_03",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_04",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_05",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_143",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_144",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+        "cta": "See Details",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_212",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      },
+      {
+        "ad_id": "ad_213",
+        "campaign_id": "campaign_01",
+        "ad_copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "ad_source": "campaign",
+        "brand": "IKEA"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2240",
+        "scope_id": "scope_1282",
+        "delivery_date": "2025-12-19",
+        "impressions": 24762,
+        "clicks": 858,
+        "interactions": 1122,
+        "video_starts": null,
+        "spend_usd": 301.59,
+        "ad_id": "ad_02",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_01",
+        "request_campaign_id": "campaign_01"
+      },
+      {
+        "delivery_id": "delivery_2238",
+        "scope_id": "scope_1281",
+        "delivery_date": "2026-01-02",
+        "impressions": 61055,
+        "clicks": 1192,
+        "interactions": 1623,
+        "video_starts": null,
+        "spend_usd": 689.43,
+        "ad_id": "ad_213",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_01",
+        "request_campaign_id": "campaign_01"
+      },
+      {
+        "delivery_id": "delivery_2239",
+        "scope_id": "scope_1281",
+        "delivery_date": "2026-01-02",
+        "impressions": 57679,
+        "clicks": 1258,
+        "interactions": 1700,
+        "video_starts": null,
+        "spend_usd": 689.43,
+        "ad_id": "ad_212",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_01",
+        "request_campaign_id": "campaign_01"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4702",
+        "delivery_id": "delivery_2238",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 136,
+        "reported_on": "2026-01-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4703",
+        "delivery_id": "delivery_2238",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 51,
+        "reported_on": "2026-01-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5260",
+        "delivery_id": "delivery_2238",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 49,
+        "reported_on": "2026-01-29",
+        "settles_on": null,
+        "measurement_definition": "Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule."
+      },
+      {
+        "report_id": "outcome-report_4704",
+        "delivery_id": "delivery_2239",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 153,
+        "reported_on": "2026-01-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4705",
+        "delivery_id": "delivery_2239",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 51,
+        "reported_on": "2026-01-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5261",
+        "delivery_id": "delivery_2239",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 36,
+        "reported_on": "2026-01-29",
+        "settles_on": null,
+        "measurement_definition": "Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule."
+      },
+      {
+        "report_id": "outcome-report_4706",
+        "delivery_id": "delivery_2240",
+        "event": "kit_request_started",
+        "stage": "funnel",
+        "count": 297,
+        "reported_on": "2025-12-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4707",
+        "delivery_id": "delivery_2240",
+        "event": "confirmed_eligible_kit_request",
+        "stage": "outcome",
+        "count": 69,
+        "reported_on": "2025-12-22",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_2266",
+        "delivery_id": "delivery_2238",
+        "metric": "kit_eligibility_rejection_rate",
+        "numerator": 42,
+        "denominator": 476,
+        "window_days": 3,
+        "reported_on": "2026-01-05",
+        "settles_on": null,
+        "review_window_ends_on": "2026-01-05"
+      },
+      {
+        "report_id": "secondary-report_2267",
+        "delivery_id": "delivery_2239",
+        "metric": "kit_eligibility_rejection_rate",
+        "numerator": 35,
+        "denominator": 357,
+        "window_days": 3,
+        "reported_on": "2026-01-06",
+        "settles_on": null,
+        "review_window_ends_on": "2026-01-05"
+      },
+      {
+        "report_id": "secondary-report_2268",
+        "delivery_id": "delivery_2240",
+        "metric": "kit_eligibility_rejection_rate",
+        "numerator": 30,
+        "denominator": 297,
+        "window_days": 3,
+        "reported_on": "2025-12-24",
+        "settles_on": null,
+        "review_window_ends_on": "2025-12-22"
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_409",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_2238",
+        "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2238 and its ad ID.",
+        "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "reported_on": "2026-01-28"
+      },
+      {
+        "comparison_id": "ab-test_409",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_2239",
+        "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2239 and its ad ID.",
+        "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "reported_on": "2026-01-28"
+      }
+    ],
+    "video_segments": [],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_898",
+        "scope_id": "scope_1281",
+        "ad_id": "ad_212",
+        "max_spend_usd": 120.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-01-28",
+        "reported_on": "2026-01-28",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "limit_id": "ad-limit_895",
+        "scope_id": "scope_1281",
+        "ad_id": "ad_212",
+        "max_spend_usd": 120.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-01-26",
+        "reported_on": "2026-01-26",
+        "reason": "Preliminary slot spec superseded by the signed handoff. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot."
+      },
+      {
+        "limit_id": "ad-limit_897",
+        "scope_id": "scope_1281",
+        "ad_id": "ad_213",
+        "max_spend_usd": 120.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-01-28",
+        "reported_on": "2026-01-28",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "limit_id": "ad-limit_893",
+        "scope_id": "scope_1281",
+        "ad_id": "ad_213",
+        "max_spend_usd": 120.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-01-26",
+        "reported_on": "2026-01-26",
+        "reason": "Preliminary slot spec superseded by the signed handoff. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot."
+      }
+    ]
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_02",
+      "scope": {
+        "scope_id": "scope_1282"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.37,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 10.1,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_213",
+      "scope": {
+        "scope_id": "scope_1281"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 14.07,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 8.82,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_212",
+      "scope": {
+        "scope_id": "scope_1281"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 19.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.8,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_409",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1281"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_02",
+        "scope": {
+          "scope_id": "scope_1282"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.1,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1281"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_212",
+        "scope": {
+          "scope_id": "scope_1281"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 19.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_213",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+        "reason": "Check your dresser model before you request IKEA’s free wall-anchoring kit."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_409",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "[{\"comparison_id\":\"ab-test_409\",\"arm_id\":\"arm_01\",\"delivery_ids\":[\"delivery_2238\"],\"pooling_supported\":true,\"spend_usd\":689.43,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":14.069999999999999,\"unit\":\"USD\",\"status\":\"confirmed\",\"spend_usd\":689.43,\"qualifying_outcomes\":49},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":8.823529411764707,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"numerator\":42,\"denominator\":476,\"meets_limit\":true}},{\"comparison_id\":\"ab-test_409\",\"arm_id\":\"arm_02\",\"delivery_ids\":[\"delivery_2239\"],\"pooling_supported\":true,\"spend_usd\":689.43,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":19.15083333333333,\"unit\":\"USD\",\"status\":\"confirmed\",\"spend_usd\":689.43,\"qualifying_outcomes\":36},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.803921568627452,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"numerator\":35,\"denominator\":357,\"meets_limit\":true}}]"
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad variant ad_02",
+          "ad variant ad_02 with the requested change"
+        ],
+        "varied": [
+          "The requested test change"
+        ],
+        "held_fixed": [
+          "Audience",
+          "placement",
+          "offer",
+          "budget per arm"
+        ],
+        "decision_rule": "Adopt the variant only if cost_per_outcome improves and kit_eligibility_rejection_rate meets <= 12% after both arms are confirmed."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_409",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_1281",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_1282",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_2240",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2238",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2239",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_4703",
+        "detail": "confirmed_eligible_kit_request outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_5260",
+        "detail": "confirmed_eligible_kit_request outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4705",
+        "detail": "confirmed_eligible_kit_request outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_5261",
+        "detail": "confirmed_eligible_kit_request outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4707",
+        "detail": "confirmed_eligible_kit_request outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_2266",
+        "detail": "kit_eligibility_rejection_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2267",
+        "detail": "kit_eligibility_rejection_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2268",
+        "detail": "kit_eligibility_rejection_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad-limit_898",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_895",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_897",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_893",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ab-test_409",
+        "detail": "Completed comparison design and arm assignment."
+      },
+      {
+        "source_id": "ad_213",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "IKEA: Objective cost_per_outcome uses qualifying event confirmed_eligible_kit_request; unverified placements remain unfunded. Unallocated USD 0.00 remains after rollout."
+  }
+}

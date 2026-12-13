@@ -1,0 +1,529 @@
+{
+  "case_id": "case_595",
+  "request": {
+    "campaign_id": "campaign_16",
+    "as_of": "2026-05-21",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_eligible_in_store_purchase",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_1355",
+      "scope_1356",
+      "scope_1357"
+    ],
+    "ads": [
+      "ad_167",
+      "ad_188",
+      "ad_71",
+      "ad_72",
+      "ad_73",
+      "ad_74"
+    ],
+    "deliveries": [
+      "delivery_2341",
+      "delivery_2339",
+      "delivery_2340"
+    ],
+    "outcomes": [
+      "outcome-report_4911",
+      "outcome-report_4912",
+      "outcome-report_4913",
+      "outcome-report_4914",
+      "outcome-report_4915",
+      "outcome-report_4916"
+    ],
+    "secondary": [
+      "secondary-report_2353",
+      "secondary-report_2354",
+      "secondary-report_2355"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_1355",
+        "case_id": "case_595",
+        "country": "IN",
+        "region": "Nashik",
+        "audience": "Nearby shoppers looking at the parlour flavours",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-IN",
+        "age_band": "55+",
+        "eligible": true,
+        "max_spend_usd": 150.0
+      },
+      {
+        "scope_id": "scope_1356",
+        "case_id": "case_595",
+        "country": "IN",
+        "region": "Parbhani",
+        "audience": "Nearby shoppers looking at the parlour flavours",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-IN",
+        "age_band": "55+",
+        "eligible": true,
+        "max_spend_usd": 150.0
+      },
+      {
+        "scope_id": "scope_1357",
+        "case_id": "case_595",
+        "country": "IN",
+        "region": "Nashik",
+        "audience": "Nearby shoppers looking at the parlour flavours",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-IN",
+        "age_band": "55+",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_167",
+        "campaign_id": "campaign_16",
+        "ad_copy": "Visit the Panchvati parlour in Nashik for this campaign.\nIn Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+        "cta": "Learn more",
+        "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "ad_source": "campaign",
+        "brand": "Amul"
+      },
+      {
+        "ad_id": "ad_188",
+        "campaign_id": "campaign_16",
+        "ad_copy": "पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.",
+        "cta": "Learn more",
+        "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "ad_source": "campaign",
+        "brand": "Amul"
+      },
+      {
+        "ad_id": "ad_71",
+        "campaign_id": "campaign_16",
+        "ad_copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+        "cta": "Learn more",
+        "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "ad_source": "campaign",
+        "brand": "Amul"
+      },
+      {
+        "ad_id": "ad_72",
+        "campaign_id": "campaign_16",
+        "ad_copy": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.",
+        "cta": "Learn more",
+        "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+        "ad_source": "campaign",
+        "brand": "Amul"
+      },
+      {
+        "ad_id": "ad_73",
+        "campaign_id": "campaign_16",
+        "ad_copy": "Milky Goodness. Creamy Treats. Have it all at Amul Parlour near you. Visit us to add a wide range of Amul Products to your cart.",
+        "cta": "Learn more",
+        "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+        "ad_source": "campaign",
+        "brand": "Amul"
+      },
+      {
+        "ad_id": "ad_74",
+        "campaign_id": "campaign_16",
+        "ad_copy": "A feast for all ice cream lovers at Panchvati, Nashik Scoop up your joys. Amul Scooping Parlour makes it's way to your next door.",
+        "cta": "Learn more",
+        "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "ad_source": "campaign",
+        "brand": "Amul"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2341",
+        "scope_id": "scope_1357",
+        "delivery_date": "2026-03-01",
+        "impressions": 45219,
+        "clicks": 1165,
+        "interactions": 1962,
+        "video_starts": null,
+        "spend_usd": 288.9,
+        "ad_id": "ad_73",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_16",
+        "request_campaign_id": "campaign_16"
+      },
+      {
+        "delivery_id": "delivery_2339",
+        "scope_id": "scope_1355",
+        "delivery_date": "2026-03-15",
+        "impressions": 48086,
+        "clicks": 838,
+        "interactions": 1149,
+        "video_starts": null,
+        "spend_usd": 249.36,
+        "ad_id": "ad_71",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_16",
+        "request_campaign_id": "campaign_16"
+      },
+      {
+        "delivery_id": "delivery_2340",
+        "scope_id": "scope_1356",
+        "delivery_date": "2026-03-15",
+        "impressions": 44407,
+        "clicks": 559,
+        "interactions": 957,
+        "video_starts": null,
+        "spend_usd": 249.36,
+        "ad_id": "ad_72",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_16",
+        "request_campaign_id": "campaign_16"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4911",
+        "delivery_id": "delivery_2339",
+        "event": "parlour_directions_tap",
+        "stage": "funnel",
+        "count": 156,
+        "reported_on": "2026-03-16",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4912",
+        "delivery_id": "delivery_2339",
+        "event": "verified_eligible_in_store_purchase",
+        "stage": "outcome",
+        "count": 48,
+        "reported_on": "2026-03-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4913",
+        "delivery_id": "delivery_2340",
+        "event": "parlour_directions_tap",
+        "stage": "funnel",
+        "count": 150,
+        "reported_on": "2026-03-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4914",
+        "delivery_id": "delivery_2340",
+        "event": "verified_eligible_in_store_purchase",
+        "stage": "outcome",
+        "count": 48,
+        "reported_on": "2026-03-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4915",
+        "delivery_id": "delivery_2341",
+        "event": "parlour_directions_tap",
+        "stage": "funnel",
+        "count": 378,
+        "reported_on": "2026-03-03",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4916",
+        "delivery_id": "delivery_2341",
+        "event": "verified_eligible_in_store_purchase",
+        "stage": "outcome",
+        "count": 66,
+        "reported_on": "2026-03-04",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_2353",
+        "delivery_id": "delivery_2339",
+        "metric": "invalid_campaign_code_rate",
+        "numerator": 12,
+        "denominator": 156,
+        "window_days": 3,
+        "reported_on": "2026-03-20",
+        "settles_on": null,
+        "review_window_ends_on": "2026-03-18"
+      },
+      {
+        "report_id": "secondary-report_2354",
+        "delivery_id": "delivery_2340",
+        "metric": "invalid_campaign_code_rate",
+        "numerator": 12,
+        "denominator": 150,
+        "window_days": 3,
+        "reported_on": "2026-03-18",
+        "settles_on": null,
+        "review_window_ends_on": "2026-03-18"
+      },
+      {
+        "report_id": "secondary-report_2355",
+        "delivery_id": "delivery_2341",
+        "metric": "invalid_campaign_code_rate",
+        "numerator": 27,
+        "denominator": 378,
+        "window_days": 3,
+        "reported_on": "2026-03-04",
+        "settles_on": null,
+        "review_window_ends_on": "2026-03-04"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_73",
+      "scope": {
+        "scope_id": "scope_1357"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.38,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_1355"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.2,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_1356"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.2,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_595",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1355"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_73",
+        "scope": {
+          "scope_id": "scope_1357"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1355"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1356"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+        "reason": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter."
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_595",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_1355",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_1356",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_1357",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_2341",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2339",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_2340",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_4912",
+        "detail": "verified_eligible_in_store_purchase outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4914",
+        "detail": "verified_eligible_in_store_purchase outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4916",
+        "detail": "verified_eligible_in_store_purchase outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_2353",
+        "detail": "invalid_campaign_code_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2354",
+        "detail": "invalid_campaign_code_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2355",
+        "detail": "invalid_campaign_code_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "Amul: The eligible ad to fund is ad_71 in scope_1355 because it is an approved candidate and has confirmed cost per verified in-store purchase at $5.20, which is within the available evidence. The placement review requirement specifically says the shipped creative must use Panchvati, Nashik parlour wording and storefront creative, so the visible text should keep the location phrasing first and retain the storefront-oriented Amul parlour creative. The supplied evidence for ad_71 shows: “In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.” That wording already leads with the correct parlour/location reference, which aligns with the placement approval condition. No completed comparison evidence is provided, so I cannot claim that showing the correct parlour name first has already reduced location errors; it remains a reasonable proposed test only if a follow-up experiment is requested. Unallocated USD 0.00 remains after rollout."
+  }
+}

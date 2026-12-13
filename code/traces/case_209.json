@@ -1,0 +1,533 @@
+{
+  "case_id": "case_209",
+  "request": {
+    "campaign_id": "campaign_12",
+    "as_of": "2026-01-15",
+    "objective": "cost_per_outcome",
+    "success_event": "attended_qualified_token_spend_demo",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_425",
+      "scope_426"
+    ],
+    "ads": [
+      "ad_160",
+      "ad_161",
+      "ad_54",
+      "ad_55",
+      "ad_56",
+      "ad_57"
+    ],
+    "deliveries": [
+      "delivery_961",
+      "delivery_962",
+      "delivery_963"
+    ],
+    "outcomes": [
+      "outcome-report_1965",
+      "outcome-report_1966",
+      "outcome-report_1967",
+      "outcome-report_1968",
+      "outcome-report_1970",
+      "outcome-report_1971"
+    ],
+    "secondary": [
+      "secondary-report_1030",
+      "secondary-report_2507",
+      "secondary-report_2506",
+      "secondary-report_1031",
+      "secondary-report_2508",
+      "secondary-report_1032"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_425",
+        "case_id": "case_209",
+        "country": "US",
+        "region": "Northeast",
+        "audience": "Controllers looking for a way to assign AI spend by team",
+        "platform": "LinkedIn",
+        "channel": "linkedin_feed",
+        "device": "desktop",
+        "os": "Windows",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 130.0
+      },
+      {
+        "scope_id": "scope_426",
+        "case_id": "case_209",
+        "country": "SG",
+        "region": "Singapore",
+        "audience": "Controllers looking for a way to assign AI spend by team",
+        "platform": "LinkedIn",
+        "channel": "linkedin_feed",
+        "device": "desktop",
+        "os": "Windows",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_160",
+        "campaign_id": "campaign_12",
+        "ad_copy": "See which team owns a charge before your next AI-spend review.\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+        "cta": "Learn More",
+        "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "ad_source": "campaign",
+        "brand": "Ramp"
+      },
+      {
+        "ad_id": "ad_161",
+        "campaign_id": "campaign_12",
+        "ad_copy": "See which team owns a charge before your next AI-spend review.\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+        "cta": "See Details",
+        "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "ad_source": "campaign",
+        "brand": "Ramp"
+      },
+      {
+        "ad_id": "ad_54",
+        "campaign_id": "campaign_12",
+        "ad_copy": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+        "cta": "Learn More",
+        "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "ad_source": "campaign",
+        "brand": "Ramp"
+      },
+      {
+        "ad_id": "ad_55",
+        "campaign_id": "campaign_12",
+        "ad_copy": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.",
+        "cta": "Request a demo",
+        "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+        "ad_source": "campaign",
+        "brand": "Ramp"
+      },
+      {
+        "ad_id": "ad_56",
+        "campaign_id": "campaign_12",
+        "ad_copy": "Bring clearer ownership to connected AI spend. Ramp Token Spend Management helps teams investigate cost by team, project or key where available.",
+        "cta": "Learn More",
+        "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "ad_source": "campaign",
+        "brand": "Ramp"
+      },
+      {
+        "ad_id": "ad_57",
+        "campaign_id": "campaign_12",
+        "ad_copy": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.",
+        "cta": "Learn More",
+        "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+        "ad_source": "campaign",
+        "brand": "Ramp"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_961",
+        "scope_id": "scope_425",
+        "delivery_date": "2026-01-03",
+        "impressions": 28448,
+        "clicks": 829,
+        "interactions": 1021,
+        "video_starts": null,
+        "spend_usd": 425.46,
+        "ad_id": "ad_54",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_12",
+        "request_campaign_id": "campaign_12"
+      },
+      {
+        "delivery_id": "delivery_962",
+        "scope_id": "scope_425",
+        "delivery_date": "2026-01-03",
+        "impressions": 30080,
+        "clicks": 1040,
+        "interactions": 1496,
+        "video_starts": null,
+        "spend_usd": 425.46,
+        "ad_id": "ad_55",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_12",
+        "request_campaign_id": "campaign_12"
+      },
+      {
+        "delivery_id": "delivery_963",
+        "scope_id": "scope_426",
+        "delivery_date": "2026-01-03",
+        "impressions": 27209,
+        "clicks": 738,
+        "interactions": 890,
+        "video_starts": null,
+        "spend_usd": 425.46,
+        "ad_id": "ad_54",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_12",
+        "request_campaign_id": "campaign_12"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1965",
+        "delivery_id": "delivery_961",
+        "event": "demo_booked",
+        "stage": "funnel",
+        "count": 285,
+        "reported_on": "2026-01-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1966",
+        "delivery_id": "delivery_961",
+        "event": "attended_qualified_token_spend_demo",
+        "stage": "outcome",
+        "count": 150,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1967",
+        "delivery_id": "delivery_962",
+        "event": "demo_booked",
+        "stage": "funnel",
+        "count": 322,
+        "reported_on": "2026-01-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1968",
+        "delivery_id": "delivery_962",
+        "event": "attended_qualified_token_spend_demo",
+        "stage": "outcome",
+        "count": 114,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1970",
+        "delivery_id": "delivery_963",
+        "event": "demo_booked",
+        "stage": "funnel",
+        "count": 287,
+        "reported_on": "2026-01-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1971",
+        "delivery_id": "delivery_963",
+        "event": "attended_qualified_token_spend_demo",
+        "stage": "outcome",
+        "count": 180,
+        "reported_on": "2026-01-09",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_1030",
+        "delivery_id": "delivery_961",
+        "metric": "qualified_demo_no_show_rate",
+        "numerator": 50,
+        "denominator": 285,
+        "window_days": 3,
+        "reported_on": "2026-01-07",
+        "settles_on": null,
+        "review_window_ends_on": "2026-01-06"
+      },
+      {
+        "report_id": "secondary-report_2507",
+        "delivery_id": "delivery_961",
+        "metric": "target_company_share_of_booked_demos",
+        "numerator": 101,
+        "denominator": 120,
+        "window_days": 7,
+        "reported_on": "2026-01-11",
+        "settles_on": null,
+        "review_window_ends_on": "2026-01-10"
+      },
+      {
+        "report_id": "secondary-report_2506",
+        "delivery_id": "delivery_961",
+        "metric": "target_company_share_of_booked_demos",
+        "numerator": 93,
+        "denominator": 120,
+        "window_days": 7,
+        "reported_on": "2026-01-14",
+        "settles_on": null,
+        "review_window_ends_on": "2026-01-10"
+      },
+      {
+        "report_id": "secondary-report_1031",
+        "delivery_id": "delivery_962",
+        "metric": "qualified_demo_no_show_rate",
+        "numerator": 56,
+        "denominator": 322,
+        "window_days": 3,
+        "reported_on": "2026-01-07",
+        "settles_on": null,
+        "review_window_ends_on": "2026-01-06"
+      },
+      {
+        "report_id": "secondary-report_2508",
+        "delivery_id": "delivery_962",
+        "metric": "target_company_share_of_booked_demos",
+        "numerator": 99,
+        "denominator": 120,
+        "window_days": 7,
+        "reported_on": "2026-01-14",
+        "settles_on": null,
+        "review_window_ends_on": "2026-01-10"
+      },
+      {
+        "report_id": "secondary-report_1032",
+        "delivery_id": "delivery_963",
+        "metric": "qualified_demo_no_show_rate",
+        "numerator": 49,
+        "denominator": 287,
+        "window_days": 3,
+        "reported_on": "2026-01-07",
+        "settles_on": null,
+        "review_window_ends_on": "2026-01-06"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_425"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.84,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "target_company_share_of_booked_demos",
+        "value": 77.5,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 80.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_425"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.73,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "target_company_share_of_booked_demos",
+        "value": 82.5,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 80.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_426"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.36,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "target_company_share_of_booked_demos",
+        "value": null,
+        "unit": "percent",
+        "status": "unavailable",
+        "operator": ">=",
+        "limit": 80.0,
+        "meets_limit": null
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_209",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_425"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_425"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_booked_demos",
+          "value": 77.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 80.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_425"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_booked_demos",
+          "value": 82.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 80.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_426"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_booked_demos",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": ">=",
+          "limit": 80.0,
+          "meets_limit": null
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_209",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_425",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_426",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_961",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_962",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_963",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_1966",
+        "detail": "attended_qualified_token_spend_demo outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1968",
+        "detail": "attended_qualified_token_spend_demo outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1971",
+        "detail": "attended_qualified_token_spend_demo outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_2507",
+        "detail": "target_company_share_of_booked_demos numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2506",
+        "detail": "target_company_share_of_booked_demos numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2508",
+        "detail": "target_company_share_of_booked_demos numerator, denominator, and review window."
+      }
+    ],
+    "rationale": "Ramp: Ad 55 in scope_425 is the only eligible candidate and it meets the audited booking-share requirement: 82.5% of booked demos were to target companies, which is above the 80% minimum. Its confirmed cost per attended qualified demo is $3.73. Ad 54 in scope_425 has a lower cost per outcome ($2.84) but misses the secondary requirement at 77.5%, so it should not be chosen. The scope_426 result for ad_54 lacks the secondary audit data, so it cannot support the requirement. No follow-up test is proposed because the question asks to select the best existing allocation after checking the audit, not to design a future experiment. Unallocated USD 0.00 remains after rollout."
+  }
+}

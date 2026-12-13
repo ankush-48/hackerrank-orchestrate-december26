@@ -1,0 +1,2395 @@
+{
+  "case_id": "case_20",
+  "request": {
+    "campaign_id": "campaign_19",
+    "as_of": "2026-11-27",
+    "objective": "cost_per_outcome",
+    "success_event": "first_paid_delivered_eligible_app_order",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "cache_miss_fallback",
+    "planner_status": "warm",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_09",
+      "scope_18",
+      "scope_34",
+      "scope_78"
+    ],
+    "ads": [
+      "ad_171",
+      "ad_172",
+      "ad_189",
+      "ad_190",
+      "ad_216",
+      "ad_217",
+      "ad_85",
+      "ad_86",
+      "ad_87",
+      "ad_88",
+      "ad_89",
+      "ad_90",
+      "ad_91"
+    ],
+    "deliveries": [
+      "delivery_322",
+      "delivery_323",
+      "delivery_327",
+      "delivery_332",
+      "delivery_334",
+      "delivery_317",
+      "delivery_318",
+      "delivery_319",
+      "delivery_320",
+      "delivery_324",
+      "delivery_325",
+      "delivery_328",
+      "delivery_330",
+      "delivery_331",
+      "delivery_335",
+      "delivery_321",
+      "delivery_326",
+      "delivery_329",
+      "delivery_333",
+      "delivery_336"
+    ],
+    "outcomes": [
+      "outcome-report_633",
+      "outcome-report_634",
+      "outcome-report_635",
+      "outcome-report_636",
+      "outcome-report_637",
+      "outcome-report_638",
+      "outcome-report_639",
+      "outcome-report_640",
+      "outcome-report_641",
+      "outcome-report_642",
+      "outcome-report_643",
+      "outcome-report_644",
+      "outcome-report_645",
+      "outcome-report_646",
+      "outcome-report_647",
+      "outcome-report_648",
+      "outcome-report_649",
+      "outcome-report_650",
+      "outcome-report_651",
+      "outcome-report_652",
+      "outcome-report_653",
+      "outcome-report_654",
+      "outcome-report_655",
+      "outcome-report_656",
+      "outcome-report_657",
+      "outcome-report_658",
+      "outcome-report_659",
+      "outcome-report_660",
+      "outcome-report_661",
+      "outcome-report_662",
+      "outcome-report_663",
+      "outcome-report_664",
+      "outcome-report_665",
+      "outcome-report_666",
+      "outcome-report_667",
+      "outcome-report_668",
+      "outcome-report_669",
+      "outcome-report_670",
+      "outcome-report_671",
+      "outcome-report_672"
+    ],
+    "secondary": [
+      "secondary-report_354",
+      "secondary-report_355",
+      "secondary-report_356",
+      "secondary-report_358",
+      "secondary-report_359",
+      "secondary-report_360",
+      "secondary-report_361",
+      "secondary-report_362",
+      "secondary-report_363",
+      "secondary-report_364",
+      "secondary-report_365",
+      "secondary-report_366",
+      "secondary-report_367",
+      "secondary-report_369",
+      "secondary-report_370",
+      "secondary-report_371",
+      "secondary-report_372",
+      "secondary-report_373",
+      "secondary-report_374",
+      "secondary-report_375"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_09",
+        "case_id": "case_20",
+        "country": "IN",
+        "region": "Pune",
+        "audience": "eligible first-time app shoppers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-IN",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 74.0
+      },
+      {
+        "scope_id": "scope_18",
+        "case_id": "case_20",
+        "country": "IN",
+        "region": "Hyderabad",
+        "audience": "eligible first-time app shoppers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "hi-IN",
+        "age_band": "18+",
+        "eligible": false,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_34",
+        "case_id": "case_20",
+        "country": "IN",
+        "region": "Hyderabad",
+        "audience": "eligible first-time app shoppers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-IN",
+        "age_band": "18+",
+        "eligible": true,
+        "max_spend_usd": 94.0
+      },
+      {
+        "scope_id": "scope_78",
+        "case_id": "case_20",
+        "country": "IN",
+        "region": "Pune",
+        "audience": "eligible first-time app shoppers",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "hi-IN",
+        "age_band": "18+",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_171",
+        "campaign_id": "campaign_19",
+        "ad_copy": "Check delivery for your PIN code before browsing the first-order offer.\nNew to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_172",
+        "campaign_id": "campaign_19",
+        "ad_copy": "Check delivery for your PIN code before browsing the first-order offer.\nNew to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "cta": "Learn More",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_189",
+        "campaign_id": "campaign_19",
+        "ad_copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_190",
+        "campaign_id": "campaign_19",
+        "ad_copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+        "cta": "Learn More",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_216",
+        "campaign_id": "campaign_19",
+        "ad_copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_217",
+        "campaign_id": "campaign_19",
+        "ad_copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_85",
+        "campaign_id": "campaign_19",
+        "ad_copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_86",
+        "campaign_id": "campaign_19",
+        "ad_copy": "Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_87",
+        "campaign_id": "campaign_19",
+        "ad_copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "cta": "See first-order offer",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_88",
+        "campaign_id": "campaign_19",
+        "ad_copy": "Prices too good to scroll away 😎 Come back and shop your favourite items starting at just Rs.99. ✅COD ✅ Easy returns",
+        "cta": "Shop Now",
+        "media_path": "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+        "ad_source": "peer",
+        "brand": "Meesho"
+      },
+      {
+        "ad_id": "ad_89",
+        "campaign_id": "campaign_19",
+        "ad_copy": "Lifestyle Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first order!",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_90",
+        "campaign_id": "campaign_19",
+        "ad_copy": "Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+        "ad_source": "campaign",
+        "brand": "Flipkart"
+      },
+      {
+        "ad_id": "ad_91",
+        "campaign_id": "campaign_19",
+        "ad_copy": "Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns",
+        "cta": "Shop Now",
+        "media_path": "media/meesho/first-order-offer-953573607005202.jpg",
+        "ad_source": "peer",
+        "brand": "Meesho"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_322",
+        "scope_id": "scope_18",
+        "delivery_date": "2026-11-14",
+        "impressions": 3690,
+        "clicks": 99,
+        "interactions": 112,
+        "video_starts": null,
+        "spend_usd": 81.0,
+        "ad_id": "ad_87",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      },
+      {
+        "delivery_id": "delivery_323",
+        "scope_id": "scope_18",
+        "delivery_date": "2026-11-14",
+        "impressions": 7164,
+        "clicks": 129,
+        "interactions": 143,
+        "video_starts": null,
+        "spend_usd": 73.0,
+        "ad_id": "ad_86",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      },
+      {
+        "delivery_id": "delivery_327",
+        "scope_id": "scope_09",
+        "delivery_date": "2026-11-14",
+        "impressions": 7257,
+        "clicks": 72,
+        "interactions": 94,
+        "video_starts": null,
+        "spend_usd": 62.0,
+        "ad_id": "ad_90",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      },
+      {
+        "delivery_id": "delivery_332",
+        "scope_id": "scope_78",
+        "delivery_date": "2026-11-14",
+        "impressions": 3637,
+        "clicks": 170,
+        "interactions": 190,
+        "video_starts": null,
+        "spend_usd": 71.0,
+        "ad_id": "ad_89",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      },
+      {
+        "delivery_id": "delivery_334",
+        "scope_id": "scope_78",
+        "delivery_date": "2026-11-14",
+        "impressions": 5334,
+        "clicks": 119,
+        "interactions": 148,
+        "video_starts": null,
+        "spend_usd": 73.0,
+        "ad_id": "ad_86",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      },
+      {
+        "delivery_id": "delivery_317",
+        "scope_id": "scope_34",
+        "delivery_date": "2026-11-15",
+        "impressions": 5224,
+        "clicks": 58,
+        "interactions": 68,
+        "video_starts": null,
+        "spend_usd": 62.0,
+        "ad_id": "ad_90",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      },
+      {
+        "delivery_id": "delivery_318",
+        "scope_id": "scope_34",
+        "delivery_date": "2026-11-15",
+        "impressions": 9195,
+        "clicks": 97,
+        "interactions": 116,
+        "video_starts": null,
+        "spend_usd": 56.0,
+        "ad_id": "ad_87",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      },
+      {
+        "delivery_id": "delivery_319",
+        "scope_id": "scope_34",
+        "delivery_date": "2026-11-15",
+        "impressions": 4411,
+        "clicks": 95,
+        "interactions": 102,
+        "video_starts": null,
+        "spend_usd": 61.0,
+        "ad_id": "ad_85",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      },
+      {
+        "delivery_id": "delivery_320",
+        "scope_id": "scope_34",
+        "delivery_date": "2026-11-15",
+        "impressions": 8898,
+        "clicks": 126,
+        "interactions": 137,
+        "video_starts": null,
+        "spend_usd": 68.0,
+        "ad_id": "ad_89",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      },
+      {
+        "delivery_id": "delivery_324",
+        "scope_id": "scope_18",
+        "delivery_date": "2026-11-15",
+        "impressions": 3169,
+        "clicks": 186,
+        "interactions": 213,
+        "video_starts": null,
+        "spend_usd": 76.0,
+        "ad_id": "ad_85",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      },
+      {
+        "delivery_id": "delivery_325",
+        "scope_id": "scope_18",
+        "delivery_date": "2026-11-15",
+        "impressions": 5935,
+        "clicks": 160,
+        "interactions": 167,
+        "video_starts": null,
+        "spend_usd": 65.0,
+        "ad_id": "ad_89",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      },
+      {
+        "delivery_id": "delivery_328",
+        "scope_id": "scope_09",
+        "delivery_date": "2026-11-15",
+        "impressions": 3468,
+        "clicks": 72,
+        "interactions": 94,
+        "video_starts": null,
+        "spend_usd": 64.0,
+        "ad_id": "ad_87",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      },
+      {
+        "delivery_id": "delivery_330",
+        "scope_id": "scope_09",
+        "delivery_date": "2026-11-15",
+        "impressions": 4745,
+        "clicks": 57,
+        "interactions": 73,
+        "video_starts": null,
+        "spend_usd": 56.0,
+        "ad_id": "ad_89",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      },
+      {
+        "delivery_id": "delivery_331",
+        "scope_id": "scope_09",
+        "delivery_date": "2026-11-15",
+        "impressions": 5311,
+        "clicks": 62,
+        "interactions": 74,
+        "video_starts": null,
+        "spend_usd": 70.0,
+        "ad_id": "ad_86",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      },
+      {
+        "delivery_id": "delivery_335",
+        "scope_id": "scope_78",
+        "delivery_date": "2026-11-15",
+        "impressions": 3667,
+        "clicks": 143,
+        "interactions": 153,
+        "video_starts": null,
+        "spend_usd": 80.0,
+        "ad_id": "ad_87",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      },
+      {
+        "delivery_id": "delivery_321",
+        "scope_id": "scope_34",
+        "delivery_date": "2026-11-16",
+        "impressions": 5233,
+        "clicks": 124,
+        "interactions": 139,
+        "video_starts": null,
+        "spend_usd": 52.0,
+        "ad_id": "ad_86",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      },
+      {
+        "delivery_id": "delivery_326",
+        "scope_id": "scope_18",
+        "delivery_date": "2026-11-16",
+        "impressions": 4014,
+        "clicks": 171,
+        "interactions": 197,
+        "video_starts": null,
+        "spend_usd": 70.0,
+        "ad_id": "ad_90",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      },
+      {
+        "delivery_id": "delivery_329",
+        "scope_id": "scope_09",
+        "delivery_date": "2026-11-16",
+        "impressions": 8534,
+        "clicks": 98,
+        "interactions": 113,
+        "video_starts": null,
+        "spend_usd": 72.0,
+        "ad_id": "ad_85",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      },
+      {
+        "delivery_id": "delivery_333",
+        "scope_id": "scope_78",
+        "delivery_date": "2026-11-16",
+        "impressions": 4052,
+        "clicks": 172,
+        "interactions": 195,
+        "video_starts": null,
+        "spend_usd": 77.0,
+        "ad_id": "ad_90",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      },
+      {
+        "delivery_id": "delivery_336",
+        "scope_id": "scope_78",
+        "delivery_date": "2026-11-16",
+        "impressions": 3035,
+        "clicks": 138,
+        "interactions": 169,
+        "video_starts": null,
+        "spend_usd": 70.0,
+        "ad_id": "ad_85",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_19",
+        "request_campaign_id": "campaign_19"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_633",
+        "delivery_id": "delivery_317",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 39,
+        "reported_on": "2026-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_634",
+        "delivery_id": "delivery_317",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 23,
+        "reported_on": "2026-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_635",
+        "delivery_id": "delivery_318",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 37,
+        "reported_on": "2026-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_636",
+        "delivery_id": "delivery_318",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 20,
+        "reported_on": "2026-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_637",
+        "delivery_id": "delivery_319",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 41,
+        "reported_on": "2026-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_638",
+        "delivery_id": "delivery_319",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 17,
+        "reported_on": "2026-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_639",
+        "delivery_id": "delivery_320",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 41,
+        "reported_on": "2026-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_640",
+        "delivery_id": "delivery_320",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 14,
+        "reported_on": "2026-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_641",
+        "delivery_id": "delivery_321",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 34,
+        "reported_on": "2026-11-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_642",
+        "delivery_id": "delivery_321",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 9,
+        "reported_on": "2026-11-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_643",
+        "delivery_id": "delivery_322",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 38,
+        "reported_on": "2026-11-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_644",
+        "delivery_id": "delivery_322",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 32,
+        "reported_on": "2026-11-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_645",
+        "delivery_id": "delivery_323",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 43,
+        "reported_on": "2026-11-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_646",
+        "delivery_id": "delivery_323",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 28,
+        "reported_on": "2026-11-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_647",
+        "delivery_id": "delivery_324",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 36,
+        "reported_on": "2026-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_648",
+        "delivery_id": "delivery_324",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 25,
+        "reported_on": "2026-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_649",
+        "delivery_id": "delivery_325",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 51,
+        "reported_on": "2026-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_650",
+        "delivery_id": "delivery_325",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 24,
+        "reported_on": "2026-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_651",
+        "delivery_id": "delivery_326",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 48,
+        "reported_on": "2026-11-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_652",
+        "delivery_id": "delivery_326",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 20,
+        "reported_on": "2026-11-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_653",
+        "delivery_id": "delivery_327",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 46,
+        "reported_on": "2026-11-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_654",
+        "delivery_id": "delivery_327",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 21,
+        "reported_on": "2026-11-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_655",
+        "delivery_id": "delivery_328",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 52,
+        "reported_on": "2026-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_656",
+        "delivery_id": "delivery_328",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 18,
+        "reported_on": "2026-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_657",
+        "delivery_id": "delivery_329",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 50,
+        "reported_on": "2026-11-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_658",
+        "delivery_id": "delivery_329",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 16,
+        "reported_on": "2026-11-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_659",
+        "delivery_id": "delivery_330",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 53,
+        "reported_on": "2026-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_660",
+        "delivery_id": "delivery_330",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 12,
+        "reported_on": "2026-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_661",
+        "delivery_id": "delivery_331",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 29,
+        "reported_on": "2026-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_662",
+        "delivery_id": "delivery_331",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 9,
+        "reported_on": "2026-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_663",
+        "delivery_id": "delivery_332",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 37,
+        "reported_on": "2026-11-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_664",
+        "delivery_id": "delivery_332",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 31,
+        "reported_on": "2026-11-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_665",
+        "delivery_id": "delivery_333",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 37,
+        "reported_on": "2026-11-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_666",
+        "delivery_id": "delivery_333",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 30,
+        "reported_on": "2026-11-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_667",
+        "delivery_id": "delivery_334",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 45,
+        "reported_on": "2026-11-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_668",
+        "delivery_id": "delivery_334",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 26,
+        "reported_on": "2026-11-19",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_669",
+        "delivery_id": "delivery_335",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 49,
+        "reported_on": "2026-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_670",
+        "delivery_id": "delivery_335",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 23,
+        "reported_on": "2026-11-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_671",
+        "delivery_id": "delivery_336",
+        "event": "first_app_order_started",
+        "stage": "funnel",
+        "count": 47,
+        "reported_on": "2026-11-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_672",
+        "delivery_id": "delivery_336",
+        "event": "first_paid_delivered_eligible_app_order",
+        "stage": "outcome",
+        "count": 20,
+        "reported_on": "2026-11-21",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_354",
+        "delivery_id": "delivery_317",
+        "metric": "first_delivery_failure_rate",
+        "numerator": 5,
+        "denominator": 28,
+        "window_days": 3,
+        "reported_on": "2026-11-23",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-18"
+      },
+      {
+        "report_id": "secondary-report_355",
+        "delivery_id": "delivery_318",
+        "metric": "first_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 21,
+        "window_days": 3,
+        "reported_on": "2026-11-23",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-18"
+      },
+      {
+        "report_id": "secondary-report_356",
+        "delivery_id": "delivery_319",
+        "metric": "first_delivery_failure_rate",
+        "numerator": null,
+        "denominator": 18,
+        "window_days": 3,
+        "reported_on": "2026-11-27",
+        "settles_on": "2026-11-28",
+        "review_window_ends_on": "2026-11-18"
+      },
+      {
+        "report_id": "secondary-report_358",
+        "delivery_id": "delivery_320",
+        "metric": "first_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 15,
+        "window_days": 3,
+        "reported_on": "2026-11-23",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-18"
+      },
+      {
+        "report_id": "secondary-report_359",
+        "delivery_id": "delivery_321",
+        "metric": "first_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 10,
+        "window_days": 3,
+        "reported_on": "2026-11-24",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-19"
+      },
+      {
+        "report_id": "secondary-report_360",
+        "delivery_id": "delivery_322",
+        "metric": "first_delivery_failure_rate",
+        "numerator": 8,
+        "denominator": 40,
+        "window_days": 3,
+        "reported_on": "2026-11-22",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-17"
+      },
+      {
+        "report_id": "secondary-report_361",
+        "delivery_id": "delivery_323",
+        "metric": "first_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 29,
+        "window_days": 3,
+        "reported_on": "2026-11-22",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-17"
+      },
+      {
+        "report_id": "secondary-report_362",
+        "delivery_id": "delivery_324",
+        "metric": "first_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 26,
+        "window_days": 3,
+        "reported_on": "2026-11-23",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-18"
+      },
+      {
+        "report_id": "secondary-report_363",
+        "delivery_id": "delivery_325",
+        "metric": "first_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 25,
+        "window_days": 3,
+        "reported_on": "2026-11-23",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-18"
+      },
+      {
+        "report_id": "secondary-report_364",
+        "delivery_id": "delivery_326",
+        "metric": "first_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 21,
+        "window_days": 3,
+        "reported_on": "2026-11-24",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-19"
+      },
+      {
+        "report_id": "secondary-report_365",
+        "delivery_id": "delivery_327",
+        "metric": "first_delivery_failure_rate",
+        "numerator": 5,
+        "denominator": 26,
+        "window_days": 3,
+        "reported_on": "2026-11-22",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-17"
+      },
+      {
+        "report_id": "secondary-report_366",
+        "delivery_id": "delivery_328",
+        "metric": "first_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 19,
+        "window_days": 3,
+        "reported_on": "2026-11-23",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-18"
+      },
+      {
+        "report_id": "secondary-report_367",
+        "delivery_id": "delivery_329",
+        "metric": "first_delivery_failure_rate",
+        "numerator": null,
+        "denominator": 17,
+        "window_days": 3,
+        "reported_on": "2026-11-27",
+        "settles_on": "2026-11-28",
+        "review_window_ends_on": "2026-11-19"
+      },
+      {
+        "report_id": "secondary-report_369",
+        "delivery_id": "delivery_330",
+        "metric": "first_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 13,
+        "window_days": 3,
+        "reported_on": "2026-11-23",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-18"
+      },
+      {
+        "report_id": "secondary-report_370",
+        "delivery_id": "delivery_331",
+        "metric": "first_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 10,
+        "window_days": 3,
+        "reported_on": "2026-11-23",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-18"
+      },
+      {
+        "report_id": "secondary-report_371",
+        "delivery_id": "delivery_332",
+        "metric": "first_delivery_failure_rate",
+        "numerator": 7,
+        "denominator": 38,
+        "window_days": 3,
+        "reported_on": "2026-11-22",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-17"
+      },
+      {
+        "report_id": "secondary-report_372",
+        "delivery_id": "delivery_333",
+        "metric": "first_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 31,
+        "window_days": 3,
+        "reported_on": "2026-11-24",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-19"
+      },
+      {
+        "report_id": "secondary-report_373",
+        "delivery_id": "delivery_334",
+        "metric": "first_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 27,
+        "window_days": 3,
+        "reported_on": "2026-11-22",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-17"
+      },
+      {
+        "report_id": "secondary-report_374",
+        "delivery_id": "delivery_335",
+        "metric": "first_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 24,
+        "window_days": 3,
+        "reported_on": "2026-11-23",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-18"
+      },
+      {
+        "report_id": "secondary-report_375",
+        "delivery_id": "delivery_336",
+        "metric": "first_delivery_failure_rate",
+        "numerator": 1,
+        "denominator": 21,
+        "window_days": 3,
+        "reported_on": "2026-11-24",
+        "settles_on": null,
+        "review_window_ends_on": "2026-11-19"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_87",
+      "scope": {
+        "scope_id": "scope_18"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.53,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_delivery_failure_rate",
+        "value": 20.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 11.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_86",
+      "scope": {
+        "scope_id": "scope_18"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.61,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_delivery_failure_rate",
+        "value": 3.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 11.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_90",
+      "scope": {
+        "scope_id": "scope_09"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.95,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_delivery_failure_rate",
+        "value": 19.23,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 11.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_89",
+      "scope": {
+        "scope_id": "scope_78"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.29,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_delivery_failure_rate",
+        "value": 18.42,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 11.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_86",
+      "scope": {
+        "scope_id": "scope_78"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.81,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_delivery_failure_rate",
+        "value": 3.7,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 11.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_90",
+      "scope": {
+        "scope_id": "scope_34"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.7,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_delivery_failure_rate",
+        "value": 17.86,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 11.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_87",
+      "scope": {
+        "scope_id": "scope_34"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.8,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_delivery_failure_rate",
+        "value": 4.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 11.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_34"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.59,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_delivery_failure_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 11.0,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_89",
+      "scope": {
+        "scope_id": "scope_34"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.86,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_delivery_failure_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 11.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_18"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.04,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_delivery_failure_rate",
+        "value": 3.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 11.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_89",
+      "scope": {
+        "scope_id": "scope_18"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.71,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_delivery_failure_rate",
+        "value": 4.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 11.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_87",
+      "scope": {
+        "scope_id": "scope_09"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.56,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_delivery_failure_rate",
+        "value": 5.26,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 11.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_89",
+      "scope": {
+        "scope_id": "scope_09"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.67,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_delivery_failure_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 11.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_86",
+      "scope": {
+        "scope_id": "scope_09"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.78,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_delivery_failure_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 11.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_87",
+      "scope": {
+        "scope_id": "scope_78"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.48,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_delivery_failure_rate",
+        "value": 4.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 11.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_86",
+      "scope": {
+        "scope_id": "scope_34"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.78,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_delivery_failure_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 11.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_90",
+      "scope": {
+        "scope_id": "scope_18"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.5,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_delivery_failure_rate",
+        "value": 4.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 11.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_09"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.5,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_delivery_failure_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 11.0,
+        "meets_limit": null
+      }
+    },
+    {
+      "ad_variant_id": "ad_90",
+      "scope": {
+        "scope_id": "scope_78"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.57,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_delivery_failure_rate",
+        "value": 3.23,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 11.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_78"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.5,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_delivery_failure_rate",
+        "value": 4.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 11.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_20",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_87",
+        "scope": {
+          "scope_id": "scope_34"
+        },
+        "allocation_usd": 94.0
+      },
+      {
+        "ad_variant_id": "ad_87",
+        "scope": {
+          "scope_id": "scope_09"
+        },
+        "allocation_usd": 74.0
+      },
+      {
+        "ad_variant_id": "ad_89",
+        "scope": {
+          "scope_id": "scope_09"
+        },
+        "allocation_usd": 23.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_87",
+        "scope": {
+          "scope_id": "scope_18"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_18"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_90",
+        "scope": {
+          "scope_id": "scope_09"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 19.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_89",
+        "scope": {
+          "scope_id": "scope_78"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 18.42,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_78"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 3.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_90",
+        "scope": {
+          "scope_id": "scope_34"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 17.86,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_87",
+        "scope": {
+          "scope_id": "scope_34"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_34"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_89",
+        "scope": {
+          "scope_id": "scope_34"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_18"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_89",
+        "scope": {
+          "scope_id": "scope_18"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_87",
+        "scope": {
+          "scope_id": "scope_09"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_89",
+        "scope": {
+          "scope_id": "scope_09"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_09"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_87",
+        "scope": {
+          "scope_id": "scope_78"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_34"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_90",
+        "scope": {
+          "scope_id": "scope_18"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_09"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_90",
+        "scope": {
+          "scope_id": "scope_78"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 3.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_78"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_delivery_failure_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 11.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_87",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "reason": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code."
+      },
+      {
+        "ad_variant_id": "ad_89",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Lifestyle Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first order!",
+        "reason": "Lifestyle Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first order!"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_20",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_09",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_18",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_34",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_78",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_322",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_323",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_327",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_332",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_334",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_317",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_318",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_319",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_320",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_324",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_325",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_328",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_330",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_331",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_335",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_321",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_326",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_329",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_333",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_336",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_634",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_636",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_638",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_640",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_642",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_644",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_646",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_648",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_650",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_652",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_654",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_656",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_658",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_660",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_662",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_664",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_666",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_668",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_670",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_672",
+        "detail": "first_paid_delivered_eligible_app_order outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_354",
+        "detail": "first_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_355",
+        "detail": "first_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_356",
+        "detail": "first_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_358",
+        "detail": "first_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_359",
+        "detail": "first_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_360",
+        "detail": "first_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_361",
+        "detail": "first_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_362",
+        "detail": "first_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_363",
+        "detail": "first_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_364",
+        "detail": "first_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_365",
+        "detail": "first_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_366",
+        "detail": "first_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_367",
+        "detail": "first_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_369",
+        "detail": "first_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_370",
+        "detail": "first_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_371",
+        "detail": "first_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_372",
+        "detail": "first_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_373",
+        "detail": "first_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_374",
+        "detail": "first_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_375",
+        "detail": "first_delivery_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad_87",
+        "detail": "Campaign creative catalog record."
+      },
+      {
+        "source_id": "ad_89",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "Flipkart: Approved scopes in the supplied evidence are scope_34, scope_09, and scope_18. For the paid, delivered result, the observed delivery shares are computed from first_delivery_failure_rate as 100% minus failure rate: scope_34/ad_87 = 95.24% (meets limit), scope_09/ad_87 = 94.74% (meets limit), scope_34/ad_90 = 82.14% (fails limit), scope_09/ad_90 = 80.77% (fails limit). The ad credit should be limited to eligible first app orders that are paid and delivered; among eligible candidates, the best confirmed cost_per_outcome are ad_87 in scope_34 at $2.80 and ad_87 in scope_09 at $3.56. These two bookings stay within the approved candidates and prefer the delivered, eligible result while avoiding scopes that miss the secondary guardrail. Unallocated USD 0.00 remains after rollout."
+  }
+}

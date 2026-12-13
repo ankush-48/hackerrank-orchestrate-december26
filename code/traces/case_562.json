@@ -1,0 +1,509 @@
+{
+  "case_id": "case_562",
+  "request": {
+    "campaign_id": "campaign_12",
+    "as_of": "2026-01-17",
+    "objective": "cost_per_outcome",
+    "success_event": "attended_qualified_token_spend_demo",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_623",
+      "scope_624"
+    ],
+    "ads": [
+      "ad_160",
+      "ad_161",
+      "ad_54",
+      "ad_55",
+      "ad_56",
+      "ad_57"
+    ],
+    "deliveries": [
+      "delivery_1266",
+      "delivery_1264",
+      "delivery_1265"
+    ],
+    "outcomes": [
+      "outcome-report_2653",
+      "outcome-report_2654",
+      "outcome-report_2655",
+      "outcome-report_2656",
+      "outcome-report_2657",
+      "outcome-report_2658"
+    ],
+    "secondary": [
+      "secondary-report_1333",
+      "secondary-report_1334",
+      "secondary-report_1335"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_623",
+        "case_id": "case_562",
+        "country": "US",
+        "region": "Northeast",
+        "audience": "Finance leads trying to trace AI charges to teams",
+        "platform": "LinkedIn",
+        "channel": "linkedin_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "45-54",
+        "eligible": true,
+        "max_spend_usd": 130.0
+      },
+      {
+        "scope_id": "scope_624",
+        "case_id": "case_562",
+        "country": "US",
+        "region": "West Coast",
+        "audience": "Finance leads trying to trace AI charges to teams",
+        "platform": "LinkedIn",
+        "channel": "linkedin_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "45-54",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_160",
+        "campaign_id": "campaign_12",
+        "ad_copy": "See which team owns a charge before your next AI-spend review.\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+        "cta": "Learn More",
+        "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "ad_source": "campaign",
+        "brand": "Ramp"
+      },
+      {
+        "ad_id": "ad_161",
+        "campaign_id": "campaign_12",
+        "ad_copy": "See which team owns a charge before your next AI-spend review.\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+        "cta": "See Details",
+        "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "ad_source": "campaign",
+        "brand": "Ramp"
+      },
+      {
+        "ad_id": "ad_54",
+        "campaign_id": "campaign_12",
+        "ad_copy": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+        "cta": "Learn More",
+        "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "ad_source": "campaign",
+        "brand": "Ramp"
+      },
+      {
+        "ad_id": "ad_55",
+        "campaign_id": "campaign_12",
+        "ad_copy": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.",
+        "cta": "Request a demo",
+        "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+        "ad_source": "campaign",
+        "brand": "Ramp"
+      },
+      {
+        "ad_id": "ad_56",
+        "campaign_id": "campaign_12",
+        "ad_copy": "Bring clearer ownership to connected AI spend. Ramp Token Spend Management helps teams investigate cost by team, project or key where available.",
+        "cta": "Learn More",
+        "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "ad_source": "campaign",
+        "brand": "Ramp"
+      },
+      {
+        "ad_id": "ad_57",
+        "campaign_id": "campaign_12",
+        "ad_copy": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.",
+        "cta": "Learn More",
+        "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+        "ad_source": "campaign",
+        "brand": "Ramp"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1266",
+        "scope_id": "scope_624",
+        "delivery_date": "2025-12-04",
+        "impressions": 18113,
+        "clicks": 471,
+        "interactions": 562,
+        "video_starts": null,
+        "spend_usd": 405.96,
+        "ad_id": "ad_54",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_12",
+        "request_campaign_id": "campaign_12"
+      },
+      {
+        "delivery_id": "delivery_1264",
+        "scope_id": "scope_623",
+        "delivery_date": "2025-12-16",
+        "impressions": 33655,
+        "clicks": 1215,
+        "interactions": 1511,
+        "video_starts": null,
+        "spend_usd": 324.76,
+        "ad_id": "ad_54",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_12",
+        "request_campaign_id": "campaign_12"
+      },
+      {
+        "delivery_id": "delivery_1265",
+        "scope_id": "scope_623",
+        "delivery_date": "2025-12-16",
+        "impressions": 21137,
+        "clicks": 519,
+        "interactions": 663,
+        "video_starts": null,
+        "spend_usd": 324.76,
+        "ad_id": "ad_55",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_12",
+        "request_campaign_id": "campaign_12"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_2653",
+        "delivery_id": "delivery_1264",
+        "event": "demo_booked",
+        "stage": "funnel",
+        "count": 393,
+        "reported_on": "2025-12-17",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2654",
+        "delivery_id": "delivery_1264",
+        "event": "attended_qualified_token_spend_demo",
+        "stage": "outcome",
+        "count": 76,
+        "reported_on": "2025-12-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2655",
+        "delivery_id": "delivery_1265",
+        "event": "demo_booked",
+        "stage": "funnel",
+        "count": 143,
+        "reported_on": "2025-12-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2656",
+        "delivery_id": "delivery_1265",
+        "event": "attended_qualified_token_spend_demo",
+        "stage": "outcome",
+        "count": 56,
+        "reported_on": "2025-12-21",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2657",
+        "delivery_id": "delivery_1266",
+        "event": "demo_booked",
+        "stage": "funnel",
+        "count": 145,
+        "reported_on": "2025-12-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2658",
+        "delivery_id": "delivery_1266",
+        "event": "attended_qualified_token_spend_demo",
+        "stage": "outcome",
+        "count": 100,
+        "reported_on": "2025-12-09",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_1333",
+        "delivery_id": "delivery_1264",
+        "metric": "qualified_demo_no_show_rate",
+        "numerator": 78,
+        "denominator": 390,
+        "window_days": 3,
+        "reported_on": "2025-12-19",
+        "settles_on": null,
+        "review_window_ends_on": "2025-12-19"
+      },
+      {
+        "report_id": "secondary-report_1334",
+        "delivery_id": "delivery_1265",
+        "metric": "qualified_demo_no_show_rate",
+        "numerator": 18,
+        "denominator": 100,
+        "window_days": 3,
+        "reported_on": "2025-12-21",
+        "settles_on": null,
+        "review_window_ends_on": "2025-12-19"
+      },
+      {
+        "report_id": "secondary-report_1335",
+        "delivery_id": "delivery_1266",
+        "metric": "qualified_demo_no_show_rate",
+        "numerator": 19,
+        "denominator": 100,
+        "window_days": 3,
+        "reported_on": "2025-12-11",
+        "settles_on": null,
+        "review_window_ends_on": "2025-12-07"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_624"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.06,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 19.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_623"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.27,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 20.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_623"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.8,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 18.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_562",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_623"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_624"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.06,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 19.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_623"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_623"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+        "reason": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them."
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_562",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_623",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_624",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_1266",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1264",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1265",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_2654",
+        "detail": "attended_qualified_token_spend_demo outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_2656",
+        "detail": "attended_qualified_token_spend_demo outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_2658",
+        "detail": "attended_qualified_token_spend_demo outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_1333",
+        "detail": "qualified_demo_no_show_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1334",
+        "detail": "qualified_demo_no_show_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1335",
+        "detail": "qualified_demo_no_show_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "Ramp: ad_54 is the better next allocation: it is eligible in scope_623 and has the lower confirmed cost per attended qualified demo ($4.27 vs. $5.80 for ad_55), while also meeting the qualified demo no-show cap (20% at the limit, meets_limit=true). Creative evidence for ad_54 supports keeping the current creative rather than changing it, and there is no completed comparison or follow-up test request to justify proposing a test. Unallocated USD 0.00 remains after rollout."
+  }
+}

@@ -1,0 +1,7 @@
+.env
+.cache/
+__pycache__/
+*.zip
+submission-stage/
+.pytest_cache/
+.ruff_cache/

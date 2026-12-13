@@ -1,0 +1,816 @@
+{
+  "case_id": "case_460",
+  "request": {
+    "campaign_id": "campaign_26",
+    "as_of": "2026-06-20",
+    "objective": "net_value",
+    "success_event": "retained_eligible_coastal_collection_order",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_935",
+      "scope_936",
+      "scope_937"
+    ],
+    "ads": [
+      "ad_123",
+      "ad_124",
+      "ad_125",
+      "ad_126",
+      "ad_182"
+    ],
+    "deliveries": [
+      "delivery_1745",
+      "delivery_1746",
+      "delivery_1747",
+      "delivery_1748",
+      "delivery_1749",
+      "delivery_1750"
+    ],
+    "outcomes": [
+      "outcome-report_3667",
+      "outcome-report_3668",
+      "outcome-report_3669",
+      "outcome-report_3670",
+      "outcome-report_3671",
+      "outcome-report_3672",
+      "outcome-report_3673",
+      "outcome-report_3674",
+      "outcome-report_3675",
+      "outcome-report_3676",
+      "outcome-report_3677",
+      "outcome-report_3678"
+    ],
+    "secondary": [
+      "secondary-report_1814",
+      "secondary-report_1815",
+      "secondary-report_1816",
+      "secondary-report_1817",
+      "secondary-report_1818",
+      "secondary-report_1819"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_935",
+        "case_id": "case_460",
+        "country": "US",
+        "region": "New York",
+        "audience": "Bose shoppers who saved a Coastal Collection color",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "35-54",
+        "eligible": true,
+        "max_spend_usd": 155.0
+      },
+      {
+        "scope_id": "scope_936",
+        "case_id": "case_460",
+        "country": "US",
+        "region": "New York",
+        "audience": "Bose shoppers who saved a Coastal Collection color",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "35-54",
+        "eligible": true,
+        "max_spend_usd": 0.0
+      },
+      {
+        "scope_id": "scope_937",
+        "case_id": "case_460",
+        "country": "US",
+        "region": "Massachusetts",
+        "audience": "Bose shoppers who saved a Coastal Collection color",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "35-54",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_123",
+        "campaign_id": "campaign_26",
+        "ad_copy": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+        "cta": "Shop Now",
+        "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "ad_source": "campaign",
+        "brand": "Bose"
+      },
+      {
+        "ad_id": "ad_124",
+        "campaign_id": "campaign_26",
+        "ad_copy": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection",
+        "cta": "Check availability",
+        "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "ad_source": "campaign",
+        "brand": "Bose"
+      },
+      {
+        "ad_id": "ad_125",
+        "campaign_id": "campaign_26",
+        "ad_copy": "Shop Sport Open Earbuds in the limited-edition Coastal Collection. Limited-edition Coastal Collection",
+        "cta": "Shop Now",
+        "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "ad_source": "campaign",
+        "brand": "Bose"
+      },
+      {
+        "ad_id": "ad_126",
+        "campaign_id": "campaign_26",
+        "ad_copy": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection",
+        "cta": "Shop Now",
+        "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "ad_source": "campaign",
+        "brand": "Bose"
+      },
+      {
+        "ad_id": "ad_182",
+        "campaign_id": "campaign_26",
+        "ad_copy": "Check availability for the Coastal Collection open earbuds first.\nLooking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+        "cta": "Shop Now",
+        "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "ad_source": "campaign",
+        "brand": "Bose"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1745",
+        "scope_id": "scope_935",
+        "delivery_date": "2026-06-03",
+        "impressions": 86644,
+        "clicks": 4399,
+        "interactions": 5739,
+        "video_starts": null,
+        "spend_usd": 1253.98,
+        "ad_id": "ad_123",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_26",
+        "request_campaign_id": "campaign_26"
+      },
+      {
+        "delivery_id": "delivery_1746",
+        "scope_id": "scope_935",
+        "delivery_date": "2026-06-03",
+        "impressions": 87461,
+        "clicks": 3475,
+        "interactions": 4971,
+        "video_starts": 25441,
+        "spend_usd": 1253.98,
+        "ad_id": "ad_124",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_26",
+        "request_campaign_id": "campaign_26"
+      },
+      {
+        "delivery_id": "delivery_1747",
+        "scope_id": "scope_936",
+        "delivery_date": "2026-06-03",
+        "impressions": 86824,
+        "clicks": 3984,
+        "interactions": 5150,
+        "video_starts": null,
+        "spend_usd": 1253.98,
+        "ad_id": "ad_123",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_26",
+        "request_campaign_id": "campaign_26"
+      },
+      {
+        "delivery_id": "delivery_1748",
+        "scope_id": "scope_936",
+        "delivery_date": "2026-06-03",
+        "impressions": 82790,
+        "clicks": 1920,
+        "interactions": 3169,
+        "video_starts": 19175,
+        "spend_usd": 1253.98,
+        "ad_id": "ad_124",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_26",
+        "request_campaign_id": "campaign_26"
+      },
+      {
+        "delivery_id": "delivery_1749",
+        "scope_id": "scope_937",
+        "delivery_date": "2026-06-03",
+        "impressions": 157736,
+        "clicks": 4679,
+        "interactions": 6270,
+        "video_starts": null,
+        "spend_usd": 3344.25,
+        "ad_id": "ad_123",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_26",
+        "request_campaign_id": "campaign_26"
+      },
+      {
+        "delivery_id": "delivery_1750",
+        "scope_id": "scope_937",
+        "delivery_date": "2026-06-03",
+        "impressions": 121438,
+        "clicks": 2503,
+        "interactions": 3130,
+        "video_starts": 35113,
+        "spend_usd": 2368.73,
+        "ad_id": "ad_124",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_26",
+        "request_campaign_id": "campaign_26"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_3667",
+        "delivery_id": "delivery_1745",
+        "event": "coastal_order_placed",
+        "stage": "funnel",
+        "count": 1092,
+        "reported_on": "2026-06-07",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3668",
+        "delivery_id": "delivery_1745",
+        "event": "retained_eligible_coastal_collection_order",
+        "stage": "outcome",
+        "count": 286,
+        "reported_on": "2026-06-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3669",
+        "delivery_id": "delivery_1746",
+        "event": "coastal_order_placed",
+        "stage": "funnel",
+        "count": 816,
+        "reported_on": "2026-06-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3670",
+        "delivery_id": "delivery_1746",
+        "event": "retained_eligible_coastal_collection_order",
+        "stage": "outcome",
+        "count": 182,
+        "reported_on": "2026-06-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3671",
+        "delivery_id": "delivery_1747",
+        "event": "coastal_order_placed",
+        "stage": "funnel",
+        "count": 834,
+        "reported_on": "2026-06-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3672",
+        "delivery_id": "delivery_1747",
+        "event": "retained_eligible_coastal_collection_order",
+        "stage": "outcome",
+        "count": 169,
+        "reported_on": "2026-06-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3673",
+        "delivery_id": "delivery_1748",
+        "event": "coastal_order_placed",
+        "stage": "funnel",
+        "count": 480,
+        "reported_on": "2026-06-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3674",
+        "delivery_id": "delivery_1748",
+        "event": "retained_eligible_coastal_collection_order",
+        "stage": "outcome",
+        "count": 338,
+        "reported_on": "2026-06-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3675",
+        "delivery_id": "delivery_1749",
+        "event": "coastal_order_placed",
+        "stage": "funnel",
+        "count": 1050,
+        "reported_on": "2026-06-06",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3676",
+        "delivery_id": "delivery_1749",
+        "event": "retained_eligible_coastal_collection_order",
+        "stage": "outcome",
+        "count": 325,
+        "reported_on": "2026-06-11",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3677",
+        "delivery_id": "delivery_1750",
+        "event": "coastal_order_placed",
+        "stage": "funnel",
+        "count": 572,
+        "reported_on": "2026-06-04",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_3678",
+        "delivery_id": "delivery_1750",
+        "event": "retained_eligible_coastal_collection_order",
+        "stage": "outcome",
+        "count": 442,
+        "reported_on": "2026-06-11",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_1814",
+        "delivery_id": "delivery_1745",
+        "metric": "coastal_collection_return_rate",
+        "numerator": 63,
+        "denominator": 1092,
+        "window_days": 7,
+        "reported_on": "2026-06-11",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-10"
+      },
+      {
+        "report_id": "secondary-report_1815",
+        "delivery_id": "delivery_1746",
+        "metric": "coastal_collection_return_rate",
+        "numerator": 36,
+        "denominator": 816,
+        "window_days": 7,
+        "reported_on": "2026-06-11",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-10"
+      },
+      {
+        "report_id": "secondary-report_1816",
+        "delivery_id": "delivery_1747",
+        "metric": "coastal_collection_return_rate",
+        "numerator": 48,
+        "denominator": 834,
+        "window_days": 7,
+        "reported_on": "2026-06-11",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-10"
+      },
+      {
+        "report_id": "secondary-report_1817",
+        "delivery_id": "delivery_1748",
+        "metric": "coastal_collection_return_rate",
+        "numerator": 24,
+        "denominator": 480,
+        "window_days": 7,
+        "reported_on": "2026-06-12",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-10"
+      },
+      {
+        "report_id": "secondary-report_1818",
+        "delivery_id": "delivery_1749",
+        "metric": "coastal_collection_return_rate",
+        "numerator": 63,
+        "denominator": 1050,
+        "window_days": 7,
+        "reported_on": "2026-06-12",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-10"
+      },
+      {
+        "report_id": "secondary-report_1819",
+        "delivery_id": "delivery_1750",
+        "metric": "coastal_collection_return_rate",
+        "numerator": 33,
+        "denominator": 572,
+        "window_days": 7,
+        "reported_on": "2026-06-12",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-10"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_935"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 10758.02,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 5.77,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_935"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 6390.02,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 4.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_936"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 5844.02,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 5.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_936"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 12942.02,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_937"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 10305.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 6.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_937"
+      },
+      "primary": {
+        "name": "net_value",
+        "value": 16195.27,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 5.77,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_460",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_935"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_935"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 10758.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_935"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 6390.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_936"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 5844.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_936"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 12942.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_937"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 10305.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_937"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 16195.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_460",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_935",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_936",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_937",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_1745",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1746",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1747",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1748",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1749",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1750",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_3668",
+        "detail": "retained_eligible_coastal_collection_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3670",
+        "detail": "retained_eligible_coastal_collection_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3672",
+        "detail": "retained_eligible_coastal_collection_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3674",
+        "detail": "retained_eligible_coastal_collection_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3676",
+        "detail": "retained_eligible_coastal_collection_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_3678",
+        "detail": "retained_eligible_coastal_collection_order outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_1814",
+        "detail": "coastal_collection_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1815",
+        "detail": "coastal_collection_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1816",
+        "detail": "coastal_collection_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1817",
+        "detail": "coastal_collection_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1818",
+        "detail": "coastal_collection_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1819",
+        "detail": "coastal_collection_return_rate numerator, denominator, and review window."
+      }
+    ],
+    "rationale": "Bose: The next spend should go to ad_124 in scope_936 because it has the highest confirmed net_value among eligible candidates ($12,942.02), and its qualified delivery also meets the return guardrail at 5.0% versus the 8.0% limit. The breakdown that matters here is the ad_variant-by-scope pairing, since performance changes materially by scope: ad_124 in scope_936 outperforms the same ad in scope_935 ($6,390.02) and also exceeds ad_123 in both eligible scopes. For this question, the relevant qualified-delivery breakdown is paid, fulfilled Coastal Collection orders with returns accounted for, and the metric to prioritize is net contribution after returns and ad spend. Unallocated USD 0.00 remains after rollout."
+  }
+}

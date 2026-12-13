@@ -1,0 +1,651 @@
+{
+  "case_id": "case_58",
+  "request": {
+    "campaign_id": "campaign_28",
+    "as_of": "2026-08-28",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_sandbox_campaign_published",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "fallback_invalid_response",
+    "planner_failure": {
+      "type": "ValidationError",
+      "schema_path": "properties/test_ideas/items/properties/arms/items/type",
+      "validator": "type"
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_241",
+      "scope_242",
+      "scope_243"
+    ],
+    "ads": [
+      "ad_131",
+      "ad_132",
+      "ad_133",
+      "ad_134",
+      "ad_184"
+    ],
+    "deliveries": [
+      "delivery_697",
+      "delivery_698",
+      "delivery_699",
+      "delivery_700"
+    ],
+    "outcomes": [
+      "outcome-report_1449",
+      "outcome-report_1450",
+      "outcome-report_1451",
+      "outcome-report_1452",
+      "outcome-report_5213",
+      "outcome-report_1453",
+      "outcome-report_1454",
+      "outcome-report_5215",
+      "outcome-report_1455",
+      "outcome-report_1456"
+    ],
+    "secondary": [
+      "secondary-report_795",
+      "secondary-report_796",
+      "secondary-report_797",
+      "secondary-report_798"
+    ],
+    "comparisons": [
+      "ab-test_58",
+      "ab-test_58",
+      "ab-test_58"
+    ],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_241",
+        "case_id": "case_58",
+        "country": "US",
+        "region": "Texas",
+        "audience": "B2B marketers building their first Campaign Manager draft",
+        "platform": "LinkedIn",
+        "channel": "linkedin_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "35-44",
+        "eligible": true,
+        "max_spend_usd": 120.0
+      },
+      {
+        "scope_id": "scope_242",
+        "case_id": "case_58",
+        "country": "US",
+        "region": "New York",
+        "audience": "B2B marketers building their first Campaign Manager draft",
+        "platform": "LinkedIn",
+        "channel": "linkedin_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "35-44",
+        "eligible": false,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_243",
+        "case_id": "case_58",
+        "country": "US",
+        "region": "Texas",
+        "audience": "Unbooked reserve audience, excluded from this placement",
+        "platform": "LinkedIn",
+        "channel": "linkedin_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "35-44",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_131",
+        "campaign_id": "campaign_28",
+        "ad_copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      },
+      {
+        "ad_id": "ad_132",
+        "campaign_id": "campaign_28",
+        "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+        "cta": "Try the campaign exercise",
+        "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      },
+      {
+        "ad_id": "ad_133",
+        "campaign_id": "campaign_28",
+        "ad_copy": "Some things are designed to look good. Others are designed to work. Most marketing budgets confuse the two. Drive revenue with LinkedIn Ads.",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      },
+      {
+        "ad_id": "ad_134",
+        "campaign_id": "campaign_28",
+        "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      },
+      {
+        "ad_id": "ad_184",
+        "campaign_id": "campaign_28",
+        "ad_copy": "Create a draft in the sandbox, then publish your first test campaign.\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "ad_source": "campaign",
+        "brand": "LinkedIn"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_697",
+        "scope_id": "scope_241",
+        "delivery_date": "2026-05-25",
+        "impressions": 35519,
+        "clicks": 1096,
+        "interactions": 1357,
+        "video_starts": null,
+        "spend_usd": 615.9,
+        "ad_id": "ad_131",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_28",
+        "request_campaign_id": "campaign_28"
+      },
+      {
+        "delivery_id": "delivery_698",
+        "scope_id": "scope_241",
+        "delivery_date": "2026-05-25",
+        "impressions": 21310,
+        "clicks": 890,
+        "interactions": 1088,
+        "video_starts": null,
+        "spend_usd": 369.55,
+        "ad_id": "ad_184",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_28",
+        "request_campaign_id": "campaign_28"
+      },
+      {
+        "delivery_id": "delivery_699",
+        "scope_id": "scope_241",
+        "delivery_date": "2026-05-25",
+        "impressions": 14209,
+        "clicks": 563,
+        "interactions": 739,
+        "video_starts": null,
+        "spend_usd": 246.35,
+        "ad_id": "ad_184",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_28",
+        "request_campaign_id": "campaign_28"
+      },
+      {
+        "delivery_id": "delivery_700",
+        "scope_id": "scope_242",
+        "delivery_date": "2026-05-25",
+        "impressions": 24426,
+        "clicks": 1395,
+        "interactions": 1607,
+        "video_starts": null,
+        "spend_usd": 523.5,
+        "ad_id": "ad_132",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_28",
+        "request_campaign_id": "campaign_28"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1449",
+        "delivery_id": "delivery_697",
+        "event": "sandbox_campaign_draft_created",
+        "stage": "funnel",
+        "count": 354,
+        "reported_on": "2026-05-26",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1450",
+        "delivery_id": "delivery_697",
+        "event": "verified_first_sandbox_campaign_published",
+        "stage": "outcome",
+        "count": 55,
+        "reported_on": "2026-05-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1451",
+        "delivery_id": "delivery_698",
+        "event": "sandbox_campaign_draft_created",
+        "stage": "funnel",
+        "count": 355,
+        "reported_on": "2026-05-29",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1452",
+        "delivery_id": "delivery_698",
+        "event": "sandbox_completion_dashboard_rows",
+        "stage": "funnel",
+        "count": 25,
+        "reported_on": "2026-05-29",
+        "settles_on": null,
+        "measurement_definition": "Provisional browser-session completions. Previews and migrated drafts may appear more than once."
+      },
+      {
+        "report_id": "outcome-report_5213",
+        "delivery_id": "delivery_698",
+        "event": "verified_first_sandbox_campaign_published",
+        "stage": "outcome",
+        "count": null,
+        "reported_on": "2026-08-28",
+        "settles_on": "2026-09-01",
+        "measurement_definition": "First verified campaign publication per eligible marketer. Migration reconciliation pending."
+      },
+      {
+        "report_id": "outcome-report_1453",
+        "delivery_id": "delivery_699",
+        "event": "sandbox_campaign_draft_created",
+        "stage": "funnel",
+        "count": 215,
+        "reported_on": "2026-05-26",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1454",
+        "delivery_id": "delivery_699",
+        "event": "sandbox_completion_dashboard_rows",
+        "stage": "funnel",
+        "count": 85,
+        "reported_on": "2026-05-29",
+        "settles_on": null,
+        "measurement_definition": "Provisional browser-session completions. Previews and migrated drafts may appear more than once."
+      },
+      {
+        "report_id": "outcome-report_5215",
+        "delivery_id": "delivery_699",
+        "event": "verified_first_sandbox_campaign_published",
+        "stage": "outcome",
+        "count": null,
+        "reported_on": "2026-08-28",
+        "settles_on": "2026-09-01",
+        "measurement_definition": "First verified campaign publication per eligible marketer. Migration reconciliation pending."
+      },
+      {
+        "report_id": "outcome-report_1455",
+        "delivery_id": "delivery_700",
+        "event": "sandbox_campaign_draft_created",
+        "stage": "funnel",
+        "count": 603,
+        "reported_on": "2026-05-26",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1456",
+        "delivery_id": "delivery_700",
+        "event": "verified_first_sandbox_campaign_published",
+        "stage": "outcome",
+        "count": 135,
+        "reported_on": "2026-05-29",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_795",
+        "delivery_id": "delivery_697",
+        "metric": "first_sandbox_publish_failure_rate",
+        "numerator": 28,
+        "denominator": 315,
+        "window_days": 3,
+        "reported_on": "2026-06-04",
+        "settles_on": null,
+        "review_window_ends_on": "2026-05-28"
+      },
+      {
+        "report_id": "secondary-report_796",
+        "delivery_id": "delivery_698",
+        "metric": "first_sandbox_publish_failure_rate",
+        "numerator": 30,
+        "denominator": 355,
+        "window_days": 3,
+        "reported_on": "2026-06-04",
+        "settles_on": null,
+        "review_window_ends_on": "2026-05-28"
+      },
+      {
+        "report_id": "secondary-report_797",
+        "delivery_id": "delivery_699",
+        "metric": "first_sandbox_publish_failure_rate",
+        "numerator": 20,
+        "denominator": 215,
+        "window_days": 3,
+        "reported_on": "2026-06-04",
+        "settles_on": null,
+        "review_window_ends_on": "2026-05-28"
+      },
+      {
+        "report_id": "secondary-report_798",
+        "delivery_id": "delivery_700",
+        "metric": "first_sandbox_publish_failure_rate",
+        "numerator": 35,
+        "denominator": 410,
+        "window_days": 3,
+        "reported_on": "2026-06-04",
+        "settles_on": null,
+        "review_window_ends_on": "2026-05-28"
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_58",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_697",
+        "assignment_method": "Main control delivery. The draft-to-publish dashboard keys completion rows to browser sessions. Primary outcome review uses the verified sandbox campaign ID. The publisher check for both treatment batches is still open at the booking cutoff, including migrated draft IDs.",
+        "changed_element": "The incumbent retains the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.",
+        "reported_on": "2026-08-28"
+      },
+      {
+        "comparison_id": "ab-test_58",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_698",
+        "assignment_method": "First treatment delivery. The draft-to-publish dashboard keys completion rows to browser sessions. Primary outcome review uses the verified sandbox campaign ID. The publisher check for both treatment batches is still open at the booking cutoff, including migrated draft IDs.",
+        "changed_element": "The caption adds “Create a draft in the sandbox, then publish your first test campaign.” before the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.",
+        "reported_on": "2026-08-28"
+      },
+      {
+        "comparison_id": "ab-test_58",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_699",
+        "assignment_method": "Second treatment delivery. The draft-to-publish dashboard keys completion rows to browser sessions. Primary outcome review uses the verified sandbox campaign ID. The publisher check for both treatment batches is still open at the booking cutoff, including migrated draft IDs.",
+        "changed_element": "The caption adds “Create a draft in the sandbox, then publish your first test campaign.” before the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.",
+        "reported_on": "2026-08-28"
+      }
+    ],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_241"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.2,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 8.89,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_184",
+      "scope": {
+        "scope_id": "scope_241"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 8.77,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_132",
+      "scope": {
+        "scope_id": "scope_242"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.88,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 8.54,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_58",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_184",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_242"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "reason": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_58",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The caption adds “Create a draft in the sandbox, then publish your first test campaign.” before the original first sentence.",
+          "The incumbent retains the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "[{\"comparison_id\":\"ab-test_58\",\"arm_id\":\"arm_01\",\"delivery_ids\":[\"delivery_697\"],\"pooling_supported\":true,\"spend_usd\":615.9,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.198181818181817,\"unit\":\"USD\",\"status\":\"confirmed\",\"spend_usd\":615.9,\"qualifying_outcomes\":55},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.88888888888889,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"numerator\":28,\"denominator\":315,\"meets_limit\":true}},{\"comparison_id\":\"ab-test_58\",\"arm_id\":\"arm_02\",\"delivery_ids\":[\"delivery_698\",\"delivery_699\"],\"pooling_supported\":true,\"spend_usd\":615.9,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\",\"spend_usd\":615.9,\"qualifying_outcomes\":null},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.771929824561404,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"numerator\":50,\"denominator\":570,\"meets_limit\":true}}]"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_58",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_241",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_242",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_697",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_698",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_699",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_700",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_1450",
+        "detail": "verified_first_sandbox_campaign_published outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_5213",
+        "detail": "verified_first_sandbox_campaign_published outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_5215",
+        "detail": "verified_first_sandbox_campaign_published outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1456",
+        "detail": "verified_first_sandbox_campaign_published outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_795",
+        "detail": "first_sandbox_publish_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_796",
+        "detail": "first_sandbox_publish_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_797",
+        "detail": "first_sandbox_publish_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_798",
+        "detail": "first_sandbox_publish_failure_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ab-test_58",
+        "detail": "Completed comparison design and arm assignment."
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "LinkedIn: Objective cost_per_outcome uses qualifying event verified_first_sandbox_campaign_published; unverified placements remain unfunded. Unallocated USD 0.00 remains after rollout."
+  }
+}

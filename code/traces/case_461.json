@@ -1,0 +1,499 @@
+{
+  "case_id": "case_461",
+  "request": {
+    "campaign_id": "campaign_21",
+    "as_of": "2026-10-18",
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_first_app_order_from_new_install",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success_after_repair",
+    "planner_failure": {
+      "type": "ValidationError",
+      "schema_path": "properties/test_ideas/items/properties/arms/items/type",
+      "validator": "type"
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_560",
+      "scope_561"
+    ],
+    "ads": [
+      "ad_100",
+      "ad_174",
+      "ad_97",
+      "ad_98",
+      "ad_99"
+    ],
+    "deliveries": [
+      "delivery_1168",
+      "delivery_1166",
+      "delivery_1167"
+    ],
+    "outcomes": [
+      "outcome-report_2436",
+      "outcome-report_2437",
+      "outcome-report_2438",
+      "outcome-report_2439",
+      "outcome-report_2440",
+      "outcome-report_2441"
+    ],
+    "secondary": [
+      "secondary-report_1235",
+      "secondary-report_1236",
+      "secondary-report_1237"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_560",
+        "case_id": "case_461",
+        "country": "US",
+        "region": "Colorado",
+        "audience": "Mobile shoppers checking early access in the PUMA app",
+        "platform": "Google Ads",
+        "channel": "google_display",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "25-34",
+        "eligible": true,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_561",
+        "case_id": "case_461",
+        "country": "US",
+        "region": "Texas",
+        "audience": "Mobile shoppers checking early access in the PUMA app",
+        "platform": "Google Ads",
+        "channel": "google_display",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "25-34",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_100",
+        "campaign_id": "campaign_21",
+        "ad_copy": "Early Access and much more are waiting for you on the PUMA App PUMA APP",
+        "cta": "Install Now",
+        "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+        "ad_source": "campaign",
+        "brand": "PUMA"
+      },
+      {
+        "ad_id": "ad_174",
+        "campaign_id": "campaign_21",
+        "ad_copy": "Check the PUMA app for products you can order during the drop.\nLooking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+        "cta": "Install Now",
+        "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+        "ad_source": "campaign",
+        "brand": "PUMA"
+      },
+      {
+        "ad_id": "ad_97",
+        "campaign_id": "campaign_21",
+        "ad_copy": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+        "cta": "Install Now",
+        "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+        "ad_source": "campaign",
+        "brand": "PUMA"
+      },
+      {
+        "ad_id": "ad_98",
+        "campaign_id": "campaign_21",
+        "ad_copy": "Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.",
+        "cta": "Install Now",
+        "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+        "ad_source": "campaign",
+        "brand": "PUMA"
+      },
+      {
+        "ad_id": "ad_99",
+        "campaign_id": "campaign_21",
+        "ad_copy": "Shop the PUMA App for exclusive drops, offers, and more. It's Better On The App",
+        "cta": "Install Now",
+        "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+        "ad_source": "campaign",
+        "brand": "PUMA"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1168",
+        "scope_id": "scope_561",
+        "delivery_date": "2026-06-11",
+        "impressions": 110733,
+        "clicks": 2469,
+        "interactions": 2986,
+        "video_starts": null,
+        "spend_usd": 969.2,
+        "ad_id": "ad_97",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_21",
+        "request_campaign_id": "campaign_21"
+      },
+      {
+        "delivery_id": "delivery_1166",
+        "scope_id": "scope_560",
+        "delivery_date": "2026-06-23",
+        "impressions": 73501,
+        "clicks": 2129,
+        "interactions": 2889,
+        "video_starts": null,
+        "spend_usd": 775.4,
+        "ad_id": "ad_97",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_21",
+        "request_campaign_id": "campaign_21"
+      },
+      {
+        "delivery_id": "delivery_1167",
+        "scope_id": "scope_560",
+        "delivery_date": "2026-06-23",
+        "impressions": 60094,
+        "clicks": 1593,
+        "interactions": 2063,
+        "video_starts": null,
+        "spend_usd": 775.4,
+        "ad_id": "ad_98",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_21",
+        "request_campaign_id": "campaign_21"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_2436",
+        "delivery_id": "delivery_1166",
+        "event": "attributed_new_app_install",
+        "stage": "funnel",
+        "count": 678,
+        "reported_on": "2026-06-26",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2437",
+        "delivery_id": "delivery_1166",
+        "event": "fulfilled_first_app_order_from_new_install",
+        "stage": "outcome",
+        "count": 210,
+        "reported_on": "2026-06-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2438",
+        "delivery_id": "delivery_1167",
+        "event": "attributed_new_app_install",
+        "stage": "funnel",
+        "count": 511,
+        "reported_on": "2026-06-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2439",
+        "delivery_id": "delivery_1167",
+        "event": "fulfilled_first_app_order_from_new_install",
+        "stage": "outcome",
+        "count": 160,
+        "reported_on": "2026-06-27",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2440",
+        "delivery_id": "delivery_1168",
+        "event": "attributed_new_app_install",
+        "stage": "funnel",
+        "count": 803,
+        "reported_on": "2026-06-12",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2441",
+        "delivery_id": "delivery_1168",
+        "event": "fulfilled_first_app_order_from_new_install",
+        "stage": "outcome",
+        "count": 270,
+        "reported_on": "2026-06-15",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_1235",
+        "delivery_id": "delivery_1166",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 67,
+        "denominator": 670,
+        "window_days": 7,
+        "reported_on": "2026-06-30",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-30"
+      },
+      {
+        "report_id": "secondary-report_1236",
+        "delivery_id": "delivery_1167",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 40,
+        "denominator": 500,
+        "window_days": 7,
+        "reported_on": "2026-07-01",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-30"
+      },
+      {
+        "report_id": "secondary-report_1237",
+        "delivery_id": "delivery_1168",
+        "metric": "seven_day_uninstall_rate",
+        "numerator": 72,
+        "denominator": 800,
+        "window_days": 7,
+        "reported_on": "2026-06-21",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-18"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_561"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.59,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 9.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_560"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.69,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_98",
+      "scope": {
+        "scope_id": "scope_560"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.85,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_461",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_560"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_561"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 9.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_560"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_560"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.85,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+        "reason": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order."
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_461",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_560",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_561",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_1168",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1166",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1167",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_2437",
+        "detail": "fulfilled_first_app_order_from_new_install outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_2439",
+        "detail": "fulfilled_first_app_order_from_new_install outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_2441",
+        "detail": "fulfilled_first_app_order_from_new_install outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_1235",
+        "detail": "seven_day_uninstall_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1236",
+        "detail": "seven_day_uninstall_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1237",
+        "detail": "seven_day_uninstall_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "PUMA: ad_97 is the best eligible choice on the confirmed primary metric among the candidates in the requested scope: it has a lower cost per fulfilled first app order ($3.69) than ad_98 ($4.85) on scope_560. The secondary guardrail is also met for ad_97 on scope_560 because the seven-day uninstall rate is 10.0%, which is at or below the cap. The creative evidence supports keeping the current ad_97 concept for now: 'Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.' Unallocated USD 0.00 remains after rollout."
+  }
+}

@@ -1,0 +1,529 @@
+{
+  "case_id": "case_231",
+  "request": {
+    "campaign_id": "campaign_05",
+    "as_of": "2026-02-22",
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_intended_guide_download",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_438",
+      "scope_439"
+    ],
+    "ads": [
+      "ad_149",
+      "ad_150",
+      "ad_210",
+      "ad_211",
+      "ad_24",
+      "ad_25",
+      "ad_26",
+      "ad_27"
+    ],
+    "deliveries": [
+      "delivery_982",
+      "delivery_980",
+      "delivery_981"
+    ],
+    "outcomes": [
+      "outcome-report_2009",
+      "outcome-report_2010",
+      "outcome-report_2011",
+      "outcome-report_2012",
+      "outcome-report_2013",
+      "outcome-report_2014"
+    ],
+    "secondary": [
+      "secondary-report_1049",
+      "secondary-report_1050",
+      "secondary-report_1051"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_438",
+        "case_id": "case_231",
+        "country": "US",
+        "region": "United States",
+        "audience": "API owners who visited the governance guide page",
+        "platform": "LinkedIn",
+        "channel": "linkedin_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "35-44",
+        "eligible": true,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_439",
+        "case_id": "case_231",
+        "country": "CA",
+        "region": "Canada",
+        "audience": "API owners who visited the governance guide page",
+        "platform": "LinkedIn",
+        "channel": "linkedin_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-CA",
+        "age_band": "35-44",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_149",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Find out who owns each API before your next platform review.\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_150",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Find out who owns each API before your next platform review.\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+        "cta": "Learn More",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_210",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Download the assigned Postman guide to managing API sprawl.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_211",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Download the assigned Postman guide to managing API sprawl.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_24",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_25",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_26",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Short-term efficiency leads to long-term API debt. Learn how to avoid API sprawl, broken governance, and breaking changes that surprise everyone.",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      },
+      {
+        "ad_id": "ad_27",
+        "campaign_id": "campaign_05",
+        "ad_copy": "Platform engineering leaders! This playbook demonstrates how short-term efficiency creates long-term debt, resulting in multiple implementations to maintain, governance that developers avoid, and breaking changes",
+        "cta": "Download",
+        "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+        "ad_source": "campaign",
+        "brand": "Postman"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_982",
+        "scope_id": "scope_439",
+        "delivery_date": "2025-08-18",
+        "impressions": 22995,
+        "clicks": 725,
+        "interactions": 856,
+        "video_starts": null,
+        "spend_usd": 313.98,
+        "ad_id": "ad_24",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_05",
+        "request_campaign_id": "campaign_05"
+      },
+      {
+        "delivery_id": "delivery_980",
+        "scope_id": "scope_438",
+        "delivery_date": "2025-08-30",
+        "impressions": 12823,
+        "clicks": 561,
+        "interactions": 640,
+        "video_starts": null,
+        "spend_usd": 251.19,
+        "ad_id": "ad_24",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_05",
+        "request_campaign_id": "campaign_05"
+      },
+      {
+        "delivery_id": "delivery_981",
+        "scope_id": "scope_438",
+        "delivery_date": "2025-08-30",
+        "impressions": 13434,
+        "clicks": 433,
+        "interactions": 575,
+        "video_starts": null,
+        "spend_usd": 251.19,
+        "ad_id": "ad_25",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_05",
+        "request_campaign_id": "campaign_05"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_2009",
+        "delivery_id": "delivery_980",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 285,
+        "reported_on": "2025-09-01",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2010",
+        "delivery_id": "delivery_980",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 63,
+        "reported_on": "2025-09-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2011",
+        "delivery_id": "delivery_981",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 204,
+        "reported_on": "2025-09-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2012",
+        "delivery_id": "delivery_981",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 48,
+        "reported_on": "2025-09-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2013",
+        "delivery_id": "delivery_982",
+        "event": "guide_form_submitted",
+        "stage": "funnel",
+        "count": 381,
+        "reported_on": "2025-08-20",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_2014",
+        "delivery_id": "delivery_982",
+        "event": "unique_confirmed_intended_guide_download",
+        "stage": "outcome",
+        "count": 81,
+        "reported_on": "2025-08-21",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_1049",
+        "delivery_id": "delivery_980",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 18,
+        "denominator": 200,
+        "window_days": 3,
+        "reported_on": "2025-09-04",
+        "settles_on": null,
+        "review_window_ends_on": "2025-09-02"
+      },
+      {
+        "report_id": "secondary-report_1050",
+        "delivery_id": "delivery_981",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 12,
+        "denominator": 200,
+        "window_days": 3,
+        "reported_on": "2025-09-04",
+        "settles_on": null,
+        "review_window_ends_on": "2025-09-02"
+      },
+      {
+        "report_id": "secondary-report_1051",
+        "delivery_id": "delivery_982",
+        "metric": "failed_guide_delivery_rate",
+        "numerator": 21,
+        "denominator": 300,
+        "window_days": 3,
+        "reported_on": "2025-08-21",
+        "settles_on": null,
+        "review_window_ends_on": "2025-08-21"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": []
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_439"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.88,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 7.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_438"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.99,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 9.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": false
+      }
+    },
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_438"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.23,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 6.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_231",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_438"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_439"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_438"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 9.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_438"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_25",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
+        "reason": "Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes."
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_231",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_438",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_439",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_982",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_980",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_981",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_2010",
+        "detail": "unique_confirmed_intended_guide_download outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_2012",
+        "detail": "unique_confirmed_intended_guide_download outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_2014",
+        "detail": "unique_confirmed_intended_guide_download outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_1049",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1050",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_1051",
+        "detail": "failed_guide_delivery_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad_25",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "Postman: ad_24 in scope_439 is the strongest eligible option for the next $140: it has the lowest confirmed cost per unique confirmed guide download ($3.88) while meeting the failed guide delivery cap at 7.0% <= 8.0%. ad_24 in scope_438 is not acceptable because its failed guide delivery rate is 9.0%, above the cap. ad_25 is eligible, but its confirmed cost per outcome is higher at $5.23 and its creative evidence supports keeping it for a controlled change test rather than prioritizing it for the next allocation. No completed comparison is available. Unallocated USD 0.00 remains after rollout."
+  }
+}

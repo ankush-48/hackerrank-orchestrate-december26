@@ -1,0 +1,783 @@
+{
+  "case_id": "case_71",
+  "request": {
+    "campaign_id": "campaign_25",
+    "as_of": "2026-07-16",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_soundgear_clips_order",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "fallback_invalid_response",
+    "planner_failure": {
+      "type": "ValidationError",
+      "schema_path": "properties/test_ideas/items/properties/arms/items/type",
+      "validator": "type"
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_1094",
+      "scope_1095"
+    ],
+    "ads": [
+      "ad_117",
+      "ad_118",
+      "ad_119",
+      "ad_120",
+      "ad_121",
+      "ad_122",
+      "ad_181",
+      "ad_200",
+      "ad_201"
+    ],
+    "deliveries": [
+      "delivery_1980",
+      "delivery_1978",
+      "delivery_1979"
+    ],
+    "outcomes": [
+      "outcome-report_4156",
+      "outcome-report_4157",
+      "outcome-report_5234",
+      "outcome-report_4158",
+      "outcome-report_4159",
+      "outcome-report_5235",
+      "outcome-report_4160",
+      "outcome-report_4161"
+    ],
+    "secondary": [
+      "secondary-report_2044",
+      "secondary-report_2045",
+      "secondary-report_2046"
+    ],
+    "comparisons": [
+      "ab-test_71",
+      "ab-test_71"
+    ],
+    "video_segments": [
+      "video-segment_555",
+      "video-segment_556",
+      "video-segment_557",
+      "video-segment_558",
+      "video-segment_559",
+      "video-segment_560"
+    ],
+    "ad_limits": [
+      "ad-limit_819",
+      "ad-limit_815",
+      "ad-limit_820",
+      "ad-limit_817"
+    ]
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_1094",
+        "case_id": "case_71",
+        "country": "US",
+        "region": "California",
+        "audience": "Shoppers comparing open-ear earbuds for calls",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "45-54",
+        "eligible": true,
+        "max_spend_usd": 150.0
+      },
+      {
+        "scope_id": "scope_1095",
+        "case_id": "case_71",
+        "country": "US",
+        "region": "Florida",
+        "audience": "Shoppers comparing open-ear earbuds for calls",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "45-54",
+        "eligible": false,
+        "max_spend_usd": null
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_117",
+        "campaign_id": "campaign_25",
+        "ad_copy": "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "ad_source": "campaign",
+        "brand": "JBL"
+      },
+      {
+        "ad_id": "ad_118",
+        "campaign_id": "campaign_25",
+        "ad_copy": "Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "ad_source": "campaign",
+        "brand": "JBL"
+      },
+      {
+        "ad_id": "ad_119",
+        "campaign_id": "campaign_25",
+        "ad_copy": "🎨Open-ear and on-trend. AeroClip 2 pairs the clearest calls with a look for every outfit. Calls Clear, Looks Fire Style meets clarity.",
+        "cta": "Shop now",
+        "media_path": "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+        "ad_source": "peer",
+        "brand": "Anker soundcore"
+      },
+      {
+        "ad_id": "ad_120",
+        "campaign_id": "campaign_25",
+        "ad_copy": "Somehow this turned into sister training camp 😭 @jblaudio Soundgear Clips keeping the vibes up #JBLPartner Kyra Megan Green",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "ad_source": "campaign",
+        "brand": "JBL"
+      },
+      {
+        "ad_id": "ad_121",
+        "campaign_id": "campaign_25",
+        "ad_copy": "Long distance sisters = saying yes to any excuse to be together 🥹 Grateful she’s always down for the adventure!!",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "ad_source": "campaign",
+        "brand": "JBL"
+      },
+      {
+        "ad_id": "ad_122",
+        "campaign_id": "campaign_25",
+        "ad_copy": "The world's clearest open-ear clip-on earbuds for calls, Mrwhosetheboss Tested. Anker soundcore AeroClip 2 Clear calls, open ears.",
+        "cta": "Shop now",
+        "media_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+        "ad_source": "peer",
+        "brand": "Anker soundcore"
+      },
+      {
+        "ad_id": "ad_181",
+        "campaign_id": "campaign_25",
+        "ad_copy": "See how the clip sits around your ear before choosing a pair.\nCurious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "ad_source": "campaign",
+        "brand": "JBL"
+      },
+      {
+        "ad_id": "ad_200",
+        "campaign_id": "campaign_25",
+        "ad_copy": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "ad_source": "campaign",
+        "brand": "JBL"
+      },
+      {
+        "ad_id": "ad_201",
+        "campaign_id": "campaign_25",
+        "ad_copy": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "ad_source": "campaign",
+        "brand": "JBL"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1980",
+        "scope_id": "scope_1095",
+        "delivery_date": "2026-06-17",
+        "impressions": 54094,
+        "clicks": 2118,
+        "interactions": 2869,
+        "video_starts": 12843,
+        "spend_usd": 757.35,
+        "ad_id": "ad_181",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_25",
+        "request_campaign_id": "campaign_25"
+      },
+      {
+        "delivery_id": "delivery_1978",
+        "scope_id": "scope_1094",
+        "delivery_date": "2026-06-23",
+        "impressions": 58936,
+        "clicks": 1659,
+        "interactions": 2344,
+        "video_starts": 13555,
+        "spend_usd": 685.71,
+        "ad_id": "ad_200",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_25",
+        "request_campaign_id": "campaign_25"
+      },
+      {
+        "delivery_id": "delivery_1979",
+        "scope_id": "scope_1094",
+        "delivery_date": "2026-06-23",
+        "impressions": 64839,
+        "clicks": 1576,
+        "interactions": 1993,
+        "video_starts": 14913,
+        "spend_usd": 685.71,
+        "ad_id": "ad_201",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_25",
+        "request_campaign_id": "campaign_25"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_4156",
+        "delivery_id": "delivery_1978",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 300,
+        "reported_on": "2026-07-02",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4157",
+        "delivery_id": "delivery_1978",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 108,
+        "reported_on": "2026-07-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5234",
+        "delivery_id": "delivery_1978",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 51,
+        "reported_on": "2026-07-16",
+        "settles_on": null,
+        "measurement_definition": "Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule."
+      },
+      {
+        "report_id": "outcome-report_4158",
+        "delivery_id": "delivery_1979",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 315,
+        "reported_on": "2026-07-05",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4159",
+        "delivery_id": "delivery_1979",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 108,
+        "reported_on": "2026-07-08",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_5235",
+        "delivery_id": "delivery_1979",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 69,
+        "reported_on": "2026-07-16",
+        "settles_on": null,
+        "measurement_definition": "Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule."
+      },
+      {
+        "report_id": "outcome-report_4160",
+        "delivery_id": "delivery_1980",
+        "event": "soundgear_order_placed",
+        "stage": "funnel",
+        "count": 452,
+        "reported_on": "2026-06-18",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_4161",
+        "delivery_id": "delivery_1980",
+        "event": "retained_eligible_soundgear_clips_order",
+        "stage": "outcome",
+        "count": 162,
+        "reported_on": "2026-06-24",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_2044",
+        "delivery_id": "delivery_1978",
+        "metric": "eligible_soundgear_clips_return_rate",
+        "numerator": 20,
+        "denominator": 300,
+        "window_days": 7,
+        "reported_on": "2026-07-08",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-30"
+      },
+      {
+        "report_id": "secondary-report_2045",
+        "delivery_id": "delivery_1979",
+        "metric": "eligible_soundgear_clips_return_rate",
+        "numerator": 20,
+        "denominator": 315,
+        "window_days": 7,
+        "reported_on": "2026-07-12",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-30"
+      },
+      {
+        "report_id": "secondary-report_2046",
+        "delivery_id": "delivery_1980",
+        "metric": "eligible_soundgear_clips_return_rate",
+        "numerator": 32,
+        "denominator": 452,
+        "window_days": 7,
+        "reported_on": "2026-06-28",
+        "settles_on": null,
+        "review_window_ends_on": "2026-06-24"
+      }
+    ],
+    "ab_tests": [
+      {
+        "comparison_id": "ab-test_71",
+        "arm_id": "arm_01",
+        "delivery_id": "delivery_1978",
+        "assignment_method": "Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1978 and its ad ID.",
+        "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "reported_on": "2026-07-15"
+      },
+      {
+        "comparison_id": "ab-test_71",
+        "arm_id": "arm_02",
+        "delivery_id": "delivery_1979",
+        "assignment_method": "Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_1979 and its ad ID.",
+        "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "reported_on": "2026-07-15"
+      }
+    ],
+    "video_segments": [
+      {
+        "segment_report_id": "video-segment_555",
+        "delivery_id": "delivery_1978",
+        "segment_start_ms": 400,
+        "segment_end_ms": 1679,
+        "playbacks_at_start": 13555,
+        "playbacks_at_end": 10708,
+        "cta_clicks": 49,
+        "reported_on": "2026-07-15"
+      },
+      {
+        "segment_report_id": "video-segment_556",
+        "delivery_id": "delivery_1978",
+        "segment_start_ms": 1679,
+        "segment_end_ms": 3239,
+        "playbacks_at_start": 10708,
+        "playbacks_at_end": 8404,
+        "cta_clicks": 82,
+        "reported_on": "2026-07-15"
+      },
+      {
+        "segment_report_id": "video-segment_557",
+        "delivery_id": "delivery_1978",
+        "segment_start_ms": 3239,
+        "segment_end_ms": 4400,
+        "playbacks_at_start": 8404,
+        "playbacks_at_end": 7455,
+        "cta_clicks": 66,
+        "reported_on": "2026-07-15"
+      },
+      {
+        "segment_report_id": "video-segment_558",
+        "delivery_id": "delivery_1979",
+        "segment_start_ms": 31700,
+        "segment_end_ms": 33011,
+        "playbacks_at_start": 14913,
+        "playbacks_at_end": 11781,
+        "cta_clicks": 47,
+        "reported_on": "2026-07-15"
+      },
+      {
+        "segment_report_id": "video-segment_559",
+        "delivery_id": "delivery_1979",
+        "segment_start_ms": 33011,
+        "segment_end_ms": 34610,
+        "playbacks_at_start": 11781,
+        "playbacks_at_end": 9246,
+        "cta_clicks": 78,
+        "reported_on": "2026-07-15"
+      },
+      {
+        "segment_report_id": "video-segment_560",
+        "delivery_id": "delivery_1979",
+        "segment_start_ms": 34610,
+        "segment_end_ms": 35800,
+        "playbacks_at_start": 9246,
+        "playbacks_at_end": 8202,
+        "cta_clicks": 63,
+        "reported_on": "2026-07-15"
+      }
+    ],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_819",
+        "scope_id": "scope_1094",
+        "ad_id": "ad_200",
+        "max_spend_usd": 150.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-07-15",
+        "reported_on": "2026-07-15",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "limit_id": "ad-limit_815",
+        "scope_id": "scope_1094",
+        "ad_id": "ad_200",
+        "max_spend_usd": 150.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-07-13",
+        "reported_on": "2026-07-13",
+        "reason": "Preliminary slot spec superseded by the signed handoff. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving."
+      },
+      {
+        "limit_id": "ad-limit_820",
+        "scope_id": "scope_1094",
+        "ad_id": "ad_201",
+        "max_spend_usd": 150.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-07-15",
+        "reported_on": "2026-07-15",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "limit_id": "ad-limit_817",
+        "scope_id": "scope_1094",
+        "ad_id": "ad_201",
+        "max_spend_usd": 150.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-07-13",
+        "reported_on": "2026-07-13",
+        "reason": "Preliminary slot spec superseded by the signed handoff. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving."
+      }
+    ]
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_181",
+      "scope": {
+        "scope_id": "scope_1095"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.67,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 7.08,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_200",
+      "scope": {
+        "scope_id": "scope_1094"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 13.45,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_201",
+      "scope": {
+        "scope_id": "scope_1094"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.94,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 6.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_71",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_201",
+        "scope": {
+          "scope_id": "scope_1094"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_181",
+        "scope": {
+          "scope_id": "scope_1095"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_200",
+        "scope": {
+          "scope_id": "scope_1094"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_201",
+        "scope": {
+          "scope_id": "scope_1094"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_201",
+        "element": "creative",
+        "proposed_change": "Keep the current creative pending a controlled change test.",
+        "reference": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+        "reason": "See how JBL Soundgear Clips sit on the ear during an everyday workout."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_71",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "[{\"comparison_id\":\"ab-test_71\",\"arm_id\":\"arm_01\",\"delivery_ids\":[\"delivery_1978\"],\"pooling_supported\":true,\"spend_usd\":685.71,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.445294117647059,\"unit\":\"USD\",\"status\":\"confirmed\",\"spend_usd\":685.71,\"qualifying_outcomes\":51},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":6.666666666666667,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"numerator\":20,\"denominator\":300,\"meets_limit\":true}},{\"comparison_id\":\"ab-test_71\",\"arm_id\":\"arm_02\",\"delivery_ids\":[\"delivery_1979\"],\"pooling_supported\":true,\"spend_usd\":685.71,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.937826086956523,\"unit\":\"USD\",\"status\":\"confirmed\",\"spend_usd\":685.71,\"qualifying_outcomes\":69},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":6.349206349206349,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"numerator\":20,\"denominator\":315,\"meets_limit\":true}}]"
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad variant ad_181",
+          "ad variant ad_181 with the requested change"
+        ],
+        "varied": [
+          "The requested test change"
+        ],
+        "held_fixed": [
+          "Audience",
+          "placement",
+          "offer",
+          "budget per arm"
+        ],
+        "decision_rule": "Adopt the variant only if cost_per_outcome improves and eligible_soundgear_clips_return_rate meets <= 10% after both arms are confirmed."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_71",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_1094",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "scope_1095",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_1980",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1978",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_1979",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_4157",
+        "detail": "retained_eligible_soundgear_clips_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_5234",
+        "detail": "retained_eligible_soundgear_clips_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4159",
+        "detail": "retained_eligible_soundgear_clips_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_5235",
+        "detail": "retained_eligible_soundgear_clips_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_4161",
+        "detail": "retained_eligible_soundgear_clips_order outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_2044",
+        "detail": "eligible_soundgear_clips_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2045",
+        "detail": "eligible_soundgear_clips_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_2046",
+        "detail": "eligible_soundgear_clips_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad-limit_819",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_815",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_820",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ad-limit_817",
+        "detail": "As-of-valid ad-specific cap."
+      },
+      {
+        "source_id": "ab-test_71",
+        "detail": "Completed comparison design and arm assignment."
+      },
+      {
+        "source_id": "video-segment_555",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_556",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_557",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_558",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_559",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "video-segment_560",
+        "detail": "Video segment engagement and timestamps."
+      },
+      {
+        "source_id": "ad_201",
+        "detail": "Campaign creative catalog record."
+      }
+    ],
+    "rationale": "JBL: Objective cost_per_outcome uses qualifying event retained_eligible_soundgear_clips_order; unverified placements remain unfunded. Unallocated USD 0.00 remains after rollout."
+  }
+}

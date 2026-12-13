@@ -1,0 +1,426 @@
+{
+  "case_id": "case_43",
+  "request": {
+    "campaign_id": "campaign_09",
+    "as_of": "2026-03-24",
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_fold8_switcher_order",
+    "question_rules": {
+      "commercial_terms": [],
+      "counting_rules": [],
+      "attribution_conditions": [],
+      "market_instructions": [],
+      "test_terms": {
+        "arm_prices_usd": [],
+        "one_time_fees_usd": 0,
+        "deadline": null,
+        "timing": null
+      },
+      "ambiguities": []
+    }
+  },
+  "model_calls": {
+    "question_rules_status": "fallback_invalid_response",
+    "planner_status": "success",
+    "planner_failure": {
+      "type": null,
+      "schema_path": null,
+      "validator": null
+    },
+    "test_ideas_returned": 0
+  },
+  "retrieved_sources": {
+    "scopes": [
+      "scope_333"
+    ],
+    "ads": [
+      "ad_156",
+      "ad_194",
+      "ad_195",
+      "ad_41",
+      "ad_42",
+      "ad_43",
+      "ad_44",
+      "ad_45"
+    ],
+    "deliveries": [
+      "delivery_820",
+      "delivery_821"
+    ],
+    "outcomes": [
+      "outcome-report_1639",
+      "outcome-report_1642",
+      "outcome-report_1643",
+      "outcome-report_1640",
+      "outcome-report_1641"
+    ],
+    "secondary": [
+      "secondary-report_889",
+      "secondary-report_890"
+    ],
+    "comparisons": [],
+    "video_segments": [],
+    "ad_limits": [
+      "ad-limit_71"
+    ]
+  },
+  "retrieved_records": {
+    "scopes": [
+      {
+        "scope_id": "scope_333",
+        "case_id": "case_43",
+        "country": "US",
+        "region": "California",
+        "audience": "Fold8 shoppers who opened the Smart Switch guide",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "35-54",
+        "eligible": true,
+        "max_spend_usd": 160.0
+      }
+    ],
+    "ads": [
+      {
+        "ad_id": "ad_156",
+        "campaign_id": "campaign_09",
+        "ad_copy": "See what happens to your group chats when you switch to the Fold8.\nCurious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "ad_source": "campaign",
+        "brand": "Samsung"
+      },
+      {
+        "ad_id": "ad_194",
+        "campaign_id": "campaign_09",
+        "ad_copy": "Explore what you can do on the Galaxy Z Fold8.",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "ad_source": "campaign",
+        "brand": "Samsung"
+      },
+      {
+        "ad_id": "ad_195",
+        "campaign_id": "campaign_09",
+        "ad_copy": "Explore what you can do on the Galaxy Z Fold8.",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "ad_source": "campaign",
+        "brand": "Samsung"
+      },
+      {
+        "ad_id": "ad_41",
+        "campaign_id": "campaign_09",
+        "ad_copy": "Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "ad_source": "campaign",
+        "brand": "Samsung"
+      },
+      {
+        "ad_id": "ad_42",
+        "campaign_id": "campaign_09",
+        "ad_copy": "Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "ad_source": "campaign",
+        "brand": "Samsung"
+      },
+      {
+        "ad_id": "ad_43",
+        "campaign_id": "campaign_09",
+        "ad_copy": "Switch teams, not group chats. Keep your crew and the conversations going on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "ad_source": "campaign",
+        "brand": "Samsung"
+      },
+      {
+        "ad_id": "ad_44",
+        "campaign_id": "campaign_09",
+        "ad_copy": "Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦",
+        "cta": "Learn more",
+        "media_path": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+        "ad_source": "peer",
+        "brand": "Google Pixel"
+      },
+      {
+        "ad_id": "ad_45",
+        "campaign_id": "campaign_09",
+        "ad_copy": "Easy sharing takes weight off your chest. Quick Share is AirDrop capable on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "ad_source": "campaign",
+        "brand": "Samsung"
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_820",
+        "scope_id": "scope_333",
+        "delivery_date": "2026-03-13",
+        "impressions": 4901,
+        "clicks": 146,
+        "interactions": 198,
+        "video_starts": 1553,
+        "spend_usd": 82.98,
+        "ad_id": "ad_41",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_09",
+        "request_campaign_id": "campaign_09"
+      },
+      {
+        "delivery_id": "delivery_821",
+        "scope_id": "scope_333",
+        "delivery_date": "2026-03-13",
+        "impressions": 8662,
+        "clicks": 252,
+        "interactions": 347,
+        "video_starts": 2729,
+        "spend_usd": 82.98,
+        "ad_id": "ad_42",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_09",
+        "request_campaign_id": "campaign_09"
+      }
+    ],
+    "outcomes": [
+      {
+        "report_id": "outcome-report_1639",
+        "delivery_id": "delivery_820",
+        "event": "featured_fold8_order_placed",
+        "stage": "funnel",
+        "count": 56,
+        "reported_on": "2026-03-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1642",
+        "delivery_id": "delivery_820",
+        "event": "retained_eligible_fold8_switcher_order",
+        "stage": "outcome",
+        "count": null,
+        "reported_on": "2026-03-21",
+        "settles_on": "2026-03-23",
+        "measurement_definition": "Qualification review still open for this cohort."
+      },
+      {
+        "report_id": "outcome-report_1643",
+        "delivery_id": "delivery_820",
+        "event": "retained_eligible_fold8_switcher_order",
+        "stage": "outcome",
+        "count": 20,
+        "reported_on": "2026-03-24",
+        "settles_on": null,
+        "measurement_definition": "Final unique qualifying outcomes after reconciliation."
+      },
+      {
+        "report_id": "outcome-report_1640",
+        "delivery_id": "delivery_821",
+        "event": "featured_fold8_order_placed",
+        "stage": "funnel",
+        "count": 81,
+        "reported_on": "2026-03-14",
+        "settles_on": null,
+        "measurement_definition": null
+      },
+      {
+        "report_id": "outcome-report_1641",
+        "delivery_id": "delivery_821",
+        "event": "retained_eligible_fold8_switcher_order",
+        "stage": "outcome",
+        "count": 11,
+        "reported_on": "2026-03-21",
+        "settles_on": null,
+        "measurement_definition": null
+      }
+    ],
+    "secondary": [
+      {
+        "report_id": "secondary-report_889",
+        "delivery_id": "delivery_820",
+        "metric": "eligible_fold8_return_rate",
+        "numerator": 4,
+        "denominator": 56,
+        "window_days": 7,
+        "reported_on": "2026-03-21",
+        "settles_on": null,
+        "review_window_ends_on": "2026-03-20"
+      },
+      {
+        "report_id": "secondary-report_890",
+        "delivery_id": "delivery_821",
+        "metric": "eligible_fold8_return_rate",
+        "numerator": 6,
+        "denominator": 81,
+        "window_days": 7,
+        "reported_on": "2026-03-22",
+        "settles_on": null,
+        "review_window_ends_on": "2026-03-20"
+      }
+    ],
+    "ab_tests": [],
+    "video_segments": [],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_71",
+        "scope_id": "scope_333",
+        "ad_id": "ad_42",
+        "max_spend_usd": 80.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-03-23",
+        "reported_on": "2026-03-23",
+        "reason": "Current approved ceiling for this delivery line."
+      }
+    ]
+  },
+  "metric_checks": [
+    {
+      "ad_variant_id": "ad_41",
+      "scope": {
+        "scope_id": "scope_333"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    },
+    {
+      "ad_variant_id": "ad_42",
+      "scope": {
+        "scope_id": "scope_333"
+      },
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.54,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true
+      }
+    }
+  ],
+  "plan": {
+    "case_id": "case_43",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_333"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_333"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_333"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_43",
+        "detail": "Request budget, objective, cutoff, and commercial rules."
+      },
+      {
+        "source_id": "scope_333",
+        "detail": "Eligible scope for a measured placement."
+      },
+      {
+        "source_id": "delivery_820",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "delivery_821",
+        "detail": "Delivery spend and performance by placement."
+      },
+      {
+        "source_id": "outcome-report_1642",
+        "detail": "retained_eligible_fold8_switcher_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1643",
+        "detail": "retained_eligible_fold8_switcher_order outcome evidence."
+      },
+      {
+        "source_id": "outcome-report_1641",
+        "detail": "retained_eligible_fold8_switcher_order outcome evidence."
+      },
+      {
+        "source_id": "secondary-report_889",
+        "detail": "eligible_fold8_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "secondary-report_890",
+        "detail": "eligible_fold8_return_rate numerator, denominator, and review window."
+      },
+      {
+        "source_id": "ad-limit_71",
+        "detail": "As-of-valid ad-specific cap."
+      }
+    ],
+    "rationale": "Samsung: Both eligible Fold8 switcher options have confirmed retained-order performance and meet the return-rate guardrail: ad_41 at $4.15 per outcome with 7.14% returns, and ad_42 at $7.54 per outcome with 7.41% returns. With $160 left, funding the lower-cost eligible option maximizes expected retained orders. At $4.15 each, $160 can support about 38.55 outcomes; however, the user requires at least 9 confirmed outcomes before funding an unproven option, and both options are already confirmed, so committing the remaining budget to the better-performing eligible candidate is supported by the evidence. Unallocated USD 0.00 remains after rollout."
+  }
+}
